@@ -57,8 +57,8 @@
 
 # M
 
-* Mentoring
-  * ...
+* [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
+  * Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
 ***
 
