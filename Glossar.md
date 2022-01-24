@@ -19,6 +19,9 @@
 
 # E
 
+* Element.io
+  * Multiplattform-Anwendung für das Matrix-Protokoll
+
 ***
 
 # F
@@ -57,6 +60,9 @@
 
 # M
 
+* Matrix
+  * quelloffenes/freies Kommunikationsplattformprotokoll
+
 * [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
   * Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
@@ -87,9 +93,15 @@
 * Senfcall
   * Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos
 
+* Slack
+  * kommerzielle Kommunikationsplattform
+
 ***
 
 # T
+
+* [Trello](https://de.wikipedia.org/wiki/Trello)
+  * auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst
 
 ***
 
@@ -120,6 +132,9 @@
 ***
 
 # 0-9
+
+* xxx101
+  * Einführungskurs, wie ein Crashkurs, in einem bestimmten Gebiet oder Thema
 
 ***
 
