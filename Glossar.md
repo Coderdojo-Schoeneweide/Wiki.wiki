@@ -4,6 +4,9 @@
 
 # B
 
+* BBB (BigBlueButton)
+  * Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel
+
 ***
 
 # C
@@ -71,6 +74,9 @@
 ***
 
 # S
+
+* Senfcall
+  * Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos
 
 ***
 
