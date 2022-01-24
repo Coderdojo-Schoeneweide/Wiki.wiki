@@ -15,6 +15,9 @@
 
 # D
 
+* Drive
+  * hier: Google Drive, Cloud/Ablageort für unsere Dokumente und sonstige Dateien
+
 ***
 
 # E
@@ -25,6 +28,9 @@
 ***
 
 # F
+
+* Fairnessticket
+  * neue Bezeichnung für M-Ticket; für alle reserviert, die in der Informatik zu wenig repräsentiert sind, bspw. Mädchen und Blinde
 
 ***
 
@@ -66,6 +72,9 @@
 * [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
   * Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
+* M-Ticket
+  * Minderheitenticken, neue Bezeichnung: Fairness-Ticket
+
 ***
 
 # N
@@ -77,6 +86,9 @@
 ***
 
 # P
+
+* Pretix
+  * unsere neue Plattform für die Workshopanmeldung
 
 ***
 
@@ -128,6 +140,7 @@
 # Z
 
 * Zukunftstreffen
+  * Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird
 
 ***
 
