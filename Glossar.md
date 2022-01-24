@@ -34,7 +34,7 @@
 
 # H
 
-* Hugo
+* [Hugo](https://de.wikipedia.org/wiki/Hugo_(Software))
   * Framework für Netzseiten
 
 ***
