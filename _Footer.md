@@ -1,0 +1,1 @@
+[Glossar](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Glossar)
