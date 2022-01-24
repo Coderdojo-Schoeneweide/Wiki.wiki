@@ -11,6 +11,9 @@
 
 # C
 
+* CoderDojo Schöneweide
+  * das sind wir :)
+
 ***
 
 # D
