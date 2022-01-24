@@ -27,9 +27,15 @@
 
 # G
 
+* [GitHub](https://de.wikipedia.org/wiki/GitHub)
+  * [Versionsverwaltungsprogramm](https://de.wikipedia.org/wiki/Versionsverwaltung) im Netz
+
 ***
 
 # H
+
+* Hugo
+  * Framework für Netzseiten
 
 ***
 
@@ -50,6 +56,9 @@
 ***
 
 # M
+
+* Mentoring
+  * ...
 
 ***
 
