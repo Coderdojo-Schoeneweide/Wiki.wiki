@@ -5,7 +5,7 @@
 # B
 
 * BBB (BigBlueButton)
-  * Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel
+ * Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel
 
 ***
 
