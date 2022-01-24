@@ -145,6 +145,9 @@
 * Zukunftstreffen
   * Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird
 
+* Zen
+  * ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu Pretix
+
 ***
 
 # 0-9
