@@ -8,11 +8,11 @@ Onboarding: So wirst du Teil des Teams
 
 ✅ Zugriff erhalten zu unserem Matrix erhalten
 
-✔️ Trello beitreten: https://trello.com/invite/coderdojoschoeneweide/f7f5a555e2f82961bfd6a6769c989e84
+✔️ Trello beitreten
 
-✔️ Drive-Ordner bookmarken: https://drive.google.com/drive/folders/1_msLdPTnb4Zs6b_gXltPX-izfFz_FH64
+✔️ Drive-Ordner zu Lesezeichen hinzufügen
 
-✔️ Dir durchlesen, wie wir arbeiten: https://drive.google.com/file/d/1Fmqf1rwZWJmZp-h-HXfvpW670jYjICe2
+✔️ Dir durchlesen, wie wir arbeiten
 
 ✔️ Matrix-Profil vervollständigen. Hilfreich wäre unter "Settings" einen Display-Name einzustellen, den andere erkennen :)
 
@@ -20,9 +20,9 @@ Onboarding: So wirst du Teil des Teams
 
 ✔️ Auf Matrix weiteren Channeln deiner Wahl beitreten, je nach Interesse. Schau dich mal um, es gibt viele Themenbereiche! Wenn du dir unsicher bist, was die richtige Wahl ist, melde dich bei den entsprechenden Ansprechpersonen im nächsten Co-Working :)
 
-✔️ Dich in unsere Mitgliederliste eintragen (https://docs.google.com/spreadsheets/d/1fOFPQsJ5yY0AkYB3vWbBKtS2nCYIQ9Xao2arwdfHd8g)
+✔️ Dich in unsere Mitgliederliste eintragen
 
-✔️ Ein Foto von dir für die Website und einen Social Media Post aussuchen und im Drive hochladen (https://drive.google.com/drive/u/0/folders/1fxfy6nG2VJYDM4qmDF-45Z0yv7zEi4Vx)
+✔️ Ein Foto von dir für die Website und einen Social Media Post aussuchen und im Drive hochladen
 
 ✔️ An der nächsten Willkommensveranstaltung teilnehmen
 
@@ -32,11 +32,11 @@ Onboarding: So wirst du Teil des Teams
 
 ✔️ An einem Dojo-Workshop als Zuschauer:in teilnehmen
 
-✔️ Optional: Gmail-Addresse an @lindaf:matrix.org schicken um in den Google-Calendar hinzugefügt zu werden
+✔️ Optional: Gmail-Addresse an Linda F. schicken um in den Google-Kalendar hinzugefügt zu werden
 
 ✔️ Optional: Deinen Geburtstag in den Google-Calendar eintragen
 
-✔️ Optional: Folge dem CoderDojo auf Social Media (https://www.facebook.com/coderdojoschoeneweide, https://www.instagram.com/dojosw/). Gib den Namen an @Sonja Albers damit du erkannt und auch gefolgt wirst
+✔️ Optional: Folge dem CoderDojo auf Social Media (https://www.facebook.com/coderdojoschoeneweide, https://www.instagram.com/dojosw/). Gib den Namen an Sonja A. damit du erkannt und auch gefolgt wirst
 
 Optional: Mentor:in werden
 
@@ -44,7 +44,7 @@ Optional: Mentor:in werden
 
 ✔️ Am nächsten Mentoring101 Workshop teilnehmen
 
-✔️ Unseren Mentoring Leitfaden lesen https://drive.google.com/file/d/1Bk0shkyKhPfwY6KDP6vjGxhJTq21HCIn/view?usp=sharing
+✔️ Unseren Mentoring Leitfaden lesen
 
 ✔️ Selbstverpflichtungserklärung ausfüllen und per Mail an Linda schicken (linda@coderdojo-deutschland.de)
 
@@ -54,7 +54,7 @@ Optional: Mentor:in werden
 
 Optional: Mitglied im CoderDojo Deutschland e.V. werden (kostenlose Mitgliedschaft & Beitritt) (empfehlenswert falls du Workshops organisieren möchtest, wegen der in der Mitgliedschaft beinhalteten Haftpflichtversicherung für Events)
 
-✔️ Mitgliedschaftsantrag ausfüllen und an Karsten schicken (https://drive.google.com/file/d/1g65zgBfHl4BWlQrMGg74SXPs1ibakjQ1)
+✔️ Mitgliedschaftsantrag ausfüllen und an Karsten schicken
 
 ✔️ Channel #coderdojodeutschland beitreten und hallo sagen
 
