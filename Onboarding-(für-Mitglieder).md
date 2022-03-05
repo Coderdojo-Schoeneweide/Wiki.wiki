@@ -1,4 +1,4 @@
-Onboarding: So wirst du Teil des Teams
+# Onboarding: So wirst du Teil des Teams
 
 ✅ An einer Infoveranstaltung teilnehmen
 
@@ -40,7 +40,7 @@ Onboarding: So wirst du Teil des Teams
 
 ✔️ Optional: Folge dem CoderDojo auf Social Media (https://www.facebook.com/coderdojoschoeneweide, https://www.instagram.com/dojosw/). Gib den Namen an Sonja A. damit du erkannt und auch gefolgt wirst
 
-Optional: Mentor:in werden
+## Optional: Mentor:in werden
 
 ✔️ #Workshoprahmenplanung beitreten
 
@@ -54,12 +54,13 @@ Optional: Mentor:in werden
 
 ✔️ Dir einen Account für unseren Pretix-Shop machen (https://pretix.eu/dojosw/)
 
-Optional: Mitglied im CoderDojo Deutschland e.V. werden (kostenlose Mitgliedschaft & Beitritt) (empfehlenswert falls du Workshops organisieren möchtest, wegen der in der Mitgliedschaft beinhalteten Haftpflichtversicherung für Events)
+## Optional: Mitglied im CoderDojo Deutschland e.V. werden
+(kostenlose Mitgliedschaft & Beitritt) (empfehlenswert falls du Workshops organisieren möchtest, wegen der in der Mitgliedschaft beinhalteten Haftpflichtversicherung für Events)
 
 ✔️ [Mitgliedschaftsantrag](https://coderdojodeutschland.github.io/beitreten/Mitgliedsantrag_CoderDojo_Deutschland.pdf) ausfüllen und an Karsten schicken
 
 ✔️ Channel #CoderDojoDeutschland beitreten und hallo sagen
 
-Optional: AWE "Projekt CoderDojo"
+## Optional: AWE "Projekt CoderDojo"
 
 ✔️ Zum AWE "Projekt CoderDojo: Kinder gestalten die digitale Welt" anmelden
