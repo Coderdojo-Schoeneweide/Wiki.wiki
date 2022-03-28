@@ -8,9 +8,7 @@
 
 ✅ [Element](https://element.io/) oder einen anderen Matrix-Client downloaden und einen Matrix-Account erstellen
 
-✅ Moodle Umfrage ausfüllen mit Username für Matrix
-
-✅ Zugriff zu unserem Matrix erhalten
+✅ Moodle Umfrage ausfüllen mit Username für Matrix und Zugriff zu unserem Matrix erhalten
 
 ## Prio 1: So wirst du Teil des Teams
 
