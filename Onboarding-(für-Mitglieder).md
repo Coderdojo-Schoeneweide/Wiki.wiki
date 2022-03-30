@@ -1,5 +1,7 @@
 # Onboarding
 
+Falls du Hilfe brauchst, melde dich bei Sahra (Kontakt auf Matrix)!
+
 ## Das ist schon passiert...
 
 ✅ An einer Infoveranstaltung teilnehmen
