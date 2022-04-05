@@ -58,3 +58,29 @@ Empfehlungen.
 ***
 
 # Matrix || Element
+
+### Was genau ist das?
+
+Kommunikationsplattform
+
+***
+
+### Wofür nutzen wir es?
+
+zum allgemeinen Austausch, Organisation von Treffen, Verlinkungen von Informationen
+
+***
+
+### Wann benutzen wir es?
+
+Jederzeit
+
+***
+
+### Wie benutzen wir es?
+
+Wir haben Räume für verschiedene Themen. Falls dir ein Thema fehlt, kannst du es gerne hinzufügen und mitteilen, wofür es genutzt werden soll. Viele Namen sind selbsterklärend, allerdings gibt es für einige Räume nochmal Beschreibungen. Die findest du, indem du auf den Raum klickst.
+
+Man ist nicht automatisch in Räumen drin, sondern man muss diese erst beitreten, auch um Benachrichtigungen zu erhalten. Räume, denen man noch nicht angehört, sind mit einem + gekennzeichnet, die anderen mit einem #. Du brauchst nur denen beitreten, die dich interessieren oder die in deinen Aufgabenbereich fallen.
+
+Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Diese Funktion wird allerdings erst später auf matrix ausgerollt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
