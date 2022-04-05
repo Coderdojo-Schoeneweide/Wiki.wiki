@@ -18,7 +18,7 @@ Falls du Hilfe brauchst, melde dich bei Sahra (Kontakt auf Matrix)!
 
 ✔️ Unseren Drive-Ordner zu Lesezeichen hinzufügen (Link im "Willkommen" Matrix-Raum)
 
-✔️ Auf Matrix den Channeln #Allgemeines, #Zufällig, #Teamtreffen, #Rückmeldungen, #Happiness beitreten
+✔️ Auf Matrix den Räume #Allgemeines, #Zufällig, #Teamtreffen, #Rückmeldungen, #Happiness beitreten
 
 ✔️ Dich in unsere Mitgliederliste eintragen (Link im "Willkommen" Matrix-Raum)
 
