@@ -19,10 +19,10 @@ Backlog auswählen, sich selbst zuordnen und in „Next Sprint“, „In Progres
 
 ### Wie benutzen wir es?
 
-`_Kleiner Fun-Fact: Man kann auf Trello mit Markdown arbeiten._`
+  _Kleiner Fun-Fact: Man kann auf Trello mit Markdown arbeiten._
 
-`Zu Beginn jedes Semesters wird ein gemeinsames Trello-Board erstellt. Übriggebliebene`
-`Aufgaben und Veranstaltungen aus den vorherigen Semestern werden übertragen.`
+  Zu Beginn jedes Semesters wird ein gemeinsames Trello-Board erstellt. Übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern werden übertragen.
+
 
 Es gibt sechs Haupt-Kategorien:
 
