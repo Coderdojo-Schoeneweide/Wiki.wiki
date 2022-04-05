@@ -149,3 +149,15 @@ Bei jedem Sprint-Meeting wird eine Person zum Protokollführen bestimmt. Das Pro
 
 Bei der Retro wird nur kurz beschrieben, wie es der Person geht und nicht so persönliche Sachen notiert.
 Nach dem Meeting wird auf Slack ein Link zum Protokoll geschickt.
+
+***
+
+***
+
+***
+
+# Co-Working
+
+Wenn Aufgaben anstehen, aber man nicht so motiviert ist, kann man auf Slack im Co-Working-Orga Channel einfach Leute fragen, ob sie Lust haben, sich zu einer bestimmten Zeit (online) zu treffen und an Aufgaben zu arbeiten.
+
+Wie genau so ein Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
