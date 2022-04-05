@@ -86,3 +86,59 @@ Man ist nicht automatisch in Räumen drin, sondern man muss diese erst beitreten
 Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Diese Funktion wird allerdings erst später auf matrix ausgerollt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
 
 Sprint Meetings laufen meistens über BBB oder Zoom. Über Element kannst du auch Einzel- oder Gruppenanrufe führen. Allerdings existieren momentan bei einigen Probleme. Probiere es doch gerne mal selbst aus.
+
+***
+
+***
+
+***
+
+# Miro
+
+### Was genau ist das?
+
+Online-Whiteboard - Online-Tafel
+
+***
+
+### Wofür nutzen wir es?
+
+Ideen sammeln, austauschen und weiterentwickeln
+
+***
+
+### Wann benutzen wir es?
+
+Bei besonderen Veranstaltungen, wenn wir z.B. nach neuen Möglichkeiten zur Strukturierung des Dojos suchen oder uns neue Workshop-Themen überlegen wollen.
+
+***
+
+### Wie benutzen wir es?
+
+Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board für eine Veranstaltung und befüllen es mit Zetteln, Formen und Texten. Der Link wird dann an alle gesendet, damit sie mitmachen oder das Board ansehen können.
+
+***
+
+***
+
+***
+
+# Sprint-Meetings
+
+### Ablauf
+
+Sprint Meetings finden regelmäßig statt und dienen dazu, Aufgaben zu koordinieren und sich als Team auszutauschen. Bisher wurden sie alle zwei Wochen durchgeführt und haben etwa eine Stunde gedauert. Bei mehr Teilnehmenden kann es sein, dass es etwas länger dauern wird.
+
+Ein Sprint-Meeting besteht aus drei Teilen:
+
+**Review**
+
+> Hier wird darüber gesprochen, welche Aufgaben erledigt wurden. Erledigte Aufgaben werden auf dem Trello-Board ins Done verschoben.
+
+**Planning**
+
+> Wie der Name es schon vermuten lässt, geht es hier um die Planung. Es werden Aufgaben aus dem Backlog vergeben und man guckt, ob einige Aufgaben in Needs Refinement konkretisiert werden können. Außerdem können Leute eigene Ideen vorschlagen.
+
+**Retro**
+
+> Hier geht es um uns als Personen. Wir können einfach nur von uns erzählen, was momentan so ansteht oder was uns beschäftigt. Was in der Retro passiert, bleibt auch in der Retro ;)
