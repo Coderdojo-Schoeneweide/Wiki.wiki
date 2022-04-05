@@ -142,3 +142,10 @@ Ein Sprint-Meeting besteht aus drei Teilen:
 **Retro**
 
 > Hier geht es um uns als Personen. Wir können einfach nur von uns erzählen, was momentan so ansteht oder was uns beschäftigt. Was in der Retro passiert, bleibt auch in der Retro ;)
+
+### Protokollführung
+
+Bei jedem Sprint-Meeting wird eine Person zum Protokollführen bestimmt. Das Protokoll wird meistens auf Trello mit Hilfe von Markdown verfasst. Am Anfang steht immer, um den wievielten Sprint es sich handelt, das Datum und die Namen aller Teilnehmenden. Danach wird nur in Review, Planning und Retro unterteilt. Es wird in Stichpunkten geschrieben und wenn es für bestimmte Aufgaben Ansprechpersonen gibt, werden diese in eckigen Klammern am Ende hinzugefügt.
+
+Bei der Retro wird nur kurz beschrieben, wie es der Person geht und nicht so persönliche Sachen notiert.
+Nach dem Meeting wird auf Slack ein Link zum Protokoll geschickt.
