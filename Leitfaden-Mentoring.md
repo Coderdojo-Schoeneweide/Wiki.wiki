@@ -39,3 +39,18 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 | Sich an einen Kollegen wenden, wennman didaktisch nicht mehr weiter kommt                                                                                                                                                                                                                                                                      | Sich unter Druck setzen                                                                                        |
 | Sich an den Workshopleiter wenden,wenn es Probleme mit einem Kind gibt(z.B. besorgniserregendes Verhalten,Fehlverhalten, ...)                                                                                                                                                                                                                  | Alleine entscheiden, was bei Fehlverhalteneines Kindes/ Problemen mit einem Kind zutun ist                     |
 | Motivation erzeugen: An Interesse der Kinder appellieren; an Ziel erinnern (z.B. Beispielprojektedemonstrieren); Kinder ermutigen, sichgegenseitig/den Eltern/dem Mentor Fortschritt zu zeigen; Fragen stellen; Projekt wechseln; an bisherige Erfolge erinnern                                                                                |                                                                                                                |
+
+***
+
+### Sonstiges
+
+Registriere dich auf Pretix und tritt unserem Dojo bei, damit du dich darüber für Workshops anmelden kannst: https://pretix.com/dojosw
+
+Jedem Workshop geht in der Regel ein Crashkurs voraus, damit auch Mentoren, die nicht mit der Materie vertraut sind, beruhigt am Workshop mithelfen können. Du möchtest lieber/auch Workshops leiten oder gestalten? Lies dir erstmal den Workshopleitfaden durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Weitere Fortbildungsmaßnahmen folgen. Kündige dein Interesse gern schonmal auf Matrix/bei einem Meeting/auf Trello an.
+
+***
+
+### Weiterbildung
+
+* Kostenloser online MOOC Learning Creative Learning (https://lcl.media.mit.edu/)
+* Kurs “Didaktics of Media” an der HTW (IMI-M) von Prof. Weber-Wulff
