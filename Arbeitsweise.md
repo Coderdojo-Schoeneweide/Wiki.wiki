@@ -84,3 +84,5 @@ Wir haben Räume für verschiedene Themen. Falls dir ein Thema fehlt, kannst du 
 Man ist nicht automatisch in Räumen drin, sondern man muss diese erst beitreten, auch um Benachrichtigungen zu erhalten. Räume, denen man noch nicht angehört, sind mit einem + gekennzeichnet, die anderen mit einem #. Du brauchst nur denen beitreten, die dich interessieren oder die in deinen Aufgabenbereich fallen.
 
 Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Diese Funktion wird allerdings erst später auf matrix ausgerollt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
+
+Sprint Meetings laufen meistens über BBB oder Zoom. Über Element kannst du auch Einzel- oder Gruppenanrufe führen. Allerdings existieren momentan bei einigen Probleme. Probiere es doch gerne mal selbst aus.
