@@ -3,13 +3,19 @@
 ### Was genau ist das?
 Online-Tool zur Projektverwaltung und -organisation
 
+***
+
 ### Wofür nutzen wir es?
 Aufgaben notieren, verwalten, Personen zuordnen.
+
+***
 
 ### Wann benutzen wir es?
 Vor allem während der Sprint-Meetings. Man kann trotzdem jederzeit eine Aufgabe aus dem
 Backlog auswählen, sich selbst zuordnen und in „Next Sprint“, „In Progress“ oder
 „Done“ verschieben.
+
+***
 
 ### Wie benutzen wir es?
 
@@ -23,6 +29,8 @@ Es gibt sechs Haupt-Kategorien:
 **Meetings & Events**
 Workshops und Teamveranstaltungen, sowohl konkret geplante als auch Ideen und
 Empfehlungen.
+
+***
 
 **Needs Refinement**
 Aufgaben, die noch keine Aufwandsschätzung hatten und nicht ausformuliert sind.
