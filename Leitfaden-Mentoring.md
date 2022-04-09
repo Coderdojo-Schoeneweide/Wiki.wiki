@@ -4,12 +4,11 @@ Der CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz. D
 
 **Vorgehen**:
 
-1. Antrag zur Gebührenbefreiung ausfüllen und an Linda (schoeneweide.berlin@coderdojo.com) schicken - du bekommst ihn unterschrieben
-zurück
-2. Selbstverpflichtungserklärung ausfüllen und unterschrieben an deiner Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com)
+1. [Antrag zur Gebührenbefreiung](https://docs.google.com/document/d/1-om1KKJ2EdtnLi_t9nSiB16wYh2g3dxp3-KiuAM7D98/edit?usp=sharing) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken - du bekommst ihn unterschrieben zurück
+2. [Selbstverpflichtungserklärung](https://docs.google.com/document/d/1yaloDIk6H7jg2cVzg2hUiHb3KnodxjcnjYWVASHD4qs/edit?usp=sharing) ausfüllen und unterschrieben an deiner Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com)
 3. Erweitertes Führungszeugnis vor Ort, online oder per Post beantragen. Dabei den Antrag zur Gebührenbefreiung vorlegen. Siehe
 https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen !!!
-4. Erweitertes Führungszeugnis an deiner Dojo-Leiterung schicken.
+4. Erweitertes Führungszeugnis an deine Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com).
 
 ***
 
