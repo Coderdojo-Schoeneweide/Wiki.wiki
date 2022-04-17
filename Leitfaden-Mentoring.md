@@ -12,10 +12,6 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 
 ***
 
-***
-
-***
-
 # Mentoring DO&DON’T
 
 | DO                                                                                                                                                                                                                                                                                                                                             | DON’T                                                                                                          |
