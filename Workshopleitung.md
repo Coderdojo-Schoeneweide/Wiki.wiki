@@ -32,7 +32,7 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 8. Technische Voraussetzungen festlegen
 9. Ort organisieren (BBB-Meeting oder wenn möglich und gewünscht ein Präsenz-Ort)
 10. Feedback zum Plan einholen und ggf. überarbeiten
-11. Workshop auf der Pretix ankündigen (spätestens 2 Wochen im voraus) (siehe [Pretix Workshop erstellen](#-pretix-workshop-erstellen))
+11. Workshop auf der Pretix ankündigen (spätestens 2 Wochen im voraus) (siehe [Pretix Workshop erstellen](#pretix-workshop-erstellen))
 12. Delegieren an PR: Erstellen eines Instagram-Kachels als Werbeposter
 13. Delegieren an PR: Facebook und Instagram Posts erstellen
 14. Delegieren an PR: Post auf [ytti](https://www.ytti.de/veranstaltung-eintragen/) erstellen
