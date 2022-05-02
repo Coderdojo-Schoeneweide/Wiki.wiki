@@ -4,50 +4,55 @@
 
 # B
 
-* BBB (BigBlueButton)
-  * Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel
+## BBB (BigBlueButton)
+Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel.
 
 ***
 
 # C
 
-* CoderDojo Schöneweide
-  * das sind wir :)
+## CoderDojo Schöneweide
+Das sind wir :)
 
+## Coworking
+Das Coworking ist ein freiwilliges Treffen, das regelmäßig an der HTW stattfindet. Beim Coworking gibt es keine vorher festgelegten
+Aufgaben, du kannst also deine eigenen Aufgaben zusammen mit anderen bearbeiten. Es lohnt sich auch, um Mitstreiter beim
+CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
 ***
 
 # D
 
-* Drive
-  * hier: Google Drive, Cloud/Ablageort für unsere Dokumente und sonstige Dateien
+## Drive
+hier: Google Drive, Cloud/Ablageort für unsere Dokumente und sonstige Dateien.
 
 ***
 
 # E
 
-* Element.io
-  * Multiplattform-Anwendung für das Matrix-Protokoll
+## Element
+Der von uns am häufigsten verwendete Chat-Client für das [Matrix](#Matrix)-Protokoll. Gibt es für Android/iOS/Windows/Linux/OSX.
 
 ***
 
 # F
 
-* Fairnessticket
-  * neue Bezeichnung für M-Ticket; für alle reserviert, die in der Informatik zu wenig repräsentiert sind, bspw. Mädchen und Blinde
+## Fairnessticket
+Ein Ticket für alle reserviert, die in der Informatik zu wenig repräsentiert sind, bspw. Mädchen und Blinde.
+Neue Bezeichnung für [M-Ticket](#M-Ticket).
 
 ***
 
 # G
 
-* [GitHub](https://de.wikipedia.org/wiki/GitHub)
-  * [Versionsverwaltungsprogramm](https://de.wikipedia.org/wiki/Versionsverwaltung) im Netz
+## [GitHub](https://de.wikipedia.org/wiki/GitHub)
+[Versionsverwaltungsprogramm](https://de.wikipedia.org/wiki/Versionsverwaltung) im Netz. Wird bei uns für die Webseite und das Wiki verwendet.
 
 ***
 
 # H
 
-* [Hugo](https://de.wikipedia.org/wiki/Hugo_(Software))
-  * Framework für Netzseiten
+## [Hugo](https://de.wikipedia.org/wiki/Hugo_(Software))
+Framework für Internetseiten, das von uns für unsere Internetseite verwendet wird.
 
 ***
 
@@ -69,14 +74,14 @@
 
 # M
 
-* Matrix
-  * quelloffenes/freies Kommunikationsplattformprotokoll
+## Matrix
+Quelloffenes/freies Kommunikationsplattformprotokoll. Grundlage für Chat-Programme wie [Element](#Element).
 
-* [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
-  * Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
+## [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
+Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
-* M-Ticket
-  * Minderheitenticken, neue Bezeichnung: Fairness-Ticket
+## M-Ticket
+Minderheitenticken, neue Bezeichnung: [Fairness-Ticket](#Fairnessticket).
 
 ***
 
@@ -90,8 +95,11 @@
 
 # P
 
-* Pretix
-  * unsere neue Plattform für die Workshopanmeldung
+## Pretix
+Unsere neue Plattform für die Workshopanmeldung.
+
+* [Diesem Link](https://pretix.eu/dojosw/) folgen, um ein Ticket für einen Workshop zu buchen.
+* [Diesem Link](https://pretix.eu/control/) folgen zur Erstellung und Verwaltung eines Workshops. Benötigt Anmeldung und Hinzufügen zu unserer Organisation.
 
 ***
 
@@ -105,18 +113,18 @@
 
 # S
 
-* Senfcall
-  * Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos
+## Senfcall
+Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos.
 
-* Slack
-  * kommerzielle Kommunikationsplattform
+## Slack
+Kommerzielle Kommunikationsplattform. Hatten wir benutzt, bevor wir zu [Matrix](#Matrix) gewechselt sind.
 
 ***
 
 # T
 
-* [Trello](https://de.wikipedia.org/wiki/Trello)
-  * auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst
+## [Trello](https://de.wikipedia.org/wiki/Trello)
+Auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst.
 
 ***
 
@@ -130,6 +138,11 @@
 
 # W
 
+## Workshop
+* Für 101-Workshops siehe [101-Workshop](#101-Workshop).
+
+Ein Workshop ist eine Veranstaltung, bei der wir Kindern und Jugendlichen das Programmieren näher bringen.
+
 ***
 
 # X
@@ -142,18 +155,18 @@
 
 # Z
 
-* Zukunftstreffen
-  * Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird
+## Zukunftstreffen
+Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird. Ziel ist es während des Treffens eine Entscheidung zu treffen. Häufig wird die Entscheidung aber auch im Nachhinein gefällt.
 
-* Zen
-  * ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu Pretix
+## Zen
+Ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu [Pretix](#Pretix).
 
 ***
 
 # 0-9
 
-* xxx101
-  * Einführungskurs, wie ein Crashkurs, in einem bestimmten Gebiet oder Thema
+## 101-Workshop
+Einführungskurs für Mitglieder des Coderdojo (nicht für Kinder/Jugendliche), wie ein Crashkurs, in einem bestimmten Gebiet oder Thema (z.B. Mentoring101).
 
 ***
 
