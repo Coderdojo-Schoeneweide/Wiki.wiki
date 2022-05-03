@@ -13,7 +13,7 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 8. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
 9. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
 10. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
-11. Die [Kriterien für eine gute Dojo-Veranstaltung](https://docs.google.com/document/d/1DTuJBpdnxBsl6XVGs32tjRLlgCZPs0WrxkISYoDnw-A/edit) spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
+11. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
 12. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.
 
 ## Präsenz
@@ -46,7 +46,7 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 22. Am Tag des Dojos 30 Minuten eher da sein zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen
 23. Notieren, welche Kinder da sind und der Dojo-Leiterin mitteilen
 24. Den Workshop moderieren
-25. Den Workshop evaluieren ([Kriterien für eine gute Dojo-Veranstaltung](https://docs.google.com/document/d/1DTuJBpdnxBsl6XVGs32tjRLlgCZPs0WrxkISYoDnw-A/edit)) 
+25. Den Workshop evaluieren ([[Kriterien für eine gute Dojo-Veranstaltung]]) 
 26. Einen Text für eine Follow-Up-Email schreiben
 27. Delegieren an Dojo-Leiterin: Follow-Up-Email verschicken
 28. Delegieren an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
@@ -59,7 +59,7 @@ Ein Mentoringcrashkurs ist ein socializen-und-lernen-Event für Mentor\*innen de
 * eine praktische Einführung in das Thema erhalten
 * ggf. gemeinsam Material erstellen, z.B. Beispielprojekte, Grafiken, ...
 * an den Dojo-Termin (15 Min eher da sein) erinnert werden
-* an [Mentoring-Leitfaden](https://docs.google.com/document/d/1DTuJBpdnxBsl6XVGs32tjRLlgCZPs0WrxkISYoDnw-A/edit) erinnert werden
+* an [[Leitfaden Mentoring]] erinnert werden
 * socializen
 
 ### Präsenzort organisieren
@@ -70,10 +70,10 @@ Je nach Location ist dabei folgendes zu beachten:
 #### HTW Berlin
 Falls es wieder möglich sein sollte, kann man Outdoor-Veranstaltungen mit dem Veranstaltungsservice absprechen: https://www.htw-berlin.de/campus/carpe-campus-veranstaltungen-im-freien/
 
-Falls es wieder möglich sein sollte können für Indoor-Veranstaltungen Räume von Linda reserviert werden. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden. Linda kann schauen, wann die Räume verfügbar sind.
+Es können für Indoor-Veranstaltungen Räume von Linda reserviert werden. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden. Linda kann schauen, wann die Räume verfügbar sind.
 
 WLAN-Gastzugänge können [hier](https://account.htw-berlin.de/guestwifi/index) beantragt werden. Man muss dazu allerdings interner Beschäftige:r der HTW sein (Studierend reicht nicht). Linda und Bruno sind Ansprechpersonen. Man erhält dann per Mail die Login-Credentials des WLANs plus einen User und Passwort.
-Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen.
+Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen. Außerdem kann man prüfen lassen, ob Free WiFi Berlin in dem Raum funktioniert. Dieses Netz ist allerdings sehr langsam.
 
 #### Remili
 Ansprechpartnerin: **Fenja**
@@ -164,7 +164,6 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * Die Dojo-Leitung mit Zugriff auf den Emailaccount verschickt die Email für dich wenn du sie fertig formuliert hast (möglichst zeitnah zum Workshop).
 * Anleitung zur HTML -Email 
 
-
 ## Didaktik-Tipps
 * Je jünger, desto weniger lang ist die Aufmerksamkeitsspanne und desto mehr Pausen und Betreuung sind benötigt.
 
@@ -191,7 +190,7 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * **Sinnvolle Projekte:** Damit Kinder die Welt um sie herum beeinflussen lernen können sie ermutigt werden, Projekte zu Gemeinschaft, Gesundheit, oder Nachhaltigkeit zu erstellen
 
 ## Ressourcen
-* [Workshopleitung Auf Einen Blick](https://docs.google.com/document/d/1JR8S8MIrOswtreYjJMaLfgDDRxhugt7ISS0LFHFZsrw/edit#heading=h.38jet7eqhryc)
+* [Workshopleitung Auf Einen Blick](https://drive.google.com/file/d/1SerEySv61Kvro-QIDBow8bpXZXo_rKYL/view?usp=sharing)
 * Kostenloses Magazin mit Tipps & Inspiration (unter [https://helloworld.raspberrypi.org/](https://helloworld.raspberrypi.org/))
 * [Ice-Breaker](https://help.coderdojo.com/cdkb/login?ec=302&inst=8d&startURL=%2Fcdkb%2Fhc%2Fen-us%2Farticle_attachments%2F360029463572%2FCoderDojo_Icebreakers.pdf) (CoderDojo)
 * [Ice-Breaker](https://docs.google.com/document/d/1dYPW8zxY7QwhtEuPl1ohxxfNph-M0kGtmnqnPipArCo/edit) (ScriptED)
