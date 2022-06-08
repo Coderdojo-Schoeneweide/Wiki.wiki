@@ -204,6 +204,19 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * [An Introduction to Computational Thinking Through Art, Music, and Games (Bull, Garofalo, Nguyen)](https://www.thriftbooks.com/w/mindstorms-children-computers-and-powerful-ideas_seymour-papert/278731/#edition=2197961&idiq=3170807)
 * CS4FN: [Viele verschiedene Perspektiven auf Informatik](http://cs4fn.org/sitemap/sitemap.php)
 
+## Raum buchen
+Eine Mail an Frau Kaufmann `Susanne.Kaufmann@htw-berlin.de` mit circa folgenden Inhalt:
+```
+Sehr geehrte Frau Kaufmann,
+
+wir (der CoderDojo Schöneweide) wollen am <DATUM> für die Zeit von <UHRZEIT> Uhr einen Workshop an der HTW veranstalten.
+Ich wollte Sie fragen, ob wir dafür einen Raum bekommen könnten?
+Der Raum WHC <RAUM> wäre günstig, aber ein anderer Raum würde auch gehen.
+
+Vielen Dank im Voraus und Beste Grüße,
+<NAME>
+```
+
 ## Pretix Workshop erstellen
 * Wenn man das zum ersten mal macht nicht alleine machen ;)
 * Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
