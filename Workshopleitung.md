@@ -205,7 +205,7 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * CS4FN: [Viele verschiedene Perspektiven auf Informatik](http://cs4fn.org/sitemap/sitemap.php)
 
 ## Raum buchen
-Eine Mail an Frau Kaufmann `Susanne.Kaufmann@htw-berlin.de` mit circa folgenden Inhalt:
+Eine Mail an Frau Kaufmann `Susanne.Kaufmann@htw-berlin.de` und `Linda.Fernsel@htw-berlin.de` im CC mit circa folgenden Inhalt:
 ```
 Sehr geehrte Frau Kaufmann,
 
