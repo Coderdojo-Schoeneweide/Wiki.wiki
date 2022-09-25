@@ -1,3 +1,5 @@
+Diese Seite fasst zusammen, was du als Mentor:in im CoderDojo Schöneweide wissen solltest.
+
 # Kinder- und Jugendschutz
 
 Der CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz. Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des Verhaltenskodex dem Kinder- und Jugendschutz verpflichtet. 
