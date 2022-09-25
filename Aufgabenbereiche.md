@@ -55,6 +55,9 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 * AWE-Organisation
 * Motiviert, aber keine Ahnung was eine gute Aufgabe für dich wäre? Wende dich an die Ansprechperson für Projektmanagement.
 
+### Teamentwicklung
+* Weiterbildungen
+
 ## Äußere Bereiche
 
 ### Analoge PR
@@ -76,6 +79,12 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 
 ### Mentoring
 * Engagement als Mentor:innen bei Workshops
+
+### Networking
+* Verbindung mit lokalen Akteur:innen in Schöneweide
+* Verbindung mit Akteur:innen in IT, Bildung, Informatikdidaktik
+* Verbindung mit anderen deutschsprachigen Dojos
+* Verbindung mit der CoderDojo Community
 
 ### Workshoprahmenplanung
 * Überblick über alle Workshops und ihren Rahmen (Zeit, Ort, Leitung, Thema, ...)
