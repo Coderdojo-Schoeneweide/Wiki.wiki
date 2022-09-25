@@ -1,4 +1,5 @@
 # Eine gute Dojo-Veranstaltung (Präsenz) - Kriterienkatalog
+Dieser Kriterienkatalog hilft dir, einen Workshop zu planen und ihn im Nachhinein zu evaluieren. Er stellt einen idealen Workshop dar, daher ist es völlig in Ordnung, wenn nicht alle Kriterien erfüllt werden.
 
 ## Organisation
 ### Ablauf
