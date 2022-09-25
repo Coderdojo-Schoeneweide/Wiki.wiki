@@ -7,60 +7,90 @@ Personen, die besonders aktiv in einembestimmten Bereich sind, agieren als Anspr
 Sie koordinieren die Aufgaben des Bereichs und können gefragt werden, wenn etwas unklar ist.
 Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive eingesehen werden.
 
-## Human Resources (HR)
-* Kümmert sich ums On- und Offboarden der Mitglieder.
-* Falls ihr am Anfang nicht genau wisst, was los ist, einfach die Ansprechperson für HR fragen.
-* Wenn du nicht mehr mitmachen möchtest, auch der Ansprechperson für HR bescheid geben.
+## Innere Bereiche
 
-## Projektmanagement
-* Überblick über Alles
-* Organisiert Team-Treffen
-* Hilft dem Team, sich selbst zu leiten
-* Wenn ihr nicht wisst, wo noch was zu tun ist, könnt ihr die Ansprechperson für Projektmanagement fragen.
+### Didaktik
+* Workshopskonzepte festhalten und verwalten
+* Auf der Suche nach Inspiration? Neue Workshop-Idee? Wende dich an die Ansprechperson für Didaktik.
 
-## Workshoprahmenplanung
-* Überblick, wann welcher Workshop stattfindet und wer ihn leitet
-* Organisiert Mentor:innen
-* Organisiert Workshopleiter:innen
-* Du möchtest als Zuschauer bei einem Workshop mitmachen, als Mentor:in teilnehmen oder sogar selbst einen durchführen? Frag die Ansprechperson für Workshoprahmenplanung.
+### Happiness
+* Teamevents organisieren (z.B. Spieleabende)
+* Überblick über Arbeitsbelastung und Zufriedenheit des Teams
+* Einsam? Unglücklich? Wende dich an die Ansprechperson für Happiness.
 
-## Mentoring
-* Mitglieder in diesem Arbeitsbereich helfen bei Workshops als Mentor:innen
+### Human Resources (HR)
+* Überblick über Mitglieder
+* Onboarding
+* Zugangsverwaltung
+* Offboarding
+* Neu oder nicht-so-neu und keine Ahnung was los ist? Deine Zeit bei CoderDojo ist zu Ende? Wende dich an die Ansprechperson für HR.
 
-## Informationsmanagement
-* Pflegt Leitfäden, unser Wiki, unseren Google-Drive und wichtige Dokumente.
+### Finanzen
+* Budgetverwaltung
+* Rechnungsverwaltung
+* Du benötigst Geld für dein CoderDojo-Projekt (z.B. Workshopmaterial, Druckkosten)? Wende dich an die Ansprechperson für Finanzen.
 
-## Corporate Identity
-* Verwaltet unser Corporate Design
-* Kümmert sich, um Gleichstellung und Inklusion in unseren Workshops
-* Sorgt für den Roten Faden bei unserer Außendarstellung nicht nur im Bezug auf Design, sondern auch bezüglich Inhalt
-
-## Digitale PR
-* Wir kündigen unsere Workshops auf Social Media an und machen auch sonst auf unterschiedlichen Plattformen Posts.
-
-## Didaktik
-* Hier geht es darum Workshopskonzepte festzuhalten und zu verwalten.
-* Falls du dich inspieren lassen möchtest oder neue Ideen für Workshops hast, die Ansprechperson für Didaktik fragen.
-
-## Videoproduktion
-* Wir produzieren Erklärvideos und Videos über die Workshops, die wir gemacht haben.
-
-## Analoge PR
-* Wir erstellen Flyer, Plakate und andere "analoge PR". 
-* Überblick über "Verteilkanäle"/ "Werbestandorte"
-
-## Material
-* Mittlerweile haben wir einiges didaktisches Material, wie Raspberry Pies, mBots und weiteres.
-* Wenn du etwas brauchst oder eine gute Quelle für neues Material kennst, melde dich bei der Ansprechperson.
-
-## Webentwicklung
-* Wie verwalten eine kleine Webseite auf der wir über unsere Workshops berichten und uns vorstellen.
-* Du möchtest einen Blogartikel schreiben oder die Webseite weiterentwicklen? Wende dich an die Ansprechperson von Webentwicklung.
+### Informationsmanagement
+* Leitfäden pflegen
+* Wiki administrieren
+* Drive organisation
+* Back-Ups durchführen
 
 ## Kooperationen
 * Wir haben einige Kooperationen mit anderen Institutionen, für die unterschiedliche Leute verantwortlich sind.
 * Einen Überblick über aktuelle Kooperationen findest du im Drive (Spreadsheet "Kooperationen")
 
-## Happiness
-* Organisiert Teamevents wie Spieleabende und sorgt sich um Zwischenmenschliches.
-* Ihr könnt auch selbst sowas organisieren :)
+## Material
+* Inventarliste pflegen
+* Materialbeschaffung
+* Materialpflege (z.B. Updates, Organisation)
+* Organisation des CoderDojo WLAN für Workshops
+* Du benötigst WLAN für deinen Workshop, Aufgabenblätter, oder etwas anderes? Wende dich an die Ansprechperson für Material.
+
+### Projektmanagement
+* Überblick über alles
+* Verwaltung der Arbeitsumgebung (Trello usw.)
+* Verwaltung der Arbeitsorganisation (Meetings, Prozesse)
+* Kommunikation über momentanen Arbeitsstand (Newsletter)
+* AWE-Organisation
+* Motiviert, aber keine Ahnung was eine gute Aufgabe für dich wäre? Wende dich an die Ansprechperson für Projektmanagement.
+
+## Äußere Bereiche
+
+## Analoge PR
+* Flyer, Plakate
+* Sticker und weiterer Merch
+* Design, Druck, Verteilung
+
+## Corporate Identity
+* Identifizieren und Fördern unserer Werte (z.B. Diversität)
+* Corporate Design
+* Presseleitfaden
+
+## Digitale PR
+* Social Media Posts zu Teamaktivität und Workshops planen, designen und posten
+* Instagram, Facebook, YouTube, Nebenan
+* Reels planen (mit Videoproduktion)
+* Newsletter für Eltern
+* Werbung über kooperierende Einrichtungen, Emailverteiler, Gruppen (z.B. HTW)
+
+## Mentoring
+* Engagement als Mentor:innen bei Workshops
+
+## Workshoprahmenplanung
+* Überblick über alle Workshops und ihren Rahmen (Zeit, Ort, Leitung, Thema, ...)
+* Mentor:innen-Organisation
+* Workshopleiter:innen-Organisation
+* Lust, bei einem Workshop zuzuschauen oder zu helfen? Traust du dich, einen Workshop zu leiten? Wende dich an die Ansprechperson für Workshoprahmenplanung.
+
+## Videoproduktion
+* Tutorials produzieren
+* Reels produzieren (Mit Digitale PR)
+* Videos für Teammitglieder erstellen (z.B. über Trello)
+
+## Webentwicklung
+* Pflege der Website
+* Pflege der LaTeX Dokumente, deren PDFs in die Webseite eingebunden werden
+* Posten von Blogartikeln auf der Website
+* Weiterentwicklung der Website
+* Entwicklung weiterer Web-Tools (z.B. Email-Template)
