@@ -1,6 +1,10 @@
 # Kinder- und Jugendschutz
 
-Der CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz. Du musst deiner Dojo-Leitung vor dem Start deiner Tätigkeit als Mentor ein erweitertes polizeiliches Führungszeugnis vorlegen. Deine Daten werden nicht weitergegeben. Bei einmaligen Engagement als Mentor reicht es wenn du eine Selbstverpflichtungserklärung unterschreibst (bzw. als Zwischenlösung während du auf dein Zeugnis wartest). Alle Dokumente können digital verschickt werden.
+Der CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz. Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des Verhaltenskodex dem Kinder- und Jugendschutz verpflichtet. 
+
+Du musst deiner Dojo-Leitung vor dem Start deiner Tätigkeit als Mentor:in ein erweitertes polizeiliches Führungszeugnis vorlegen. Bei einmaligen Engagement als Mentor reicht es wenn du eine Selbstverpflichtungserklärung unterschreibst (bzw. als Zwischenlösung während du auf dein Zeugnis wartest). Alle Dokumente können digital unterschrieben und verschickt werden. 
+
+Der Stand der Kinder- und Jugenschutzabfragen wird im Drive in der Datei "KiJuSchuCheck" gespeichert. Deine Daten werden nicht weitergegeben. 
 
 **Vorgehen**:
 
