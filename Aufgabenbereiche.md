@@ -7,6 +7,10 @@ Personen, die besonders aktiv in einembestimmten Bereich sind, agieren als Anspr
 Sie koordinieren die Aufgaben des Bereichs und können gefragt werden, wenn etwas unklar ist.
 Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive eingesehen werden.
 
+## Kooperationen
+* Wir haben einige Kooperationen mit anderen Institutionen, für die unterschiedliche Leute verantwortlich sind.
+* Einen Überblick über aktuelle Kooperationen findest du im Drive (Spreadsheet "Kooperationen")
+
 ## Innere Bereiche
 
 ### Didaktik
@@ -36,11 +40,7 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 * Drive organisation
 * Back-Ups durchführen
 
-## Kooperationen
-* Wir haben einige Kooperationen mit anderen Institutionen, für die unterschiedliche Leute verantwortlich sind.
-* Einen Überblick über aktuelle Kooperationen findest du im Drive (Spreadsheet "Kooperationen")
-
-## Material
+### Material
 * Inventarliste pflegen
 * Materialbeschaffung
 * Materialpflege (z.B. Updates, Organisation)
@@ -57,38 +57,38 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 
 ## Äußere Bereiche
 
-## Analoge PR
+### Analoge PR
 * Flyer, Plakate
 * Sticker und weiterer Merch
 * Design, Druck, Verteilung
 
-## Corporate Identity
+### Corporate Identity
 * Identifizieren und Fördern unserer Werte (z.B. Diversität)
 * Corporate Design
 * Presseleitfaden
 
-## Digitale PR
+### Digitale PR
 * Social Media Posts zu Teamaktivität und Workshops planen, designen und posten
 * Instagram, Facebook, YouTube, Nebenan
 * Reels planen (mit Videoproduktion)
 * Newsletter für Eltern
 * Werbung über kooperierende Einrichtungen, Emailverteiler, Gruppen (z.B. HTW)
 
-## Mentoring
+### Mentoring
 * Engagement als Mentor:innen bei Workshops
 
-## Workshoprahmenplanung
+### Workshoprahmenplanung
 * Überblick über alle Workshops und ihren Rahmen (Zeit, Ort, Leitung, Thema, ...)
 * Mentor:innen-Organisation
 * Workshopleiter:innen-Organisation
 * Lust, bei einem Workshop zuzuschauen oder zu helfen? Traust du dich, einen Workshop zu leiten? Wende dich an die Ansprechperson für Workshoprahmenplanung.
 
-## Videoproduktion
+### Videoproduktion
 * Tutorials produzieren
 * Reels produzieren (Mit Digitale PR)
 * Videos für Teammitglieder erstellen (z.B. über Trello)
 
-## Webentwicklung
+### Webentwicklung
 * Pflege der Website
 * Pflege der LaTeX Dokumente, deren PDFs in die Webseite eingebunden werden
 * Posten von Blogartikeln auf der Website
