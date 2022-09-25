@@ -3,23 +3,35 @@
 Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst.
 
 ## Die wichtigsten Veranstaltungsregeln
-1. Online-Veranstaltungen werden von der:dem Veranstaltungsleiter:in mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
-2. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
-3. Die Hälfte der Tickets einer Veranstaltung sind “M-Tickets”, die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
-4. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
-5. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
-6. Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
-7. Bei Fehlverhalten des Kindes wird dieses nicht angeschrieen, sondern auf sein:ihr Fehlverhalten hingewiesen. Bei weiteren Störungen werden Erziehungsberechtigte über die von ihnen angegebenen Kontaktdaten kontaktiert (falls sie nicht vor Ort sind) und gebeten, ihr Kind aus der Veranstaltung zu nehmen. 
-8. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
-9. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
-10. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
-11. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
-12. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.
+1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
+1. Die Hälfte der Tickets einer Veranstaltung sind "M-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
+1. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
+1. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
+1.  Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
+1. Bei Fehlverhalten des Kindes wird dieses nicht angeschrieen, sondern auf sein:ihr Fehlverhalten hingewiesen. Bei weiteren Störungen werden Erziehungsberechtigte über die von ihnen angegebenen Kontaktdaten kontaktiert (falls sie nicht vor Ort sind) und gebeten, ihr Kind aus der Veranstaltung zu nehmen. 
+1. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
+1. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
+1. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
+1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
+1. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.. 1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
+1. Die Hälfte der Tickets einer Veranstaltung sind "M-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
+1. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
+1. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
+1. Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
+1. Bei Fehlverhalten des Kindes wird dieses nicht angeschrieen, sondern auf sein:ihr Fehlverhalten hingewiesen. Bei weiteren Störungen werden Erziehungsberechtigte über die von ihnen angegebenen Kontaktdaten kontaktiert (falls sie nicht vor Ort sind) und gebeten, ihr Kind aus der Veranstaltung zu nehmen. 
+1. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
+1. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
+1. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
+1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
+1. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.
 
-## Präsenz
-13. Es können nach den geltenden Hygienebedingungen Präsenz-Workshops durchgeführt werden. Dabei muss sich an das [Hygienekonzept](https://coderdojo-schoeneweide.github.io/docs/hygienekonzept.pdf) gehalten werden. Bei einem Workshop in der HTW gilt das [Hygienekonzept der HTW](https://www.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_IIC_-_Service-Pool/HRK_Veranstaltungen_HTW_Berlin_-_06.10.2021.pdf).
-14. Bei Präsenz-Workshops muss der:die Workshopleiter:in wissen, wo Notausgänge und Erste-Hilfe-Koffer zu finden sind.
-15. Der:die Workshopleiter:in muss Mitglied im CoderDojo Deutschland e.V. sein, wenn er:sie die Haftpflichtversicherung des Vereins nutzen möchte, statt persönlich haftbar zu sein.
+### Online
+1. Online-Veranstaltungen werden von der:dem Veranstaltungsleiter:in mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
+
+### Präsenz
+1. Es können nach den geltenden Hygienebedingungen Präsenz-Workshops durchgeführt werden. Dabei muss sich an das [Hygienekonzept](https://coderdojo-schoeneweide.github.io/docs/hygienekonzept.pdf) gehalten werden. Bei einem Workshop in der HTW gilt das [Hygienekonzept der HTW](https://www.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_IIC_-_Service-Pool/HRK_Veranstaltungen_HTW_Berlin_-_06.10.2021.pdf).
+1. Bei Präsenz-Workshops muss der:die Workshopleiter:in wissen, wo Notausgänge und Erste-Hilfe-Koffer zu finden sind.
+1. Der:die Workshopleiter:in muss Mitglied im CoderDojo Deutschland e.V. sein, wenn er:sie die Haftpflichtversicherung des Vereins nutzen möchte, statt persönlich haftbar zu sein.
 
 ## How to Workshop organisieren
 1. Thema auswählen
@@ -35,26 +47,26 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 11. Workshop auf der Pretix ankündigen (spätestens 2 Wochen im voraus) (siehe [Pretix Workshop erstellen](#pretix-workshop-erstellen))
 12. Delegieren an PR: Erstellen eines Instagram-Kachels als Werbeposter
 13. Delegieren an PR: Facebook und Instagram Posts erstellen
-14. Delegieren an PR: Post auf [ytti](https://www.ytti.de/veranstaltung-eintragen/) erstellen
+14. Delegieren an PR: Weitere Werbung für Workshop (z.B. HTW Verteiler, Nebenan, ...)
 15. Workshopablauf planen
 16. Material für Workshop erstellen (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…)
-17. WLAN Gastzugänge beantragen (falls erforderlich) (siehe [hier](#htw-berlin))
+17. WLAN-Verfügbarkeit sicherstellen (falls erforderlich) (siehe [hier](#htw-berlin))
 18. Mentoring-Crashkurs durchführen
 19. Festlegen, wer den Workshop dokumentiert (Bilder machen, Links sammeln)
 20. Am Tag vor dem Workshop prüfen, ob alle Teilnehmenden Workshoport über Pretix-Mail versendet bekommen haben
 21. Delegieren an Dojo-Leiterin: Überprüfen, dass Teilnahmebedingungen aller angemeldeter Kinder vorliegen und ggf. Erinnerungsemails verschicken
 22. Am Tag des Dojos 30 Minuten eher da sein zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen
-23. Notieren, welche Kinder da sind und der Dojo-Leiterin mitteilen
+23. Anwesende Teilnehmende auf Pretix dokumentieren ("einchecken")
 24. Den Workshop moderieren
 25. Den Workshop evaluieren ([[Kriterien für eine gute Dojo-Veranstaltung]]) 
 26. Einen Text für eine Follow-Up-Email schreiben
-27. Delegieren an Dojo-Leiterin: Follow-Up-Email verschicken
+27. Delegieren an Dojo-Leitung: Follow-Up-Email verschicken
 28. Delegieren an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
 29. Falls Workshopkonzept neu war: Delegieren an PR und Webentwicklung: Eintrag auf Webseite erstellen
 
 ## Details
 ### Mentoringcrashkurse
-Ein Mentoringcrashkurs ist ein socializen-und-lernen-Event für Mentor\*innen des Workshops, bei dem Mentor\*innen 
+Ein Mentoringcrashkurs ist ein socializen-und-lernen-Event für Mentor:innen des Workshops, bei dem Mentor:innen 
 * über Ablauf und Besonderheiten des Workshops informiert werden
 * eine praktische Einführung in das Thema erhalten
 * ggf. gemeinsam Material erstellen, z.B. Beispielprojekte, Grafiken, ...
@@ -68,12 +80,14 @@ Falls möglich und gewünscht kann das Dojo in Präsenz abgehalten werden.
 Je nach Location ist dabei folgendes zu beachten:
 
 #### HTW Berlin
+Ansprechpersonen: **Bruno, Linda**
 Falls es wieder möglich sein sollte, kann man Outdoor-Veranstaltungen mit dem Veranstaltungsservice absprechen: https://www.htw-berlin.de/campus/carpe-campus-veranstaltungen-im-freien/
 
 Es können für Indoor-Veranstaltungen Räume von Linda reserviert werden. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden. Linda kann schauen, wann die Räume verfügbar sind.
 
-WLAN-Gastzugänge können [hier](https://account.htw-berlin.de/guestwifi/index) beantragt werden. Man muss dazu allerdings interner Beschäftige:r der HTW sein (Studierend reicht nicht). Linda und Bruno sind Ansprechpersonen. Man erhält dann per Mail die Login-Credentials des WLANs plus einen User und Passwort.
-Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen. Außerdem kann man prüfen lassen, ob Free WiFi Berlin in dem Raum funktioniert. Dieses Netz ist allerdings sehr langsam.
+WLAN-Gastzugänge können [hier](https://account.htw-berlin.de/guestwifi/index) beantragt werden. Man muss dazu allerdings interner Beschäftige:r der HTW sein (Studierend reicht nicht). Man erhält dann per Mail die Login-Credentials des WLANs plus einen User und Passwort.
+
+Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen. Außerdem kann man prüfen lassen, ob Free WiFi Berlin in dem Raum funktioniert. Dieses Netz ist allerdings sehr langsam. Ansprechperson für Raspberry WLAN ist Ilja.
 
 #### Remili
 Ansprechpartnerin: **Fenja**
@@ -84,7 +98,7 @@ Kontakt: Jan: 01631643272 oder Eric: 03053213979
 Benötigt werden: Sitzdecken, Verteilerkabel, evtl großer Bildschirm für Show and Tell
 
 #### Sofatutor
-Ansprechpartnerin: **Jane**
+Ansprechpartnerin: **Linda** 
 
 Sofatutor bietet die Möglichkeit ihre Office-Räumlichkeiten für Indoor-Workshops zu nutzen.
 Das Office bietet eine offene Küche mit einer kleinen Tribühne zu einer Leinwand gerichtet (für Präsentationen).
@@ -99,19 +113,19 @@ Aus Datenschutzgründen nutzen wir BBB der HTW: join.rz.htw-berlin.de
 * Stelle den Raum so ein, dass User Kamera und Mikrofon aktivieren können
 
 ## Länge und Ablauf des Workshop
-Bei Online-Workshops hat sich folgender Aufbau bewährt:
+Bei Workshops hat sich folgender Aufbau bewährt:
 
 * -0:15 - 0:00 - Einlass
 * 0:00 - 0:05 - Begrüßung
 * 0:05 - 0:15 - Vorstellungsrunde
 * 0:15 - 0:30 - Einführung in das Workshopthema
-* 0:30 - 1:45 - Projektarbeit (falls online: in Breakout-Rooms)
+* 0:30 - 1:30 - Projektarbeit (falls online: in Breakout-Rooms)
 * 1:30 - 1:45 - Show-Time
 
 Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
 
-### Einlass
-* Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder “anstehen” können Kinder reingelassen werden
+### Einlass bei Online-Workshops
+* Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder "anstehen" können Kinder reingelassen werden
 * Durch frühen Einlass können technische Probleme gleich erkannt und beseitigt werden
 
 ### Begrüßung
@@ -153,6 +167,7 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 | 5./6.  | 1:8         | 1:4        |
 | 7.-9.  | 1:10        | 1:6        |
 | >= 9.  | 1:15        | 1:8        |
+
 ## Moderation
 * Auf die Zeit achten
 * Offtopic-Diskussionen managen
@@ -177,7 +192,7 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 
 * **Niedrige-Hürden-Regel:** Manche Kinder haben keinen Laptop, kein WLAN, kein Mikro oder keine Betreuungsperson, die ihnen hilft oder deutsch kann. Versuche Möglichkeiten zu finden, diese Kinder trotzdem mit einzubeziehen. Zum Beispiel durch Leihlaptops, Unplugged-Activities, PocketCode (Programmieren auf dem Smartphone)
 
-* Anfänger\*innen, v.a. Kinder, haben keine Vorstellung davon, wie schnell man wie viel umsetzen kann - daher kann bei falscher Anleitung das Projekt schief laufen, die Kinder demotiviert und enttäuscht werden
+* Anfänger:innen, v.a. Kinder, haben keine Vorstellung davon, wie schnell man wie viel umsetzen kann - daher kann bei falscher Anleitung das Projekt schief laufen, die Kinder demotiviert und enttäuscht werden
 
 * Ziel eines Workshops sollte ein fertiges Projekt sein, das motiviert und macht stolz. Was "fertig" heißt ist eine beliebig definierbar. Wenn Kinder nicht "fertig" wurden hebe hervor was sie alles geschafft haben, lass sie zusammenfassen was sie gelernt haben und ermutige sie, für sich nach dem Workshop weiterzumachen.
 
