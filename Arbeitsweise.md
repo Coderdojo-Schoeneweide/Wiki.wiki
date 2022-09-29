@@ -24,12 +24,20 @@ Backlog auswählen, dir selbst oder anderen zuordnen und in „Next Sprint“, �
   Zu Beginn jedes Semesters wird ein gemeinsames Trello-Board erstellt. Übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern werden übertragen.
 
 
-Es gibt sechs Haupt-Kategorien:
+Es gibt verschiedene Kategorien:
 
 **Meetings & Events**
 
 > Workshops und Teamveranstaltungen, sowohl konkret geplante als auch Ideen und
 Empfehlungen.
+
+**Allgemeines**
+
+Krimskrams, Trallala und Rampampam? Das ist die perfekte Kategorie für Aufgaben, die nicht in die anderen Kategorien passen.
+
+**Vision**
+
+Im August haben wir als Team einen Visiontag durchgeführt und und Gedanken für unsere weitere Zusammenarbeit gemacht. Einige Ideen und Verbesserungsvorschläge haben wir in Aufgabenbündel definiert und als to-do auf Karten geschrieben. Bei einigen Aufgaen sind bereits Leute eingeteilt. Schließ dich ihnen doch gern an und hilf mit oder suche dir eine eigene Aufgabe aus.
 
 **Needs Refinement**
 
@@ -51,10 +59,19 @@ Empfehlungen.
 
 > Aufgaben, die erledigt wurden
 
-***
+**Vergangene Meetings**
+
+Hier findest du Meetings,  die bereits durchgeführt wurden sind, falls du mal nicht dabei sein konntest und/oder etwas nachlesen möchtest.
+
+**Auf Eis**
+
+Wir haben ganz viele großartige Ideen,  aber nicht alle können unmittelbar realisiert werden. Hier findest du Aufgaben,  die aus verschiedenen Gründen erstmal zurück gestellt worden sind. Fällt dir eine Karte auf, die sich jetzt (wieder) realisieren lässt? Dan  tau sie gerne auf!
+
+**Templates**
+
+Hier sind wichtige Templates zu finden, die wir immer wieder brauchen. Du kannst ganz einfach welche hinzugefügt. Bitte lege die Dateien zusätzlich noch im GoogleDrive zur Sicherheit im jeweiligen Ordner ab.
 
 ***
-
 ***
 
 # Matrix || Element
