@@ -6,20 +6,20 @@ Online-Tool zur Projektverwaltung und -organisation
 ***
 
 ### Wofür nutzen wir es?
-Aufgaben notieren, verwalten, Personen zuordnen.
+Aufgaben & Ideen notieren und verwalten, Personen und Kategorien zuordnen
 
 ***
 
 ### Wann benutzen wir es?
-Vor allem während der Sprint-Meetings. Man kann trotzdem jederzeit eine Aufgabe aus dem
-Backlog auswählen, sich selbst zuordnen und in „Next Sprint“, „In Progress“ oder
+Vor allem während der Sprint-Meetings. Du kannst trotzdem jederzeit eine Aufgabe aus dem
+Backlog auswählen, dir selbst oder anderen zuordnen und in „Next Sprint“, „In Progress“ oder
 „Done“ verschieben.
 
 ***
 
 ### Wie benutzen wir es?
 
-  _Kleiner Fun-Fact: Man kann auf Trello mit Markdown arbeiten._
+  _Kleiner Fun-Fact: Wir können auf Trello mit Markdown arbeiten._
 
   Zu Beginn jedes Semesters wird ein gemeinsames Trello-Board erstellt. Übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern werden übertragen.
 
@@ -37,7 +37,7 @@ Empfehlungen.
 
 **Backlog**
 
-> Aufgaben, die noch nicht zugeteilt wurden. Daraus kann man sich jederzeit welche aussuchen. Je kleiner die Zahl am Anfang, desto geringer der geschätzte Aufwand. Momentan sind die Aufgaben außerdem nach Relevanz sortiert, die wichtigen Aufgaben stehen ganz oben.
+> Aufgaben, die noch nicht zugeteilt wurden. Daraus können sich jederzeit welche ausgesucht werden. Je kleiner die Zahl am Anfang, desto geringer der geschätzte Aufwand. Momentan sind die Aufgaben außerdem nach Relevanz sortiert, die wichtigen Aufgaben stehen ganz oben.
 
 **Next Sprint**
 
@@ -145,10 +145,7 @@ Ein Sprint-Meeting besteht aus drei Teilen:
 
 ### Protokollführung
 
-Bei jedem Sprint-Meeting wird eine Person zum Protokollführen bestimmt. Das Protokoll wird meistens auf Trello mit Hilfe von Markdown verfasst. Am Anfang steht immer, um den wievielten Sprint es sich handelt, das Datum und die Namen aller Teilnehmenden. Danach wird nur in Review, Planning und Retro unterteilt. Es wird in Stichpunkten geschrieben und wenn es für bestimmte Aufgaben Ansprechpersonen gibt, werden diese in eckigen Klammern am Ende hinzugefügt.
-
-Bei der Retro wird nur kurz beschrieben, wie es der Person geht und nicht so persönliche Sachen notiert.
-Nach dem Meeting wird auf Slack ein Link zum Protokoll geschickt.
+Bei jedem Sprint-Meeting wird eine Person zum Protokollführen bestimmt. Das Protokoll wird meistens auf Trello mit Hilfe von Markdown verfasst. Am Anfang steht immer, um den wievielten Sprint es sich handelt, das Datum und die Namen aller Teilnehmenden. Danach wird nur in Review, Planning und Retro unterteilt. Es wird in Stichpunkten geschrieben und wenn es für bestimmte Aufgaben Ansprechpersonen gibt, werden diese in eckigen Klammern am Ende notiert. 
 
 ***
 
@@ -158,6 +155,6 @@ Nach dem Meeting wird auf Slack ein Link zum Protokoll geschickt.
 
 # Co-Working
 
-Wenn Aufgaben anstehen, aber man nicht so motiviert ist, kann man auf Slack im Co-Working-Orga Channel einfach Leute fragen, ob sie Lust haben, sich zu einer bestimmten Zeit (online) zu treffen und an Aufgaben zu arbeiten.
+Wenn Aufgaben anstehen, aber man nicht so motiviert ist, kannst du dich mit anderen über den Channel "Zufällig" treffen und einfach Leute fragen, ob sie Lust haben, sich zu einer bestimmten Zeit (online) zu treffen und an Aufgaben zu arbeiten.
 
 Wie genau so ein Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
