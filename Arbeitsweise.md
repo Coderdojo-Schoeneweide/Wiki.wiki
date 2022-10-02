@@ -140,13 +140,13 @@ Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board f�
 
 ***
 
-# Sprint-Meetings
+# Stand-Up-Meetings
 
 ### Ablauf
 
-Sprint Meetings finden regelmäßig statt und dienen dazu, Aufgaben zu koordinieren und sich als Team auszutauschen. Bisher wurden sie alle zwei Wochen durchgeführt und haben etwa eine Stunde gedauert. Bei mehr Teilnehmenden kann es sein, dass es etwas länger dauern wird.
+Stand-ups finden regelmäßig statt und dienen dazu, Aufgaben zu koordinieren und sich als Team auszutauschen. Bisher wurden sie alle zwei Wochen durchgeführt und haben etwa eine Stunde gedauert. Bei mehr Teilnehmenden kann es sein, dass es etwas länger dauern wird.
 
-Ein Sprint-Meeting besteht aus drei Teilen:
+Ein Stand-up besteht aus drei Teilen:
 
 **Review**
 
@@ -172,6 +172,6 @@ Bei jedem Sprint-Meeting wird eine Person zum Protokollführen bestimmt. Das Pro
 
 # Co-Working
 
-Wenn Aufgaben anstehen, aber man nicht so motiviert ist, kannst du dich mit anderen über den Channel "Zufällig" treffen und einfach Leute fragen, ob sie Lust haben, sich zu einer bestimmten Zeit (online) zu treffen und an Aufgaben zu arbeiten.
+Wenn Aufgaben anstehen, aber man nicht so motiviert ist, kannst du dich mit anderen über den Channel "Zufällig" treffen und einfach Leute fragen, ob sie Lust haben, sich zu einer bestimmten Zeit (online) zu treffen und an Aufgaben zu arbeiten. Seit neustem findet es offiziell jede Woche ab 16 Uhr statt und ist als Art Teamtreff zu sehen.
 
 Wie genau so ein Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
