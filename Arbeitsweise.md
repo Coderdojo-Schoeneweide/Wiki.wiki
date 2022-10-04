@@ -124,6 +124,7 @@ Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board f�
 ***
 
 ***
+
 # Wiki
 
 ### Was genau ist das?
@@ -154,6 +155,34 @@ Für Schreibrechte benötigt man:
 **Seiten hinzufügen**: Eine Seite fehlt? Füge sie mit hinzu!
 
 **Feedback einholen**: Hol die Feedback für deine Arbeit, im "Feedback" Channel auf Matrix.
+
+***
+
+***
+
+# Google Drive
+
+### Was genau ist das?
+
+Ein Cloud-Datenspeicher
+
+***
+
+### Wofür nutzen wir es?
+
+Für Tabellendokumente, Bildmaterial, Workshopplänen in Progress, PDFS und größeren Dateien und dem Speichern von Informationen, die nicht außerhalb des Teams bekannt sein sollen.
+
+***
+
+### Wann benutzen wir es?
+
+So wenig wie möglich. Wenn es geht, besser das Wiki verwenden, da dieses Versionsverwaltung und Backup bietet.
+
+***
+
+### Wie benutzen wir es?
+
+Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf, dass nur die verpixelten Bilder hochgeladen werden dürfen. 
 
 ***
 
