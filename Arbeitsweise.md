@@ -225,3 +225,35 @@ Bei jedem Sprint-Meeting wird eine Person zum schreiben des Protokoll in Form ei
 Das Co-Working findet jede Woche ab 16 Uhr in WH C 577 statt. Während dessen kann man gemeinsam oder alleine an Aufgaben arbeiten und sich austauschen. Oft gibt es Naschereien. 
 
 Man kann sich auch mit anderen über den Channel "Zufällig" zu einem online Co-Working treffen. Wie genau so ein online Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
+
+***
+
+***
+
+***
+
+# Backlogpflege-Meeting
+
+Mindestens einmal im Monat findet in der Regel ein Backlogpflege-Meeting statt. Hierbei werden Karten auf Trello in "Needs Refinement" ausgearbeitet, d.h. beschrieben, mit einer Todo-Liste ausgestattet, gelablet und ggf. mit einer Deadline versehen. Der Aufwand der Karten wird geschätzt und die Karten werden nach wichtigkeit geordnet ins Backlog einsortiert.  
+
+***
+
+***
+
+***
+
+# Zukunftstreffen
+
+  _Kleiner Fun-Fact: In einem Zukunftsmeeting haben wir entschieden, von Slack zu Matrix zu wechseln._
+
+Wenn etwas entschieden werden soll (z.B. größere Anschaffungen, Ausrichtung des Teams, ...), wird dafür ein Zukunftstreffen einberufen. Hier präsentiert der:die Referent:in der Entscheidung die Argumente für und gegen etwas, zeigt Optionen auf und gibt Empfehlungen ab. Das Team diskutiert und stimmt dann direkt beim Meeting oder im Nachhinein online ab. Ein Treffen findet in der Regel während den Hauptzeiten des Co-Workings statt, und dauert je nach Thema ca. eine halbe Stunde. Jede:r kann ein Zukunftstreffen vorbereiten und einberufen.
+
+***
+
+***
+
+***
+
+# Vision-Tag
+
+Ein bis zweimal im Jahr findet der Vision-Tag statt, der mehrer Stunden in Anspruch nimmt. Hier synchronisieren die Teammitglieder ihre Vorstellungen über das CoderDojo Schöneweide, ihre Vision für die Zukunft des CoderDojos und sprechen über ihre Zusammenarbeit. Üblicherweise entstehen bei einem Vision-Tag viele neue Ideen!
