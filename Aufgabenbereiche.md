@@ -58,6 +58,10 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 ### Teamentwicklung
 * Weiterbildungen
 
+### Qualitätssicherung
+* Feedback von Teilnehmenden und Eltern einholen
+* Qualität unserer Arbeit monitoren und verbessern
+
 ## Äußere Bereiche
 
 ### Analoge PR
