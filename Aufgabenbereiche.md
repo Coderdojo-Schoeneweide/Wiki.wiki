@@ -47,6 +47,10 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 * Organisation des CoderDojo WLAN für Workshops
 * Du benötigst WLAN für deinen Workshop, Aufgabenblätter, oder etwas anderes? Wende dich an die Ansprechperson für Material.
 
+### Nachhaltigkeit 
+* Bei allen Bereichen auf Nachhaltigkeit achten
+* Projekte durchführen, die Nachhaltigkeit und Technik verbinden
+
 ### Projektmanagement
 * Überblick über alles
 * Verwaltung der Arbeitsumgebung (Trello usw.)
