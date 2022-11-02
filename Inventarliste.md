@@ -3,7 +3,7 @@
 ## Technik
 Name | Beschreibung | Anzahl
 -------- | -------- | --------
-Mehrfachstecker | Zum parallelen Laden von Laptops | 3
+3er-Mehrfachstecker | Zum parallelen Laden von Laptops | 3
 Raspberry-Pi 3 | Alternative zum Laptop oder für sonstige Projekte | 5
 Raspberry-Pi Sense HAT | Zusatzboard für RPi mit vielen Sensoren wie z.B. Gyroscope, Accelerometer, Magnetometer... (s. [Website](https://projects.raspberrypi.org/en/projects/getting-started-with-the-sense-hat/2)) | 3
 Aufladeadapter mit MiniUSB Anschluss (5V/2A) | Zum Laden von RaspberryPi oder sonstigen technischen Equipment | 5
