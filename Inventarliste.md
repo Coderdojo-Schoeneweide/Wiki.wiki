@@ -18,6 +18,7 @@ Mikro-PCs | PCs zum arbeiten, programmieren, experementieren, durchführen von W
 PC Mäuse | PC Mäuse für die Mikro-PCs | 3
 Tastaturen | Tastaturen für die Mikro-PCs | 3
 HDMI-Kabel | HDMI Kabel für die Mikro-PCs zum Anschluss an einen Monitor | 3
+Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
 
 ## Literatur
 Name | Beschreibung | Anzahl
