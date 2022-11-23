@@ -235,13 +235,11 @@ Vielen Dank im Voraus und Beste Grüße,
 ## Pretix Workshop erstellen
 * Wenn man das zum ersten mal macht nicht alleine machen ;)
 * Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
-* Unter "Veranstaltungen" nach "Template-Projekt" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
+* Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
 * Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
 * Unter "Einstellungen > Allgemein > Texte" "Text auf der Startseite" überarbeiten
 * Unter "Produkte" "Produkte" und "Kontingente" überprüfen (für die meisten Workshops sollte das so passen)
 * Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überarbeiten
-  * Betreff überarbeiten
-  * Datum überarbeiten
-  * Ort überarbeiten
+  * Ort anpassen
   * Abschickuhrzeit (unten) prüfen (sollte eigentlich so funktionieren)
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
