@@ -1,6 +1,7 @@
 # Onboarding
 
 Falls du Hilfe brauchst, melde dich bei Sahra (Kontakt auf Matrix)!
+Das Onboarding kannst du einfach auf dem OnBoard-Trello erledigen. Link hierzu auf Matrix oder Moodle.
 
 ## Das ist schon passiert...
 
