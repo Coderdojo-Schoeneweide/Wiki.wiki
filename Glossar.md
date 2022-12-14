@@ -74,6 +74,12 @@ Framework für Internetseiten, das von uns für unsere Internetseite verwendet w
 
 # M
 
+## Materialliste
+Das Material, das das CoderDojo Schöneweide besitzt, ist auf der [Inventarliste](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Inventarliste) angegeben.
+
+## Materialquellen
+Material beschaffen wir über kooperierende [Materialquellen](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Materialquellen).
+
 ## Matrix
 Quelloffenes/freies Kommunikationsplattformprotokoll. Grundlage für Chat-Programme wie [Element](#Element).
 
@@ -160,6 +166,9 @@ Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen w
 
 ## Zen
 Ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu [Pretix](#Pretix).
+
+## Zoom
+Ein Videokonferenztool, was wir häufig für digitale Teambesprechungen nutzen.
 
 ***
 
