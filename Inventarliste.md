@@ -18,6 +18,10 @@ Mikro-PCs | PCs zum arbeiten, programmieren, experementieren, durchführen von W
 PC Mäuse | PC Mäuse für die Mikro-PCs | 3
 Tastaturen | Tastaturen für die Mikro-PCs | 3
 HDMI-Kabel | HDMI Kabel für die Mikro-PCs zum Anschluss an einen Monitor | 3
+Monitore | Monitore für Mikro-PCs | 3
+Netzgeräte | Netzgeräte und Kabel für Mikro-PCs | 3
+DVI zu HDMI Kabel | DVI zu HDMI Kabel für die Monitore zu den Mikro-PCs | 2
+DVI zu HDMI Adapter | Für die Verbindung von Monitor zu Mikro-PC | 1
 Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
 HP Laptop | Ein alter HP Laptop mit Ubuntu und einigen Programmen installiert, mit Ladekabel | 1
 Lenovo Tablet | Ein langsames Lenovo Tablet mit einigen Programmen installiert | 1
