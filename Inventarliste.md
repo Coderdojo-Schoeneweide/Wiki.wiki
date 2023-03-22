@@ -1,4 +1,4 @@
-# Inventar vom CoderDojo Schöneweide
+# Inventar des CoderDojo Schöneweide
 
 ## Technik
 Name | Beschreibung | Anzahl
@@ -25,6 +25,22 @@ DVI zu HDMI Adapter | Für die Verbindung von Monitor zu Mikro-PC | 1
 Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
 HP Laptop | Ein alter HP Laptop mit Ubuntu und einigen Programmen installiert, mit Ladekabel | 1
 Lenovo Tablet | Ein langsames Lenovo Tablet mit einigen Programmen installiert | 1
+
+## Löten
+Name | Beschreibung | Anzahl
+-------- | -------- | --------
+Schmetterling | Einfaches Lötkit | 20
+Katie the Cat | Lötkit | 5
+Cat in the Box | Lötkit | 4
+Rakete | Lötkit | 2
+Axolotl | Lötkit | 1
+Dino | Lötkit | 3
+SMD Lauflicht | Schweres Lötkit | 3
+Nibble++ SMD | Schweres Lötkit | 2
+Einhorn | Lötkit | 8
+Würfel Dip | Lötkit | 3
+LED Cube | Lötkit | 3
+Eulendieb THT | Lötkit | 9
 
 ## Literatur
 Name | Beschreibung | Anzahl
