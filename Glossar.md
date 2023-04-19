@@ -23,6 +23,9 @@ CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
 ## Coding im Dojo
 Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehmenden eigene Projekte entwickeln und werden von uns unterstützt.
 Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
+
+## CoderDojo Deutschland e.V.
+Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](schoneweide.berlin@coderdojo.com).
 ***
 
 # D
