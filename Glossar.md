@@ -18,6 +18,11 @@ Das sind wir :)
 Das Coworking ist ein freiwilliges Treffen, das regelmäßig an der HTW stattfindet. Beim Coworking gibt es keine vorher festgelegten
 Aufgaben, du kannst also deine eigenen Aufgaben zusammen mit anderen bearbeiten. Es lohnt sich auch, um Mitstreiter beim
 CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
+
+
+## Coding im Dojo
+Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehmenden eigene Projekte entwickeln und werden von uns unterstützt.
+Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
 ***
 
 # D
@@ -125,6 +130,11 @@ Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos.
 ## Slack
 Kommerzielle Kommunikationsplattform. Hatten wir benutzt, bevor wir zu [Matrix](#Matrix) gewechselt sind.
 
+## Showtime
+Am Ende eines Workshop zeigen die Teilnehmenden (Kinder) was sie gemacht haben. Das passiert während der Showtime.
+
+## Stand-Up
+Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglieder des CoderDojos sagen, was sie gemacht haben. Meistens findet das Stand-Up am Ende des Coworkings statt.
 ***
 
 # T
