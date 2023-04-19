@@ -52,15 +52,21 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Tische umstellen
 * Tische desinfizieren
 * Strom Verteiler holen + auslegen
-* Materialien aufbauen (Raspberry Pis, Computer, Arduinos)
-* WLAN-Gastzugangspasswort an die Tafel schreiben
-* Die Teilnehmer:innen wissen manchmal nicht, wie man zum Raum kommt. Eine Person sollte sich vor die Location stellen und die Leute zum Eingang bringen.
+* Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
+* weitere Materialien? (Raspberry Pis, Laptops, Arduinos, Musik)
+* WLAN einrichten
+  * Dazu verwenden wir den TP-Link Router aus dem Schrank. Den Router mit dem beiliegenden LAN-Kabel an eine bestimmte LAN-Dose auf der Fensterseite anschließen. Die LAN-Dose erkennt man am blauen Aufkleber. Auch auf dem Router ist ein blauer Aufkleber (der Anschluss mit Aufschrift WAN/LAN). Der Router startet automatisch und ist unter der SSID `AP-CoderDojo` zu finden. Das WLAN-Passwort steht auf dem Router.
+  * WLAN-Passwort an die Tafel schreiben
+* Beamer anschalten, wenn man Presentation hat
+* Die Teilnehmenden unten beim Pförtner abholen
 * Empfang:
   * Prüfen, wer alles da ist
   * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
   * Coronamaßnahmen prüfen
+
 ## Nach dem Workshop
 * Ursprünglichen Zustand des Raumes wiederherstellen
+* Nachbesprechung
 
 # Sonstiges
 Registriere dich auf Pretix und tritt unserem Dojo bei, damit du dich darüber für Workshops anmelden kannst: https://pretix.com/dojosw
