@@ -10,8 +10,9 @@ Der Stand der Kinder- und Jugenschutzabfragen wird im Drive in der Datei "KiJuSc
 
 **Vorgehen**:
 
-1. [Antrag zur Gebührenbefreiung](https://docs.google.com/document/d/1-om1KKJ2EdtnLi_t9nSiB16wYh2g3dxp3-KiuAM7D98/edit?usp=sharing) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken - du bekommst ihn unterschrieben zurück
-2. [Selbstverpflichtungserklärung](https://docs.google.com/document/d/1yaloDIk6H7jg2cVzg2hUiHb3KnodxjcnjYWVASHD4qs/edit?usp=sharing) ausfüllen und unterschrieben an deiner Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com)
+1. [Einverständniserklärung zur Datenverarbeitung](https://docs.google.com/document/d/1oh29lFZzx9Y6sPzyBtn-2z1XDYeAFNsN5Jms2xE5MrE/edit?usp=sharing) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken
+1. [Antrag zur Gebührenbefreiung](https://coderdojo-schoeneweide.github.io/docs/gebuehrenbefreiungsantrag.pdf) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken - du bekommst ihn unterschrieben zurück
+2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.github.io/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an deiner Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com)
 3. Erweitertes Führungszeugnis vor Ort, online oder per Post beantragen. Dabei den Antrag zur Gebührenbefreiung vorlegen. Siehe
 https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen !!!
 4. Erweitertes Führungszeugnis an deine Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com).
@@ -51,15 +52,21 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Tische umstellen
 * Tische desinfizieren
 * Strom Verteiler holen + auslegen
-* Materialien aufbauen (Raspberry Pis, Computer, Arduinos)
-* WLAN-Gastzugangspasswort an die Tafel schreiben
-* Die Teilnehmer:innen wissen manchmal nicht, wie man zum Raum kommt. Eine Person sollte sich vor die Location stellen und die Leute zum Eingang bringen.
+* Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
+* weitere Materialien? (Raspberry Pis, Laptops, Arduinos, Musik)
+* WLAN einrichten
+  * Dazu verwenden wir den TP-Link Router aus dem Schrank. Den Router mit dem beiliegenden LAN-Kabel an eine bestimmte LAN-Dose auf der Fensterseite anschließen. Die LAN-Dose erkennt man am blauen Aufkleber. Auch auf dem Router ist ein blauer Aufkleber (der Anschluss mit Aufschrift WAN/LAN). Der Router startet automatisch und ist unter der SSID `AP-CoderDojo` zu finden. Das WLAN-Passwort steht auf dem Router.
+  * WLAN-Passwort an die Tafel schreiben
+* Beamer anschalten, wenn man Presentation hat
+* Die Teilnehmenden unten beim Pförtner abholen
 * Empfang:
   * Prüfen, wer alles da ist
   * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
   * Coronamaßnahmen prüfen
+
 ## Nach dem Workshop
 * Ursprünglichen Zustand des Raumes wiederherstellen
+* Nachbesprechung
 
 # Sonstiges
 Registriere dich auf Pretix und tritt unserem Dojo bei, damit du dich darüber für Workshops anmelden kannst: https://pretix.com/dojosw

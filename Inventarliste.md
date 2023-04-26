@@ -1,4 +1,4 @@
-# Inventar vom CoderDojo Schöneweide
+# Inventar des CoderDojo Schöneweide
 
 ## Technik
 Set | Code | Name | Beschreibung | Anzahl 
@@ -26,6 +26,22 @@ Mikro-PC | MP1-3 | Monitor | Netzteilkabel | Stromversorgung für die Monitore |
 WLAN | | Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
 WLAN | | WLAN-Adapter von [TP-Link](https://www.tp-link.com/de/home-networking/adapter/tl-wn823n/) (300MBit/s) | Wird momentan für das [WLAN-AP](https://drive.google.com/file/d/1ql21Yb3fAXTC9sFmMh4mJHqhmHPWjI-j/view?usp=share_link) verwendet | 1
 WLAN | | WLAN-Router von TP-Link | Für z.B. Coding-im-Dojo oder andere Veranstaltungen, Model: TL-WR810N 300 MBit/s Wi-Fi Pocket Router/AP | 1
+## Löten
+Name | Beschreibung | Anzahl
+-------- | -------- | --------
+Schmetterling | Einfaches Lötkit | 20
+Katie the Cat | Lötkit | 5
+Cat in the Box | Lötkit | 4
+Rakete | Lötkit | 2
+Axolotl | Lötkit | 1
+Dino | Lötkit | 3
+SMD Lauflicht | Schweres Lötkit | 3
+Nibble++ SMD | Schweres Lötkit | 2
+Einhorn | Lötkit | 8
+Würfel Dip | Lötkit | 3
+LED Cube | Lötkit | 3
+Eulendieb THT | Lötkit | 9
+
 ## Literatur
 Name | Beschreibung | Anzahl
 -------- | -------- | --------

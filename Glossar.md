@@ -18,6 +18,14 @@ Das sind wir :)
 Das Coworking ist ein freiwilliges Treffen, das regelmäßig an der HTW stattfindet. Beim Coworking gibt es keine vorher festgelegten
 Aufgaben, du kannst also deine eigenen Aufgaben zusammen mit anderen bearbeiten. Es lohnt sich auch, um Mitstreiter beim
 CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
+
+
+## Coding im Dojo
+Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehmenden eigene Projekte entwickeln und werden von uns unterstützt.
+Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
+
+## CoderDojo Deutschland e.V.
+Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](schoneweide.berlin@coderdojo.com).
 ***
 
 # D
@@ -74,6 +82,12 @@ Framework für Internetseiten, das von uns für unsere Internetseite verwendet w
 
 # M
 
+## Materialliste
+Das Material, das das CoderDojo Schöneweide besitzt, ist auf der [Inventarliste](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Inventarliste) angegeben.
+
+## Materialquellen
+Material beschaffen wir über kooperierende [Materialquellen](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Materialquellen).
+
 ## Matrix
 Quelloffenes/freies Kommunikationsplattformprotokoll. Grundlage für Chat-Programme wie [Element](#Element).
 
@@ -119,6 +133,11 @@ Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos.
 ## Slack
 Kommerzielle Kommunikationsplattform. Hatten wir benutzt, bevor wir zu [Matrix](#Matrix) gewechselt sind.
 
+## Showtime
+Am Ende eines Workshop zeigen die Teilnehmenden (Kinder) was sie gemacht haben. Das passiert während der Showtime.
+
+## Stand-Up
+Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglieder des CoderDojos sagen, was sie gemacht haben. Meistens findet das Stand-Up am Ende des Coworkings statt.
 ***
 
 # T
@@ -160,6 +179,9 @@ Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen w
 
 ## Zen
 Ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu [Pretix](#Pretix).
+
+## Zoom
+Ein Videokonferenztool, was wir häufig für digitale Teambesprechungen nutzen.
 
 ***
 
