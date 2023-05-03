@@ -4,7 +4,8 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 
 ## Die wichtigsten Veranstaltungsregeln
 1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
-1. Die Hälfte der Tickets einer Veranstaltung sind "M-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
+1. Die Hälfte der Tickets einer Veranstaltung sind "Fairness-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
+1. Wir halten uns an den [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf)
 1. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
 1. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
 1.  Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
@@ -14,16 +15,6 @@ Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop
 1. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
 1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
 1. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.. 1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
-1. Die Hälfte der Tickets einer Veranstaltung sind "M-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
-1. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
-1. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
-1. Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
-1. Bei Fehlverhalten des Kindes wird dieses nicht angeschrieen, sondern auf sein:ihr Fehlverhalten hingewiesen. Bei weiteren Störungen werden Erziehungsberechtigte über die von ihnen angegebenen Kontaktdaten kontaktiert (falls sie nicht vor Ort sind) und gebeten, ihr Kind aus der Veranstaltung zu nehmen. 
-1. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
-1. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
-1. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
-1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
-1. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.
 
 ### Online
 1. Online-Veranstaltungen werden von der:dem Veranstaltungsleiter:in mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
@@ -83,11 +74,9 @@ Je nach Location ist dabei folgendes zu beachten:
 Ansprechpersonen: **Bruno, Linda**
 Falls es wieder möglich sein sollte, kann man Outdoor-Veranstaltungen mit dem Veranstaltungsservice absprechen: https://www.htw-berlin.de/campus/carpe-campus-veranstaltungen-im-freien/
 
-Es können für Indoor-Veranstaltungen Räume von Linda reserviert werden. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden. Linda kann schauen, wann die Räume verfügbar sind.
+Es können für Indoor-Veranstaltungen Räume von Bruno oder Linda reserviert werden. Überlicherweise ist das WH C 577. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
 
-WLAN-Gastzugänge können [hier](https://account.htw-berlin.de/guestwifi/index) beantragt werden. Man muss dazu allerdings interner Beschäftige:r der HTW sein (Studierend reicht nicht). Man erhält dann per Mail die Login-Credentials des WLANs plus einen User und Passwort.
-
-Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen. Außerdem kann man prüfen lassen, ob Free WiFi Berlin in dem Raum funktioniert. Dieses Netz ist allerdings sehr langsam. Ansprechperson für Raspberry WLAN ist Ilja.
+Für WLAN gibt es einen Router im üblichen Raum. 
 
 #### Remili
 Ansprechpartnerin: **Fenja**
@@ -96,14 +85,6 @@ Einfach bei Remili anrufen und nachfragen, ob wir dürfen. Wir können dann drau
 Kontakt: Jan: 01631643272 oder Eric: 03053213979
 
 Benötigt werden: Sitzdecken, Verteilerkabel, evtl großer Bildschirm für Show and Tell
-
-#### Sofatutor
-Ansprechpartnerin: **Linda** 
-
-Sofatutor bietet die Möglichkeit ihre Office-Räumlichkeiten für Indoor-Workshops zu nutzen.
-Das Office bietet eine offene Küche mit einer kleinen Tribühne zu einer Leinwand gerichtet (für Präsentationen).
-Dahinter gibt es mehrere längere Tische für Einzelarbeit oder Gruppenarbeit. Toiletten und die Küche können benutzt werden.
-Auch die kostenlose Nutzung von Getränken wurde angeboten und kann auch gerne beim nächsten Mal angefragt werden. 
 
 ## Video-Konferenz für Online-Workshops vorbereiten
 Aus Datenschutzgründen nutzen wir BBB der HTW: join.rz.htw-berlin.de
