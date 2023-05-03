@@ -69,4 +69,4 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Nachbesprechung
 
 # Sonstiges
-Du möchtest Workshops leiten oder gestalten? Lies dir erstmal den [[Workshopleitfaden](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung)](Leitfaden Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
+Du möchtest Workshops leiten oder gestalten? Lies dir erstmal den [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
