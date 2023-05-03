@@ -74,11 +74,9 @@ Je nach Location ist dabei folgendes zu beachten:
 Ansprechpersonen: **Bruno, Linda**
 Falls es wieder möglich sein sollte, kann man Outdoor-Veranstaltungen mit dem Veranstaltungsservice absprechen: https://www.htw-berlin.de/campus/carpe-campus-veranstaltungen-im-freien/
 
-Es können für Indoor-Veranstaltungen Räume von Linda reserviert werden. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden. Linda kann schauen, wann die Räume verfügbar sind.
+Es können für Indoor-Veranstaltungen Räume von Bruno oder Linda reserviert werden. Überlicherweise ist das WH C 577. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
 
-WLAN-Gastzugänge können [hier](https://account.htw-berlin.de/guestwifi/index) beantragt werden. Man muss dazu allerdings interner Beschäftige:r der HTW sein (Studierend reicht nicht). Man erhält dann per Mail die Login-Credentials des WLANs plus einen User und Passwort.
-
-Update: Leider hat sich herausgestellt, dass die WLAN-Gastzugänge nicht zuverlässig funktionieren. USB-Tethering oder WLAN-Hotspot über Raspberry Pi sind Alternativen. Außerdem kann man prüfen lassen, ob Free WiFi Berlin in dem Raum funktioniert. Dieses Netz ist allerdings sehr langsam. Ansprechperson für Raspberry WLAN ist Ilja.
+Für WLAN gibt es einen Router im üblichen Raum. 
 
 #### Remili
 Ansprechpartnerin: **Fenja**
@@ -87,14 +85,6 @@ Einfach bei Remili anrufen und nachfragen, ob wir dürfen. Wir können dann drau
 Kontakt: Jan: 01631643272 oder Eric: 03053213979
 
 Benötigt werden: Sitzdecken, Verteilerkabel, evtl großer Bildschirm für Show and Tell
-
-#### Sofatutor
-Ansprechpartnerin: **Linda** 
-
-Sofatutor bietet die Möglichkeit ihre Office-Räumlichkeiten für Indoor-Workshops zu nutzen.
-Das Office bietet eine offene Küche mit einer kleinen Tribühne zu einer Leinwand gerichtet (für Präsentationen).
-Dahinter gibt es mehrere längere Tische für Einzelarbeit oder Gruppenarbeit. Toiletten und die Küche können benutzt werden.
-Auch die kostenlose Nutzung von Getränken wurde angeboten und kann auch gerne beim nächsten Mal angefragt werden. 
 
 ## Video-Konferenz für Online-Workshops vorbereiten
 Aus Datenschutzgründen nutzen wir BBB der HTW: join.rz.htw-berlin.de
