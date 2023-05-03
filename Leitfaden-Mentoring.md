@@ -69,6 +69,4 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Nachbesprechung
 
 # Sonstiges
-Registriere dich auf Pretix und tritt unserem Dojo bei, damit du dich darüber für Workshops anmelden kannst: https://pretix.com/dojosw
-
-Du möchtest lieber/auch Workshops leiten oder gestalten? Lies dir erstmal den [Workshopleitfaden](Leitfaden Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Weitere Fortbildungsmaßnahmen folgen. Kündige dein Interesse gern schonmal auf Matrix/bei einem Meeting/auf Trello an.
+Du möchtest Workshops leiten oder gestalten? Lies dir erstmal den [[Workshopleitfaden](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung)](Leitfaden Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
