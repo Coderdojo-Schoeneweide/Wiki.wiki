@@ -55,7 +55,7 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
 * weitere Materialien? (Raspberry Pis, Laptops, Arduinos, Musik)
 * WLAN einrichten
-  * Dazu verwenden wir den TP-Link Router aus dem Schrank. Den Router mit dem beiliegenden LAN-Kabel an eine bestimmte LAN-Dose auf der Fensterseite anschließen. Die LAN-Dose erkennt man am blauen Aufkleber. Auch auf dem Router ist ein blauer Aufkleber (der Anschluss mit Aufschrift WAN/LAN). Der Router startet automatisch und ist unter der SSID `AP-CoderDojo` zu finden. Das WLAN-Passwort steht auf dem Router.
+  * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
   * WLAN-Passwort an die Tafel schreiben
 * Beamer anschalten, wenn man Presentation hat
 * Die Teilnehmenden unten beim Pförtner abholen
