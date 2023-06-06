@@ -4,7 +4,7 @@ Bei uns gibt es viele verschiedenen Aufgabenbereiche.
 
 ## Ansprechpersonen
 Personen, die besonders aktiv in einembestimmten Bereich sind, agieren als Ansprechperson für den Bereich.
-Sie koordinieren die Aufgaben des Bereichs und können gefragt werden, wenn etwas unklar ist.
+Sie kennen sich mit dem Bereich besonders gut aus und können gefragt werden, wenn etwas unklar ist.
 Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive eingesehen werden.
 
 ## Kooperationen
