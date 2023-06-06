@@ -12,7 +12,7 @@ Aufgaben & Ideen notieren und verwalten, Personen und Kategorien zuordnen
 
 ### Wann benutzen wir es?
 Vor allem während der Sprint-Meetings. Du kannst trotzdem jederzeit eine Aufgabe aus dem
-Backlog auswählen, dir selbst oder anderen zuordnen und in "Next Sprint", "In Progress" oder
+Backlog auswählen, dir selbst oder anderen zuordnen und in "In Progress" oder
 "Done" verschieben.
 
 ***
@@ -30,11 +30,11 @@ Es gibt verschiedene Kategorien:
 
 > Workshops und Teamveranstaltungen, sowohl konkret geplante als auch Ideen und Empfehlungen.
 
-**Backlog**
+**Backlog (mögliche Todos)**
 
 > Aufgaben, die noch nicht zugeteilt und begonnen wurden. Daraus können sich jederzeit welche ausgesucht werden. Je kleiner die Zahl am Anfang, desto geringer der geschätzte Aufwand. Die Aufgaben sind außerdem nach Relevanz sortiert, die wichtigen Aufgaben stehen ganz oben.
 
-**Next Sprint**
+**In Progress**
 
 > Aufgaben, die bereits zugeordnet und begonnen wurden und bis zum nächsten Sprint Meeting erledigt werden sollen. Dokumentiere deinen Fortschritt auf deiner Karte, oder stelle Fragen. Du kannst hier auch deine Ergebnisse anhängen oder verlinken.
 
@@ -42,7 +42,7 @@ Es gibt verschiedene Kategorien:
 
 > Aufgaben, die erledigt wurden. Wenn das Sprint-Meeting dann stattfindet, wird dieser Abschnitt in Sprint X (Datum) umbenannt und eine neue Kategorie namens "Done" eröffnet.
 
-**Needs Refinement**
+**Needs Refinement (Ideensammlung)**
 
 > Aufgaben, die noch keine Aufwandsschätzung hatten und nicht ausformuliert sind. Hier kannst du alle möglichen Ideen, die dir so kommen, reinschreiben.
 
@@ -52,7 +52,7 @@ Es gibt verschiedene Kategorien:
 
 **Auf Eis**
 
-> Wir haben ganz viele großartige Ideen,  aber nicht alle können unmittelbar realisiert werden. Hier findest du Aufgaben,  die aus verschiedenen Gründen erstmal zurück gestellt worden sind. Fällt dir eine Karte auf, die sich jetzt (wieder) realisieren lässt? Dan tau sie gerne auf!
+> Wir haben ganz viele großartige Ideen,  aber nicht alle können unmittelbar realisiert werden. Hier findest du Aufgaben, die aus verschiedenen Gründen erstmal zurück gestellt worden sind. Fällt dir eine Karte auf, die sich jetzt (wieder) realisieren lässt? Dan tau sie gerne auf!
 
 **Templates**
 
@@ -196,19 +196,9 @@ Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf,
 
 Stand-ups finden regelmäßig statt und dienen dazu, Aufgaben zu koordinieren und sich als Team auszutauschen. Bisher wurden sie alle zwei Wochen durchgeführt und haben etwa eine halbe Stunde gedauert. Bei mehr Teilnehmenden kann es sein, dass es etwas länger dauern wird.
 
-Ein Stand-up besteht aus drei Teilen:
+Beim Stand-Up wird darüber gesprochen, welche Aufgaben erledigt wurden. Erledigte Aufgaben werden auf dem Trello-Board ins Done verschoben. Außerdem können Teilnehmende berichten, woran sie gerade arbeiten, oder was als nächstes ansteht. 
 
-**Review**
-
-> Hier wird darüber gesprochen, welche Aufgaben erledigt wurden. Erledigte Aufgaben werden auf dem Trello-Board ins Done verschoben.
-
-**Planning**
-
-> Wie der Name es schon vermuten lässt, geht es hier um die Planung. Es werden Aufgaben aus dem Backlog vergeben und man guckt, ob einige Aufgaben in Needs Refinement konkretisiert werden können. Außerdem können Leute eigene Ideen vorschlagen.
-
-**Retro**
-
-> Hier geht es um uns als Personen. Wir können einfach nur von uns erzählen, was momentan so ansteht oder was uns beschäftigt. Was in der Retro passiert, bleibt auch in der Retro ;)
+Diskussionen sollen nach dem Stand-Up bzw. in separat organisierten Meetings geführt werden.
 
 ### Protokollführung
 
@@ -224,7 +214,7 @@ Bei jedem Sprint-Meeting wird eine Person zum schreiben des Protokoll in Form ei
 
 Das Co-Working findet jede Woche ab 16 Uhr in WH C 577 statt. Während dessen kann man gemeinsam oder alleine an Aufgaben arbeiten und sich austauschen. Oft gibt es Naschereien. 
 
-Man kann sich auch mit anderen über den Channel "Zufällig" zu einem online Co-Working treffen. Wie genau so ein online Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
+Man kann sich auch mit anderen über den Channel "Teamtreffen" zu einem online Co-Working treffen. Wie genau so ein online Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
 
 ***
 
@@ -233,8 +223,7 @@ Man kann sich auch mit anderen über den Channel "Zufällig" zu einem online Co-
 ***
 
 # Backlogpflege-Meeting
-
-Mindestens einmal im Monat findet in der Regel ein Backlogpflege-Meeting statt. Hierbei werden Karten auf Trello in "Needs Refinement" ausgearbeitet, d.h. beschrieben, mit einer Todo-Liste ausgestattet, gelablet und ggf. mit einer Deadline versehen. Der Aufwand der Karten wird geschätzt und die Karten werden nach wichtigkeit geordnet ins Backlog einsortiert.  
+Ab und zu findet ein Backlogpflege-Meeting statt. Hierbei werden Karten auf Trello in "Needs Refinement" ausgearbeitet, d.h. beschrieben, mit einer Todo-Liste ausgestattet, gelablet und ggf. mit einer Deadline versehen. Der Aufwand der Karten wird geschätzt und die Karten werden nach wichtigkeit geordnet ins Backlog einsortiert.  
 
 ***
 
