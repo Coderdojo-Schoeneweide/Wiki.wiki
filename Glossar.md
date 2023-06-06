@@ -7,6 +7,10 @@
 ## BBB (BigBlueButton)
 Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel.
 
+
+### Blogpost
+Wir haben einen [Blog](https://coderdojo-schoeneweide.github.io/blog/). Wie du selber einen Blogpost erstellen kannst: [How to Blog](https://github.com/Coderdojo-Schoeneweide/website-hugo/blob/master/how-to-blog.md).
+
 ***
 
 # C
