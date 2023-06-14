@@ -50,3 +50,4 @@ Das MBot Buch | Ausführliches Anleitungsbuch für das mBot-Fahrroboter von Make
 Name | Beschreibung | Anzahl
 -------- | -------- | --------
 Konfetti | Vielen bunte Konfettis aus Papier für Feiern oder sonstige Veranstaltungen | nicht gezählt
+Buntstifte | bunte Holzstifte | 36
