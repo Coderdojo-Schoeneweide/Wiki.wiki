@@ -1,11 +1,14 @@
-# Snap4Arduino
+# Snap4Arduino 
+
 1. Verbinde den Mikrocontroller (bspw. Arduino MEGA 2560) mit dem Rechner
 2. Öffne Arduino IDE
 3. Führe den Firmware-Code aus
 4. Öffne Snap4Arduino
 5. Gehe auf _Arduino_ -> _Mit Board verbinden_ -> _<Port auswählen>_
 
-## Code
+
+<details>
+<summary>Arduino Code</summary>
 
 ```
 #include <Boards.h>
@@ -841,3 +844,9 @@ void loop()
 }
 
 ```
+</details>
+
+
+***
+
+# Weiteres
