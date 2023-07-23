@@ -25,21 +25,22 @@ Mikro-PC | MP1-3 | Mikro-PC Netzteil+Kabel | Stromversorgung für die Mikro-PCs 
 Mikro-PC | MP1-3 | Monitor | Netzteilkabel | Stromversorgung für die Monitore | 3
 WLAN | | Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
 WLAN | | WLAN-Router von TP-Link | Für z.B. Coding-im-Dojo oder andere Veranstaltungen, Model: TL-WR810N 300 MBit/s Wi-Fi Pocket Router/AP. Einrichtung siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md) | 1
+
+
 ## Löten
-Name | Beschreibung | Anzahl
--------- | -------- | --------
-Schmetterling | Einfaches Lötkit | 20
-Katie the Cat | Lötkit | 5
-Cat in the Box | Lötkit | 4
-Rakete | Lötkit | 2
-Axolotl | Lötkit | 1
-Dino | Lötkit | 3
-SMD Lauflicht | Schweres Lötkit | 3
-Nibble++ SMD | Schweres Lötkit | 2
-Einhorn | Lötkit | 8
-Würfel Dip | Lötkit | 3
-LED Cube | Lötkit | 3
-Eulendieb THT | Lötkit | 9
+
+| Art                      | Datum (21.07.23) |
+| ------------------------ | ---------------- |
+|                          |                  |
+| Würfel (DIP)             | 2                |
+| Eulendieb THT            | 7                |
+| LED Cube                 | 3                |
+| Regenbogen Schmetterling | 14               |
+| SMD Lauflicht            | 2                |
+| Regenbogen Einhorn 01    | 4                |
+| Nibble++ SMD             | 2                |
+| Katie the Cat!           | 3                |
+| Katze in der Box         | 2                |
 
 ## Literatur
 Name | Beschreibung | Anzahl
