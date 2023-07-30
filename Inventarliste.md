@@ -52,3 +52,6 @@ Name | Beschreibung | Anzahl
 -------- | -------- | --------
 Konfetti | Vielen bunte Konfettis aus Papier für Feiern oder sonstige Veranstaltungen | nicht gezählt
 Buntstifte | bunte Holzstifte | 36
+Klebestifte | | 3
+Schere | Rosa Bastelschere | 1
+Smartphone | Samsung Galaxy Smartphone mit SIM-Karte, als Vereins-Handy damit wir per Telefon kontaktierbar sind | 1
