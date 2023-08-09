@@ -2,7 +2,7 @@ Diese Seite fasst zusammen, was du als Mentor:in im CoderDojo Schöneweide wisse
 
 # Kinder- und Jugendschutz
 
-Der CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz. Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des Verhaltenskodex dem Kinder- und Jugendschutz verpflichtet. 
+Der [CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz](https://coderdojo-deutschland.de/kinderschutz). Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des [Verhaltenskodex](https://coderdojo-schoeneweide.github.io/docs/code-of-conduct.pdf) dem Kinder- und Jugendschutz verpflichtet. 
 
 Du musst deiner Dojo-Leitung vor dem Start deiner Tätigkeit als Mentor:in ein erweitertes polizeiliches Führungszeugnis vorlegen. Bei einmaligen Engagement als Mentor reicht es wenn du eine Selbstverpflichtungserklärung unterschreibst (bzw. als Zwischenlösung während du auf dein Zeugnis wartest). Alle Dokumente können digital unterschrieben und verschickt werden. 
 
@@ -10,7 +10,7 @@ Der Stand der Kinder- und Jugenschutzabfragen wird im Drive in der Datei "KiJuSc
 
 **Vorgehen**:
 
-1. [Einverständniserklärung zur Datenverarbeitung](https://docs.google.com/document/d/1oh29lFZzx9Y6sPzyBtn-2z1XDYeAFNsN5Jms2xE5MrE/edit?usp=sharing) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken
+1. [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.github.io/docs/einverstaendniserklaerung-datenverarbeitung.pdf) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken
 1. [Antrag zur Gebührenbefreiung](https://coderdojo-schoeneweide.github.io/docs/gebuehrenbefreiungsantrag.pdf) ausfüllen und an die Dojo-Leitung (schoeneweide.berlin@coderdojo.com) schicken - du bekommst ihn unterschrieben zurück
 2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.github.io/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an deiner Dojo-Leiterung schicken (schoeneweide.berlin@coderdojo.com)
 3. Erweitertes Führungszeugnis vor Ort, online oder per Post beantragen. Dabei den Antrag zur Gebührenbefreiung vorlegen. Siehe
@@ -43,26 +43,27 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 # Weiterbildung
 * Jedes Semester gibt es einen Mentoring101, bei dem du die Grundlagen des Mentoring lernen kannst.
 * Jedem Workshop geht in der Regel ein Crashkurs voraus, damit auch Mentor:innen, die nicht mit der Materie vertraut sind, beruhigt am Workshop mithelfen können.
+* E-Learning-Modul der Raspberry Pi Foundation: [How to mentor at a dojo?](https://projects.raspberrypi.org/en/projects/dojo-mentoring)
 * Kostenloser online MOOC Learning Creative Learning (https://lcl.media.mit.edu/)
-* Kurs "Didaktics of Media" an der HTW (IMI-M) von Prof. Weber-Wulff
 
 # Weitere Aufgaben rund um einen Workshop
 ## Vor dem Workshop
 * Schlüssel für Raum holen / aufschließen (die Person, die das macht, sollte im besten Fall etwas früher da sein)
 * Tische umstellen
-* Tische desinfizieren
+* Tische reinigen/ desinfizieren
 * Strom Verteiler holen + auslegen
 * Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
-* weitere Materialien? (Raspberry Pis, Laptops, Arduinos, Musik)
+* GGfs. weitere Materialien vorbereiten (Raspberry Pis, Laptops, Arduinos, Musik)
 * WLAN einrichten
   * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
   * WLAN-Passwort an die Tafel schreiben
-* Beamer anschalten, wenn man Presentation hat
-* Die Teilnehmenden unten beim Pförtner abholen
+* Beamer anschalten, wenn man eine Präsentation zeigen möchte
+* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn)
 * Empfang:
-  * Prüfen, wer alles da ist
+  * Prüfen, wer alles da ist und auf Pretix einchecken
+  * Namensschilder verteilen
   * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
-  * Coronamaßnahmen prüfen
+  * Ggfs. Coronamaßnahmen prüfen
 
 ## Nach dem Workshop
 * Ursprünglichen Zustand des Raumes wiederherstellen
