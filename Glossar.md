@@ -146,6 +146,9 @@ Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglie
 
 # T
 
+## Telefonnummer
+Das CoderDojo Schöneweide hat ein Telefon mit einer Telefonnummer, über das es erreichbar ist. Die Nummer ist im [Impressum](https://coderdojo-schoeneweide.github.io/impressum/) der Website zu finden.
+
 ## [Trello](https://de.wikipedia.org/wiki/Trello)
 Auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst.
 
