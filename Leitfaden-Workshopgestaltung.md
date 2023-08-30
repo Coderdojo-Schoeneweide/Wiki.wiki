@@ -8,13 +8,13 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopge
 1. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 2. Wähle ein Thema aus.
 3. Formuliere Lernziele für deinen Workshop.
-6. Lege [Länge und Workshop-Ablauf](#länge-und-ablauf-des-workshop) fest.
+6. Lege [Länge und Workshop-Ablauf](#länge-und-ablauf-des-workshop) fest. Beachte die [Didaktik-Tipps](#didaktik-tipps).
 7. Lege fest, welche Einschränkungen gelten sollen (Alter, Vorkenntnisse).
 8. Lege fest, welche technischen Voraussetzungen gelten (Benötigte Geräte, WLAN).
 3. Formuliere eine Workshop-Beschreibung.
 9. Hole Feedback zu deinem Workshop-Plan ein und überarbeite ihn.
 10. Erstelle ggfs. das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
-29. Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen.
+29. Delegiere an PR und Webentwicklung: Eintrag auf der [Webseite](https://coderdojo-schoeneweide.github.io/workshops/) erstellen.
 
 ## Länge und Ablauf des Workshop
 Bei Workshops hat sich folgender Ablauf bewährt:
