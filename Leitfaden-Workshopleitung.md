@@ -9,35 +9,28 @@ Als Workshopleiter:in bist du für die Planung und Durchführung eines CoderDojo
 5. Achte darauf, dass Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, nicht passieren. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
 6. Protokolliert Zwischenfälle und bespreche sie mit der Dojo-Leiterin (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
 
-## How to Workshop organisieren
-Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshoporganisation.
+## How to Workshopleitung
+Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopleitung.
 0. Wir empfehlen, dass du, falls du einen Workshop leiten möchtest, [Mitglied im CoderDojo Deutschland e.V. wirst](https://coderdojo-deutschland.de/vereinsmitgliedschaft), um von der Haftpflichtversicherung des Vereins zu profitieren, statt selber zu haften.
 1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
 2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
-1. Wähle ein Thema aus.
+1. Wähle einen Workshopleitfaden aus oder [gestalte selber einen Workshop](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung).
 2. Suche Mentor:innen, die dich beim Workshop unterstützen.
 3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein.
 4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team an.
-5. Formuliere eine Workshop-Beschreibung.
-6. Lege [Länge und Workshop-Ablauf](#länge-und-ablauf-des-workshop) fest.
-7. Lege fest, welche Einschränkungen gelten sollen (Alter, Vorkenntnisse).
-8. Lege fest, welche technischen Voraussetzungen gelten (Benötigte Geräte, WLAN).
-9. Hole Feedback zu deinem Workshop-Plan ein und überarbeite ihn.
 10. Organisiere einen [Ort](#ort) für den Workshop.
 11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus)
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
-16. Erstelle das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
+16. Besorge/ aktualisiere Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
 17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
 19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
 22. Sei am Tag des Dojos 30-60 Minuten eher da, zur [Vorbereitung](#Vorbereitung) und um den früheren Einlass der Teilnehmenden zu ermöglichen.
-23. Checke anwesende Teilnehmende auf Pretix ein. Diese erhalten dann später eine Follow-Up-Email.
-24. An der Workshop-Durchführung mitwirken
-25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren
+24. An der Workshop-Durchführung mitwirken. 
+25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren.
 26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
-28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
-29. Falls das Workshopkonzept neu war: Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen
+28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen.
 
 ## Mentoring-Crashkurs
 Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen des Workshops, bei dem
@@ -49,48 +42,12 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * an den [[Leitfaden Mentoring]] erinnert wird
 * alle socailizen
 
-## Länge und Ablauf des Workshop
-Bei Workshops hat sich folgender Ablauf bewährt:
-
-* -0:15 - 0:00 - Empfang
-* 0:00 - 0:05 - Begrüßung
-* 0:05 - 0:15 - Vorstellungsrunde
-* 0:15 - 0:30 - Einführung in das Workshopthema
-* 0:30 - 1:30 - Projektarbeit (falls online: in Breakout-Rooms)
-* 1:30 - 1:45 - Show-Time
-
-Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
+## Hinweise zum Workshopablauf
 
 ### Empfang
 Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 
-### Begrüßung
-* Freude über Anwesenheit der Kinder ausdrücken
-* Auch Eltern begrüßen
-* Motivation erzeugen
-* Ablauf ankündigen
 
-### Vorstellungsrunde
-* Themenbasiert & spielerisch
-* auch Leitung und Mentor:innen stellen sich vor
-
-### Einführung
-* Inspiration & Motivation sammeln, erstes Grundverständnis entwickeln
-* z.B. durch Demo, Erkunden eines Beispiels, Ausprobieren lassen, … 
-* Theorie vermeiden!
-
-### Projektarbeit
-* Geringst-möglicher Betreuungsschlüssel (geringstenfalls 1:2)
-* Kinder von Hand aufteilen und in Breakout-Rooms platzieren (z.B. nach Erfahrungsstand)
-* Kindern helfen Bildschirm und Projekte zu teilen
-* Je nach Erfahrungsstand kann es auch helfen, zu Beginn des Projektes Schritt-für-Schritt vorzugehen und dabei zunächst jeden nächsten Schritt zu erläutern
-* Ideensammeln gerne offiziell mit einbinden
-
-### Show-Time
-* Kinder bitten, ihre (auch unfertigen) Ergebnisse zu zeigen
-* eigene Ergebnisse zeigen
-* hör- und sichtbares applaudieren 
-* links zu Online-Projekten speichern für die Follow-Up-Email. 
 
 ## Ort
 Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
@@ -145,3 +102,5 @@ Folgendes ist zur Vorbereitung des BBB-Raumes zu tun:
 * Stelle den Raum so ein, dass User Kamera und Mikrofon aktivieren können
 
 Einlass bei Online-Workshops: Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder "anstehen" können Kinder reingelassen werden. Durch frühen Einlass können technische Probleme gleich erkannt und beseitigt werden.
+
+Projektarbeit bei Online-Workshops: Am besten funktioniert 1:2 Betreuung in Breakout-Rooms.
