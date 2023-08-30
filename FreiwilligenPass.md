@@ -24,7 +24,7 @@ Halte fest, seit wann du engagiert bist, welche Aufgaben du übernommen hast und
 
 ### Schritt 3: Reiche deinen Antrag ein
 
-Nimm Kontakt mit den CoderDojo-Vorsitzenden auf und reiche deinen Antrag für den FreiwilligenPass ein. Auf der Webseite findet man eine Datei zum Berliner FreiwilligenPass, welcher ein:e Coder-Dojo-Vorsitzende:r unterschreiben muss.file:///Users/fionarosefischer/Downloads/freiwilligenpass_vorlage_2023-4.pdf Der Antrag sollte alle erforderlichen Dokumente und Infos enthalten.
+Nimm Kontakt mit den CoderDojo-Vorsitzenden auf und reiche deinen Antrag für den FreiwilligenPass ein. Auf der Webseite findet man eine Datei zum Berliner FreiwilligenPass, welcher ein:e Coder-Dojo-Vorsitzende:r unterschreiben muss. Der Antrag sollte alle erforderlichen Dokumente und Infos enthalten.
 
 ### Schritt 4: Überprüfung und Bestätigung
 
