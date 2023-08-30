@@ -1,100 +1,55 @@
 ﻿# Workshopleitung
-
-Alles was du wissen solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst.
+Als Workshopleiter:in bist du für die Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern. Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst.
 
 ## Die wichtigsten Veranstaltungsregeln
-1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
-1. Die Hälfte der Tickets einer Veranstaltung sind "Fairness-Tickets", die reserviert sind für Personen die in der Informatik weniger repräsentiert sind. 
-1. Wir halten uns an den [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf)
-1. Alle werden mit Respekt behandelt und niemand wird diskriminiert oder besonders bevorzugt.
-1. Weder Mentor:innen noch Teilnehmende stehen unter Druck, etwas zu tun was sie nicht wollen. Alle sind freiwillig da. Ein Dojo ist keine Schule.
-1.  Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, sind ausgeschlossen. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
-1. Bei Fehlverhalten des Kindes wird dieses nicht angeschrieen, sondern auf sein:ihr Fehlverhalten hingewiesen. Bei weiteren Störungen werden Erziehungsberechtigte über die von ihnen angegebenen Kontaktdaten kontaktiert (falls sie nicht vor Ort sind) und gebeten, ihr Kind aus der Veranstaltung zu nehmen. 
-1. Zwischenfälle werden protokolliert und mit der Dojo-Leiterin besprochen (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
-1. Der Betreuungsschlüssel darf nicht geringer als 1:10 sein.
-1. Die Veranstaltung beginnt und endet pünktlich um die Zeitplanung der Familien zu respektieren.
-1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Es kann für die Workshop-Qualität förderlich sein, wenn die Kriterien im Vorfeld beachtet werden.
-1. Der:die Workshopleiter:in ist die erste Ansprechperson für Mentor:innen und Eltern.. 1. Nur angemeldete Kinder mit vorliegenden, ausgefüllten und unterschriebenen Teilnahmebedingungen dürfen teilnehmen.
-
-### Online
-1. Online-Veranstaltungen werden von der:dem Veranstaltungsleiter:in mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
-
-### Präsenz
-1. Es können nach den geltenden Hygienebedingungen Präsenz-Workshops durchgeführt werden. Dabei muss sich an das [Hygienekonzept](https://coderdojo-schoeneweide.github.io/docs/hygienekonzept.pdf) gehalten werden. Bei einem Workshop in der HTW gilt das [Hygienekonzept der HTW](https://www.htw-berlin.de/fileadmin/HTW/Zentral/ZHV_IIC_-_Service-Pool/HRK_Veranstaltungen_HTW_Berlin_-_06.10.2021.pdf).
-1. Bei Präsenz-Workshops muss der:die Workshopleiter:in wissen, wo Notausgänge und Erste-Hilfe-Koffer zu finden sind.
-1. Der:die Workshopleiter:in muss Mitglied im CoderDojo Deutschland e.V. sein, wenn er:sie die Haftpflichtversicherung des Vereins nutzen möchte, statt persönlich haftbar zu sein.
+1. Achte auf die Einhaltung des [Verhaltenskodex](https://coderdojo-schoeneweide.github.io/docs/code-of-conduct.pdf).
+2. Nur via Pretix angemeldete Kinder dürfen teilnehmen. Denn nur von diesen Kindern haben wir die Notfallkontakt-Telefonnummern der Eltern und nur diese Kinder bzw. ihre Eltern haben den [Teilnahmebedingungen](https://coderdojo-schoeneweide.github.io/docs/teilnahmebedingungen.pdf) zugestimmt.
+3. Informiere dich vor der Veranstaltung, wo Notausgänge und Erste-Hilfe-Koffer zu finden sind.
+4. Wir halten uns an den [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf)
+5. Achte darauf, dass Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, nicht passieren. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
+6. Protokolliert Zwischenfälle und bespreche sie mit der Dojo-Leiterin (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
 
 ## How to Workshop organisieren
-1. Thema auswählen
-2. Mentor:innen auswählen
-3. Termin für den Workshop festlegen und im Google-Kalender eintragen
-4. Termin für den Mentoring-Crashkurs festlegen
-5. Workshop-Beschreibung formulieren
-6. Länge und Workshop-Ablauf festlegen
-7. Einschränkungen festlegen (Alter, Vorkenntnisse)
-8. Technische Voraussetzungen festlegen
-9. Ort organisieren (BBB-Meeting oder wenn möglich und gewünscht ein Präsenz-Ort)
-10. Feedback zum Plan einholen und ggf. überarbeiten
-11. Workshop auf der Pretix ankündigen (spätestens 2 Wochen im voraus) (siehe [Pretix Workshop erstellen](#pretix-workshop-erstellen))
-12. Delegieren an PR: Erstellen eines Instagram-Kachels als Werbeposter
-13. Delegieren an PR: Facebook und Instagram Posts erstellen
-14. Delegieren an PR: Weitere Werbung für Workshop (z.B. HTW Verteiler, Nebenan, ...)
-15. Workshopablauf planen
-16. Material für Workshop erstellen (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…)
-17. WLAN-Verfügbarkeit sicherstellen (falls erforderlich) (siehe [hier](#htw-berlin))
-18. Mentoring-Crashkurs durchführen
-19. Festlegen, wer den Workshop dokumentiert (Bilder machen, Links sammeln)
-20. Am Tag vor dem Workshop prüfen, ob alle Teilnehmenden Workshoport über Pretix-Mail versendet bekommen haben
-21. Delegieren an Dojo-Leiterin: Überprüfen, dass Teilnahmebedingungen aller angemeldeter Kinder vorliegen und ggf. Erinnerungsemails verschicken
-22. Am Tag des Dojos 30 Minuten eher da sein zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen
-23. Anwesende Teilnehmende auf Pretix dokumentieren ("einchecken")
-24. Den Workshop moderieren
-25. Den Workshop evaluieren ([[Kriterien für eine gute Dojo-Veranstaltung]]) 
-26. Einen Text für eine Follow-Up-Email schreiben
-27. Delegieren an Dojo-Leitung: Follow-Up-Email verschicken
-28. Delegieren an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
-29. Falls Workshopkonzept neu war: Delegieren an PR und Webentwicklung: Eintrag auf Webseite erstellen
+Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshoporganisation.
+0. Wir empfehlen, dass du, falls du einen Workshop leiten möchtest, [Mitglied im CoderDojo Deutschland e.V. wirst](https://coderdojo-deutschland.de/vereinsmitgliedschaft), um von der Haftpflichtversicherung des Vereins zu profitieren, statt selber zu haften.
+1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
+2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
+1. Wähle ein Thema aus.
+2. Suche Mentor:innen, die dich beim Workshop unterstützen.
+3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein.
+4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team an.
+5. Formuliere eine Workshop-Beschreibung.
+6. Lege [Länge und Workshop-Ablauf](#länge-und-ablauf-des-workshop) fest.
+7. Lege fest, welche Einschränkungen gelten sollen (Alter, Vorkenntnisse).
+8. Lege fest, welche technischen Voraussetzungen gelten (Benötigte Geräte, WLAN).
+9. Hole Feedback zu deinem Workshop-Plan ein und überarbeite ihn.
+10. Organisiere einen [Ort](#ort) für den Workshop.
+11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus)
+12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
+18. Führe den Mentoring-Crashkurs durch.
+16. Erstelle das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
+17. Stelle sicher, dass am Tag des Workshops WLAN verfügbar ist (falls erforderlich) (siehe [CoderDojo-SW-WLAN](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)).
+19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
+21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
+22. Sei am Tag des Dojos 30-60 Minuten eher da, zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen.
+23. Checke anwesende Teilnehmende auf Pretix ein. Diese erhalten dann später eine Follow-Up-Email.
+24. An der Workshop-Durchführung mitwirken
+25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren ([[Kriterien für eine gute Dojo-Veranstaltung]]) 
+28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
+29. Falls das Workshopkonzept neu war: Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen
 
-## Details
-### Mentoringcrashkurse
-Ein Mentoringcrashkurs ist ein socializen-und-lernen-Event für Mentor:innen des Workshops, bei dem Mentor:innen 
-* über Ablauf und Besonderheiten des Workshops informiert werden
-* eine praktische Einführung in das Thema erhalten
-* ggf. gemeinsam Material erstellen, z.B. Beispielprojekte, Grafiken, ...
-* an den Dojo-Termin (15 Min eher da sein) erinnert werden
-* an [[Leitfaden Mentoring]] erinnert werden
-* socializen
-
-### Präsenzort organisieren
-Falls möglich und gewünscht kann das Dojo in Präsenz abgehalten werden.
-
-Je nach Location ist dabei folgendes zu beachten:
-
-#### HTW Berlin
-Ansprechpersonen: **Bruno, Linda**
-Falls es wieder möglich sein sollte, kann man Outdoor-Veranstaltungen mit dem Veranstaltungsservice absprechen: https://www.htw-berlin.de/campus/carpe-campus-veranstaltungen-im-freien/
-
-Es können für Indoor-Veranstaltungen Räume von Bruno oder Linda reserviert werden. Überlicherweise ist das WH C 577. Special Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
-
-Für WLAN gibt es einen Router im üblichen Raum. 
-
-#### Remili
-Ansprechpartnerin: **Fenja**
-
-Einfach bei Remili anrufen und nachfragen, ob wir dürfen. Wir können dann draußen auf das Gelände, bekommen eine Kabeltrommel. Es gibt Toiletten. Kein Internet vorhanden.
-Kontakt: Jan: 01631643272 oder Eric: 03053213979
-
-Benötigt werden: Sitzdecken, Verteilerkabel, evtl großer Bildschirm für Show and Tell
-
-## Video-Konferenz für Online-Workshops vorbereiten
-Aus Datenschutzgründen nutzen wir BBB der HTW: join.rz.htw-berlin.de
-* Logge dich ein und erstelle einen neuen Raum "CoderDojo Schöneweide"
-* Stelle den Raum so ein, dass User erst im Warteraum landen. Nur angemeldete Personen mit vorliegenden Teilnahmebedingungen 
-* Stelle den Raum so ein, dass User sich nicht gegenseitig private Nachrichten schicken können
-* Stelle den Raum so ein, dass User Kamera und Mikrofon aktivieren können
+## Mentoring-Crashkurs
+Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen des Workshops, bei dem
+* über Ablauf und Besonderheiten des Workshops informiert wird
+* Aufgaben verteilt werden
+* Mentor:innen eine praktische Einführung in das Thema erhalten
+* Mentor:innen ggf. gemeinsam Material erstellen, z.B. Beispielprojekte, Grafiken, ...
+* an den Dojo-Termin (15 Min eher da sein) erinnert wird
+* an den [[Leitfaden Mentoring]] erinnert wird
+* alle socailizen
 
 ## Länge und Ablauf des Workshop
-Bei Workshops hat sich folgender Aufbau bewährt:
+Bei Workshops hat sich folgender Ablauf bewährt:
 
 * -0:15 - 0:00 - Einlass
 * 0:00 - 0:05 - Begrüßung
@@ -103,11 +58,10 @@ Bei Workshops hat sich folgender Aufbau bewährt:
 * 0:30 - 1:30 - Projektarbeit (falls online: in Breakout-Rooms)
 * 1:30 - 1:45 - Show-Time
 
-Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
+Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
 
-### Einlass bei Online-Workshops
-* Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder "anstehen" können Kinder reingelassen werden
-* Durch frühen Einlass können technische Probleme gleich erkannt und beseitigt werden
+### Einlass
+Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 
 ### Begrüßung
 * Freude über Anwesenheit der Kinder ausdrücken
@@ -137,28 +91,19 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * hör- und sichtbares applaudieren 
 * links zu Online-Projekten speichern für die Follow-Up-Email. 
 
-## Einschränkungen
-* Alter und Vorkenntnisse spielen eine Rolle!
-* Siehe auch Didaktik-Tipps (weiter unten)
-* Orientierung zum Betreuungsschlüssel (kann je nach Workshop variieren!)
+## Ort
+Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
 
-| **Klasse** | **Key Offline** | **Key Online** |
-| <= 2.  | 1:4         | 1:2        |
-| 3./4.  | 1:6         | 1:3        |
-| 5./6.  | 1:8         | 1:4        |
-| 7.-9.  | 1:10        | 1:6        |
-| >= 9.  | 1:15        | 1:8        |
-
-## Moderation
-* Auf die Zeit achten
-* Offtopic-Diskussionen managen
-* Mitarbeit ermutigen
-* Transparent darüber sein, was gerade passiert und was noch passieren wird (Kinder vergessen sowas)
-
-## Follow-Up-Email
-* Bestenfalls noch am selben Tag formulieren
-* Die Dojo-Leitung mit Zugriff auf den Emailaccount verschickt die Email für dich wenn du sie fertig formuliert hast (möglichst zeitnah zum Workshop).
-* Anleitung zur HTML -Email 
+## Pretix Workshop erstellen
+* Wenn man das zum ersten mal macht: nicht alleine machen ;)
+* Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
+* Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
+* Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
+* Unter "Einstellungen > Allgemein > Texte" "Text auf der Startseite" überarbeiten
+* Unter "Produkte > Kontingente" überprüfen (für die meisten Workshops sollte das so passen)
+* Unter "Produkte > Produkte > Nachzügler-Tickets > Verfügbarkeit" Parameter "Verfügbar ab" auf drei Tage vor dem Workshop einstellen.
+* Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überprüfen (sollte mittlerweile automatisch funktionieren)
+* Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
 
 ## Didaktik-Tipps
 * Je jünger, desto weniger lang ist die Aufmerksamkeitsspanne und desto mehr Pausen und Betreuung sind benötigt.
@@ -185,6 +130,16 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 
 * **Sinnvolle Projekte:** Damit Kinder die Welt um sie herum beeinflussen lernen können sie ermutigt werden, Projekte zu Gemeinschaft, Gesundheit, oder Nachhaltigkeit zu erstellen
 
+* Orientierung zum Betreuungsschlüssel (kann je nach Workshop variieren!):
+
+| **Klasse** | **Key Offline** | **Key Online** |
+|-|-|-|
+| <= 2.  | 1:4         | 1:2        |
+| 3./4.  | 1:6         | 1:3        |
+| 5./6.  | 1:8         | 1:4        |
+| 7.-9.  | 1:10        | 1:6        |
+| >= 9.  | 1:15        | 1:8        |
+
 ## Ressourcen
 * [Workshopleitung Auf Einen Blick](https://drive.google.com/file/d/1SerEySv61Kvro-QIDBow8bpXZXo_rKYL/view?usp=sharing)
 * Kostenloses Magazin mit Tipps & Inspiration (unter [https://helloworld.raspberrypi.org/](https://helloworld.raspberrypi.org/))
@@ -200,26 +155,13 @@ Der Aufbau kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 * [An Introduction to Computational Thinking Through Art, Music, and Games (Bull, Garofalo, Nguyen)](https://www.thriftbooks.com/w/mindstorms-children-computers-and-powerful-ideas_seymour-papert/278731/#edition=2197961&idiq=3170807)
 * CS4FN: [Viele verschiedene Perspektiven auf Informatik](http://cs4fn.org/sitemap/sitemap.php)
 
-## Raum buchen
-Eine Mail an Frau Kaufmann `Susanne.Kaufmann@htw-berlin.de` und `Linda.Fernsel@htw-berlin.de` im CC mit circa folgenden Inhalt:
-```
-Sehr geehrte Frau Kaufmann,
+## Online-Veranstaltungen 
+Online-Veranstaltungen werden mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
 
-wir (der CoderDojo Schöneweide) wollen am <DATUM> für die Zeit von <UHRZEIT> Uhr einen Workshop an der HTW veranstalten.
-Ich wollte Sie fragen, ob wir dafür einen Raum bekommen könnten?
-Der Raum WHC <RAUM> wäre günstig, aber ein anderer Raum würde auch gehen.
+Folgendes ist zur Vorbereitung des BBB-Raumes zu tun:
+* Logge dich ein und erstelle einen neuen Raum "CoderDojo Schöneweide"
+* Stelle den Raum so ein, dass User erst im Warteraum landen. Nur angemeldete Personen mit vorliegenden Teilnahmebedingungen 
+* Stelle den Raum so ein, dass User sich nicht gegenseitig private Nachrichten schicken können
+* Stelle den Raum so ein, dass User Kamera und Mikrofon aktivieren können
 
-Vielen Dank im Voraus und Beste Grüße,
-<NAME>
-```
-
-## Pretix Workshop erstellen
-* Wenn man das zum ersten mal macht: nicht alleine machen ;)
-* Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
-* Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
-* Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
-* Unter "Einstellungen > Allgemein > Texte" "Text auf der Startseite" überarbeiten
-* Unter "Produkte > Kontingente" überprüfen (für die meisten Workshops sollte das so passen)
-* Unter "Produkte > Produkte > Nachzügler-Tickets > Verfügbarkeit" Parameter "Verfügbar ab" auf drei Tage vor dem Workshop einstellen.
-* Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überprüfen (sollte mittlerweile automatisch funktionieren)
-* Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
+Einlass bei Online-Workshops: Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder "anstehen" können Kinder reingelassen werden. Durch frühen Einlass können technische Probleme gleich erkannt und beseitigt werden.
