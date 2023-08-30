@@ -31,10 +31,11 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopor
 17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
 19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
-22. Sei am Tag des Dojos 30-60 Minuten eher da, zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen.
+22. Sei am Tag des Dojos 30-60 Minuten eher da, zur [Vorbereitung](#Vorbereitung) und um den früheren Einlass der Teilnehmenden zu ermöglichen.
 23. Checke anwesende Teilnehmende auf Pretix ein. Diese erhalten dann später eine Follow-Up-Email.
 24. An der Workshop-Durchführung mitwirken
 25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren
+26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
 28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
 29. Falls das Workshopkonzept neu war: Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen
 
@@ -51,7 +52,7 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 ## Länge und Ablauf des Workshop
 Bei Workshops hat sich folgender Ablauf bewährt:
 
-* -0:15 - 0:00 - Einlass
+* -0:15 - 0:00 - Empfang
 * 0:00 - 0:05 - Begrüßung
 * 0:05 - 0:15 - Vorstellungsrunde
 * 0:15 - 0:30 - Einführung in das Workshopthema
@@ -60,7 +61,7 @@ Bei Workshops hat sich folgender Ablauf bewährt:
 
 Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
 
-### Einlass
+### Empfang
 Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 
 ### Begrüßung
@@ -104,6 +105,24 @@ Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. D
 * Unter "Produkte > Produkte > Nachzügler-Tickets > Verfügbarkeit" Parameter "Verfügbar ab" auf drei Tage vor dem Workshop einstellen.
 * Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überprüfen (sollte mittlerweile automatisch funktionieren)
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
+
+## Vor dem Workshop
+* Schlüssel für Raum holen / aufschließen (die Person, die das macht, sollte im besten Fall etwas früher da sein)
+* Tische umstellen
+* Tische reinigen/ desinfizieren
+* Strom Verteiler holen + auslegen
+* Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
+* GGfs. weitere Materialien vorbereiten (Raspberry Pis, Laptops, Arduinos, Musik)
+* WLAN einrichten
+  * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
+  * WLAN-Passwort an die Tafel schreiben
+* Beamer anschalten, wenn man eine Präsentation zeigen möchte
+* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn)
+* Empfang:
+  * Prüfen, wer alles da ist und auf Pretix einchecken
+  * Namensschilder verteilen
+  * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
+  * Ggfs. Coronamaßnahmen prüfen
 
 ## Didaktik-Tipps
 * Je jünger, desto weniger lang ist die Aufmerksamkeitsspanne und desto mehr Pausen und Betreuung sind benötigt.
