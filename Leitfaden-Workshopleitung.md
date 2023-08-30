@@ -1,4 +1,3 @@
-﻿# Workshopleitung
 Als Workshopleiter:in bist du für die organisatorische Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern. Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst. 
 
 Du willst lieber/ auch einen Workshop gestalten, entwerfen, designen, konzeptionieren? Siehe [[Leitfaden Workshopgestaltung]].
