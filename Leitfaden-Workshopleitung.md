@@ -18,7 +18,7 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 2. Suche Mentor:innen, die dich beim Workshop unterstützen.
 3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein.
 4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team an.
-10. Organisiere einen [Ort](#ort) für den Workshop.
+10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
 11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus)
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
@@ -42,9 +42,6 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * an den [[Leitfaden Mentoring]] erinnert wird
 * alle socailizen
 
-## Ort
-Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
-
 ## Pretix Workshop erstellen
 * Wenn man das zum ersten mal macht: nicht alleine machen ;)
 * Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
@@ -67,7 +64,7 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
   * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
   * WLAN-Passwort an die Tafel schreiben
 * Beamer anschalten, wenn man eine Präsentation zeigen möchte
-* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn) - Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
+* Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 * Empfang:
   * Prüfen, wer alles da ist und auf Pretix einchecken
   * Namensschilder verteilen
