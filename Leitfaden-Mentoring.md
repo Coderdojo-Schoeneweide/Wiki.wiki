@@ -1,6 +1,6 @@
 Diese Seite fasst zusammen, was du als Mentor:in im CoderDojo Schöneweide wissen solltest. 
 
-Du möchtest sogar Workshops leiten oder gestalten? Lies dir erstmal den [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
+Du möchtest sogar Workshops leiten oder gestalten? Schau dir den [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung) oder den [Leitfaden Workshopgestaltung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung) an. 
 
 # Kinder- und Jugendschutz
 
