@@ -28,13 +28,13 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopor
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
 16. Erstelle das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
-17. Stelle sicher, dass am Tag des Workshops WLAN verfügbar ist (falls erforderlich) (siehe [CoderDojo-SW-WLAN](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)).
+17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
 19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
 22. Sei am Tag des Dojos 30-60 Minuten eher da, zur Vorbereitung und um den früheren Einlass der Teilnehmenden zu ermöglichen.
 23. Checke anwesende Teilnehmende auf Pretix ein. Diese erhalten dann später eine Follow-Up-Email.
 24. An der Workshop-Durchführung mitwirken
-25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren ([[Kriterien für eine gute Dojo-Veranstaltung]]) 
+25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren
 28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen
 29. Falls das Workshopkonzept neu war: Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen
 
