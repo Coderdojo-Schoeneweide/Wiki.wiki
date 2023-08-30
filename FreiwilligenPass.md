@@ -22,6 +22,20 @@ Prüfe, ob du die Kriterien für den FreiwilligenPass erfüllst. Diese Infos fin
 
 Halte fest, seit wann du engagiert bist, welche Aufgaben du übernommen hast und wie viel Zeit du durchschnittlich pro Woche investierst.
 
+Mögliche Aufgaben:
+
+    Programmierunterricht
+    Organisatorische Tätigkeiten
+    Tutoring in speziellen Technologiebereichen
+    Planung und Durchführung von Veranstaltungen
+
+Erworbene Kompetenzen könnten sein:
+
+    Selbstkompetenzen: Verantwortungsbewusstsein, Belastbarkeit
+    Soziale Kompetenzen: Teamfähigkeit, Kommunikationsfähigkeit
+    Methodische Kompetenzen: Projektmanagement, Moderationsfähigkeit
+    Fachkompetenzen: Medienkompetenz, pädagogische Fähigkeiten, technisches Wissen
+
 ### Schritt 3: Reiche deinen Antrag ein
 
 Nimm Kontakt mit den CoderDojo-Vorsitzenden auf und reiche deinen Antrag für den FreiwilligenPass ein. Auf der Webseite findet man eine Datei zum Berliner FreiwilligenPass, welcher ein:e Coder-Dojo-Vorsitzende:r unterschreiben muss. Der Antrag sollte alle erforderlichen Dokumente und Infos enthalten.
