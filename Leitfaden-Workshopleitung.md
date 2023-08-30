@@ -26,7 +26,7 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
 19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
-22. Sei am Tag des Dojos 30-60 Minuten eher da, zur [Vorbereitung](#Vorbereitung) und um den früheren Einlass der Teilnehmenden zu ermöglichen.
+22. Sei am Tag des Dojos 30-60 Minuten eher da, zur [Vorbereitung](#vor-dem-workshop) und um den früheren Einlass der Teilnehmenden zu ermöglichen.
 24. An der Workshop-Durchführung mitwirken. 
 25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren.
 26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
@@ -41,13 +41,6 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * an den Dojo-Termin (15 Min eher da sein) erinnert wird
 * an den [[Leitfaden Mentoring]] erinnert wird
 * alle socailizen
-
-## Hinweise zum Workshopablauf
-
-### Empfang
-Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
-
-
 
 ## Ort
 Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
@@ -74,7 +67,7 @@ Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. D
   * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
   * WLAN-Passwort an die Tafel schreiben
 * Beamer anschalten, wenn man eine Präsentation zeigen möchte
-* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn)
+* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn) - Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 * Empfang:
   * Prüfen, wer alles da ist und auf Pretix einchecken
   * Namensschilder verteilen
