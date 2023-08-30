@@ -1,3 +1,27 @@
+## How to Workshopgestaltung
+Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopgestaltung.
+0. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
+1. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
+2. Wähle ein Thema aus.
+3. Formuliere Lernziele für deinen Workshop.
+6. Lege [Länge und Workshop-Ablauf](#länge-und-ablauf-des-workshop) fest.
+7. Lege fest, welche Einschränkungen gelten sollen (Alter, Vorkenntnisse).
+8. Lege fest, welche technischen Voraussetzungen gelten (Benötigte Geräte, WLAN).
+3. Formuliere eine Workshop-Beschreibung.
+9. Hole Feedback zu deinem Workshop-Plan ein und überarbeite ihn.
+10. Erstelle ggfs. das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
+29. Delegiere an PR und Webentwicklung: Eintrag auf Webseite erstellen.
+
+## Länge und Ablauf des Workshop
+Bei Workshops hat sich folgender Ablauf bewährt:
+* 0:00 - 0:05 - **Begrüßung** - Bei der Begrüßung werden alle Anwesenden begrüßt, das Thema des Workshops vorgestellt und Motivation erzeugt, sich mit dem Theam zu beschäftigen. Außerdem wird der Ablauf angekündigt.
+* 0:05 - 0:15 - **Vorstellungsrunde** - In der Vorstellungsrunde stellen sich themenbasiert und spielerisch Teilnehmende und Workshopmitwirkende vor.
+* 0:15 - 0:30 - **Einführung** in das Workshopthema - Bei der Einführung wird Inspiration & Motivation erzeugt und ein erstes Grundverständnis entwickelt, z.B. durch Demo, Erkunden eines Beispiels, Ausprobieren lassen.
+* 0:30 - 1:30 - **Projektarbeit** - Während der Projektarbeit arbeiten die Teilnehmenden mit Unterstützung durch die Mentor:innen am Projekt. Eine Ideensammlung kann mit eingebunden werden. Es kann zu Beginn zusammen Schritt-für-Schritt vorgegangen werden.
+* 1:30 - 1:45 - **Show-Time** - Bei der Show-Time dürfen Kinder (auch unfertige) Ergebnisse zeigen. Auch Mentor:innen können Ergebnisse zeigen. 
+
+Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen können auch länger dauern. 
+
 ## Didaktik-Tipps
 * Je jünger, desto weniger lang ist die Aufmerksamkeitsspanne und desto mehr Pausen und Betreuung sind benötigt.
 
@@ -24,7 +48,7 @@
 * **Sinnvolle Projekte:** Damit Kinder die Welt um sie herum beeinflussen lernen können sie ermutigt werden, Projekte zu Gemeinschaft, Gesundheit, oder Nachhaltigkeit zu erstellen
 
 ## Ressourcen
-* [Workshopleitung Auf Einen Blick](https://drive.google.com/file/d/1SerEySv61Kvro-QIDBow8bpXZXo_rKYL/view?usp=sharing)
+Folgende Ressourcen können dich inspirieren und dich weiterbilden:
 * Kostenloses Magazin mit Tipps & Inspiration (unter [https://helloworld.raspberrypi.org/](https://helloworld.raspberrypi.org/))
 * [Ice-Breaker](https://help.coderdojo.com/cdkb/login?ec=302&inst=8d&startURL=%2Fcdkb%2Fhc%2Fen-us%2Farticle_attachments%2F360029463572%2FCoderDojo_Icebreakers.pdf) (CoderDojo)
 * [Ice-Breaker](https://docs.google.com/document/d/1dYPW8zxY7QwhtEuPl1ohxxfNph-M0kGtmnqnPipArCo/edit) (ScriptED)
