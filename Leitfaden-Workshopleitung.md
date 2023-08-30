@@ -15,7 +15,7 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
 2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 1. Wähle einen Workshopleitfaden aus oder [gestalte selber einen Workshop](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung).
-2. Suche Mentor:innen, die dich beim Workshop unterstützen.
+2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen.
 3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein.
 4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team an.
 10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
@@ -31,6 +31,18 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren.
 26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
 28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen.
+
+
+## Orientierung zum Betreuungsschlüssel
+Wieviele Mentor:innen du benötigst kann dieser Betreuungsschlüssel dir verraten. Er kann je nach Workshop variieren!
+
+| **Klasse** | **Key Offline** | **Key Online** |
+|-|-|-|
+| <= 2.  | 1:4         | 1:2        |
+| 3./4.  | 1:6         | 1:3        |
+| 5./6.  | 1:8         | 1:4        |
+| 7.-9.  | 1:10        | 1:6        |
+| >= 9.  | 1:15        | 1:8        |
 
 ## Mentoring-Crashkurs
 Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen des Workshops, bei dem
@@ -71,16 +83,6 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
   * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
   * Ggfs. Coronamaßnahmen prüfen
 
-## Orientierung zum Betreuungsschlüssel
-Wieviele Mentor:innen du benötigst kann dieser Betreuungsschlüssel dir verraten. Er kann je nach Workshop variieren!
-
-| **Klasse** | **Key Offline** | **Key Online** |
-|-|-|-|
-| <= 2.  | 1:4         | 1:2        |
-| 3./4.  | 1:6         | 1:3        |
-| 5./6.  | 1:8         | 1:4        |
-| 7.-9.  | 1:10        | 1:6        |
-| >= 9.  | 1:15        | 1:8        |
 
 ## Online-Veranstaltungen 
 Online-Veranstaltungen werden mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
