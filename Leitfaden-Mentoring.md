@@ -1,4 +1,6 @@
-Diese Seite fasst zusammen, was du als Mentor:in im CoderDojo Schöneweide wissen solltest.
+Diese Seite fasst zusammen, was du als Mentor:in im CoderDojo Schöneweide wissen solltest. 
+
+Du möchtest sogar Workshops leiten oder gestalten? Lies dir erstmal den [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
 
 # Kinder- und Jugendschutz
 
@@ -45,29 +47,3 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 * Jedem Workshop geht in der Regel ein Crashkurs voraus, damit auch Mentor:innen, die nicht mit der Materie vertraut sind, beruhigt am Workshop mithelfen können.
 * E-Learning-Modul der Raspberry Pi Foundation: [How to mentor at a dojo?](https://projects.raspberrypi.org/en/projects/dojo-mentoring)
 * Kostenloser online MOOC Learning Creative Learning (https://lcl.media.mit.edu/)
-
-# Weitere Aufgaben rund um einen Workshop
-## Vor dem Workshop
-* Schlüssel für Raum holen / aufschließen (die Person, die das macht, sollte im besten Fall etwas früher da sein)
-* Tische umstellen
-* Tische reinigen/ desinfizieren
-* Strom Verteiler holen + auslegen
-* Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
-* GGfs. weitere Materialien vorbereiten (Raspberry Pis, Laptops, Arduinos, Musik)
-* WLAN einrichten
-  * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
-  * WLAN-Passwort an die Tafel schreiben
-* Beamer anschalten, wenn man eine Präsentation zeigen möchte
-* Die Teilnehmenden unten beim Pförtner abholen (ca 15 Min vor Beginn)
-* Empfang:
-  * Prüfen, wer alles da ist und auf Pretix einchecken
-  * Namensschilder verteilen
-  * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
-  * Ggfs. Coronamaßnahmen prüfen
-
-## Nach dem Workshop
-* Ursprünglichen Zustand des Raumes wiederherstellen
-* Nachbesprechung
-
-# Sonstiges
-Du möchtest Workshops leiten oder gestalten? Lies dir erstmal den [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung) durch. Dieser durchmischt momentan Workshopgestaltung und Workshopleitung. Sprich Bruno auf Matrix an!
