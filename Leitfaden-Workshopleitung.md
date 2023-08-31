@@ -1,14 +1,13 @@
-Als Workshopleiter:in bist du für die organisatorische Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern. Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst. 
+Als Workshopleiter:in bist du für die organisatorische Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern . Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst. 
 
 Du willst lieber/ auch einen Workshop gestalten, entwerfen, designen, konzeptionieren? Siehe [[Leitfaden Workshopgestaltung]].
 
 ## Die wichtigsten Veranstaltungsregeln
-1. Achte auf die Einhaltung des [Verhaltenskodex](https://coderdojo-schoeneweide.github.io/docs/code-of-conduct.pdf).
+1. Achte auf die Einhaltung des [Verhaltenskodex](https://coderdojo-schoeneweide.github.io/docs/code-of-conduct.pdf) und des [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf).
+5. Achte insbesondere darauf, dass Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, nicht passieren. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
+6. Protokolliert Zwischenfälle und bespreche sie mit der Dojo-Leiterin (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
 2. Nur via Pretix angemeldete Kinder dürfen teilnehmen. Denn nur von diesen Kindern haben wir die Notfallkontakt-Telefonnummern der Eltern und nur diese Kinder bzw. ihre Eltern haben den [Teilnahmebedingungen](https://coderdojo-schoeneweide.github.io/docs/teilnahmebedingungen.pdf) zugestimmt.
 3. Informiere dich vor der Veranstaltung, wo Notausgänge und Erste-Hilfe-Koffer zu finden sind.
-4. Wir halten uns an den [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf)
-5. Achte darauf, dass Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, nicht passieren. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
-6. Protokolliert Zwischenfälle und bespreche sie mit der Dojo-Leiterin (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
 
 ## How to Workshopleitung
 Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopleitung.
@@ -16,23 +15,22 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
 2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 1. Wähle einen Workshopleitfaden aus oder [gestalte selber einen Workshop](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung).
-2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen.
-3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein.
-4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team an.
+2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen. Erstelle ggfs. einen Matrix-Raum für alle Absprachen rund um den Workshop.
+3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein. Kündige ihn beim nächsten Stand-Up an.
+4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team (Matrix-Raum "Workshoprahmenplanung" oder dem Raum deines Workshops) an.
 10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
-11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus)
+11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus).
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
 16. Besorge/ aktualisiere Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
 17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
 19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
-22. Sei am Tag des Dojos 30-60 Minuten eher da, zur [Vorbereitung](#vor-dem-workshop) und um den früheren Einlass der Teilnehmenden zu ermöglichen.
-24. An der Workshop-Durchführung mitwirken. 
-25. Bespreche den Workshop mit den Mentor:innen um ihn zu evaluieren.
+22. Sei am Tag des Dojos 30-60 Minuten eher da und koordiniere die [Vorbereitung](#vor-dem-workshop).
+24. Wirke an der Workshop-Durchführung mit. 
+25. Bespreche den Workshop mit den Mentor:innen, um ihn zu evaluieren.
 26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
 28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen.
-
 
 ## Orientierung zum Betreuungsschlüssel
 Wieviele Mentor:innen du benötigst kann dieser Betreuungsschlüssel dir verraten. Er kann je nach Workshop variieren!
@@ -56,7 +54,7 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * alle socailizen
 
 ## Pretix Workshop erstellen
-* Wenn man das zum ersten mal macht: nicht alleine machen ;)
+* Wenn man das zum ersten mal macht: nicht alleine machen sondern Bruno ansprechen ;)
 * Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
 * Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
 * Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
@@ -67,8 +65,8 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
 
 ## Vor dem Workshop
-* Schlüssel für Raum holen / aufschließen (die Person, die das macht, sollte im besten Fall etwas früher da sein)
-* Tische umstellen
+* Schlüssel für Raum holen / aufschließen
+* Tische umstellen (zu Gruppentischen)
 * Tische reinigen/ desinfizieren
 * Strom Verteiler holen + auslegen
 * Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
@@ -82,8 +80,6 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
   * Prüfen, wer alles da ist und auf Pretix einchecken
   * Namensschilder verteilen
   * Falls Leute zum ersten mal da sind, kurz erklären, wie alles abläuft
-  * Ggfs. Coronamaßnahmen prüfen
-
 
 ## Online-Veranstaltungen 
 Online-Veranstaltungen werden mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
