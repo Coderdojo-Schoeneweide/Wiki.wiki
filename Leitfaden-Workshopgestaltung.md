@@ -4,7 +4,8 @@ Du willst lieber/ auch einen Workshop organisieren und durchführen? Siehe [[Lei
 
 ## How to Workshopgestaltung
 Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopgestaltung.
-0. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
+
+1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
 1. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 2. Wähle ein Thema aus.
 3. Formuliere Lernziele für deinen Workshop.
@@ -53,8 +54,7 @@ Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 
 ## Ressourcen
 Folgende Ressourcen können dich inspirieren und dich weiterbilden:
-* Kostenloses Magazin mit Tipps & Inspiration (unter [https://helloworld.raspberrypi.org/](https://helloworld.raspberrypi.org/))
-* [Ice-Breaker](https://help.coderdojo.com/cdkb/login?ec=302&inst=8d&startURL=%2Fcdkb%2Fhc%2Fen-us%2Farticle_attachments%2F360029463572%2FCoderDojo_Icebreakers.pdf) (CoderDojo)
+* Kostenloses Magazin mit Tipps & Inspiration "helloworld" (https://helloworld.raspberrypi.org/)
 * [Ice-Breaker](https://docs.google.com/document/d/1dYPW8zxY7QwhtEuPl1ohxxfNph-M0kGtmnqnPipArCo/edit) (ScriptED)
 * CS Unplugged ([https://www.csunplugged.org](https://www.csunplugged.org))
 * CS Unplugged Classic ([https://classic.csunplugged.org](https://classic.csunplugged.org))
