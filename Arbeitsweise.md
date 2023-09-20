@@ -97,6 +97,34 @@ Sprint Meetings laufen meistens über BBB oder Zoom. Über Element kannst du auc
 
 ***
 
+# Canva
+
+### Was genau ist das?
+
+Canva ist eine Web-App zum Design von Sachen wie Instagram-Kacheln, Plakaten, Visitenkarten und Präsentationen.
+
+***
+
+### Wofür nutzen wir es?
+
+Um unsere Instagramkacheln zu designen, aber auch für Plakate und andere Print-Medien.
+
+***
+
+### Wann benutzen wir es?
+
+Wann immer es notwendig ist.
+
+***
+
+### Wie benutzen wir es?
+
+Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Matrix im Digitale PR Channel erfragt werden.
+
+***
+
+***
+
 # Miro
 
 ### Was genau ist das?
