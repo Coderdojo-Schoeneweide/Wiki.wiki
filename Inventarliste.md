@@ -8,7 +8,7 @@ Allgemein | | USB-B zu Mikro-USB-B Adapter-Kabel | Ein vielleicht für einige Di
 Allgemein | | USB-Stick | Zum Speichern von Daten und sonstigen digitalen Informationen (müssen auf Funktionsfähigkeit überprüft werden) | 2
 Allgemein | | Mikro-SD-Adapter | Adapter für eine Mikro-SD Karte für den Computer oder Fotokamera | 4
 Allgemein | | Bildschirm | - | 2
-Allgemein | | Maus | - | 5
+Allgemein | | Maus | - | 4
 Allgemein | | Tastatur | - | 5
 Allgemein | | HDMI-Kabel | - | 2 
 Raspberry-Pi | | Raspberry-Pi 3 | Alternative zum Laptop oder für sonstige Projekte | 5 | 
