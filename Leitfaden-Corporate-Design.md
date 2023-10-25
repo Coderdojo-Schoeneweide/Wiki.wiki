@@ -4,7 +4,7 @@ Eine einheitliche Präsentation erhöht den Wiedererkennungswert, sieht ordentli
 Die Farbcodes, das Maskottchen und das allgemeine CoderDojo-Logo sind im Drive unter [Corporate Identity](https://drive.google.com/drive/folders/1EyLKqNYTXH3_XFqC0Fh60syBjFS6M1wB?ths=true) zu finden.
 
 ## Welche Farben werden aktuell genutzt?
-###Primäre Farben
+### Primäre Farben
 Diese Farben sind vor allem für Hintergründe geeignet.
 Orange: #F8AA48 
 Grün: #4ED699 
