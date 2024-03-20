@@ -1,7 +1,7 @@
 # Onboarding
 
 Falls du Hilfe brauchst, melde dich bei Sahra (Kontakt auf Matrix)!
-Das Onboarding kannst du einfach auf dem OnBoard auf Plane erledigen. Link hierzu auf Matrix oder Moodle.
+Das Onboarding kannst du einfach auf dem OnBoard auf Miro erledigen. Link hierzu auf Matrix oder Moodle.
 
 ## Das ist schon passiert...
 
