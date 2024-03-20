@@ -53,7 +53,7 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 
 ### Projektmanagement
 * Überblick über alles
-* Verwaltung der Arbeitsumgebung (Trello usw.)
+* Verwaltung der Arbeitsumgebung (Plane usw.)
 * Verwaltung der Arbeitsorganisation (Meetings, Prozesse)
 * Kommunikation über momentanen Arbeitsstand (Newsletter)
 * AWE-Organisation
