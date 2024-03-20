@@ -103,7 +103,7 @@ Die Ansprechpersonen können von Mitgliedern in der Mitgliederliste auf Drive ei
 ### Videoproduktion
 * Tutorials produzieren
 * Reels produzieren (Mit Digitale PR)
-* Videos für Teammitglieder erstellen (z.B. über Trello)
+* Videos für Teammitglieder erstellen (z.B. "How to use Plane")
 
 ### Webentwicklung
 * Pflege der Website
