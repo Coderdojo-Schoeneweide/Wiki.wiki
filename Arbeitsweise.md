@@ -1,4 +1,4 @@
-# Trello
+# Plane
 
 ### Was genau ist das?
 Online-Tool zur Projektverwaltung und -organisation
@@ -19,9 +19,9 @@ Backlog auswählen, dir selbst oder anderen zuordnen und in "In Progress" oder
 
 ### Wie benutzen wir es?
 
-  _Kleiner Fun-Fact: Wir können auf Trello mit Markdown arbeiten._
+  _Kleiner Fun-Fact: Wir können auf Plane mit Markdown arbeiten._
 
-Zu Beginn jedes Semesters wird ein gemeinsames Trello-Board erstellt. Übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern werden übertragen.
+Der Großteil der Arbeit findet auf unserem gemeinsamen Board "Allgemeines" statt. Das Board ist jederzeit gut gefüllt, da übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern übertragen werden.
 
 
 Es gibt verschiedene Kategorien:
@@ -32,11 +32,11 @@ Es gibt verschiedene Kategorien:
 
 **Backlog (mögliche Todos)**
 
-> Aufgaben, die noch nicht zugeteilt und begonnen wurden. Daraus können sich jederzeit welche ausgesucht werden. Je kleiner die Zahl am Anfang, desto geringer der geschätzte Aufwand. Die Aufgaben sind außerdem nach Relevanz sortiert, die wichtigen Aufgaben stehen ganz oben.
+> Aufgaben, die noch nicht zugeteilt und begonnen wurden. Daraus können sich jederzeit welche ausgesucht werden. Die Aufgaben haben einen Estimate-Wert, der eine ungefähre Aufwandsschätzung darstellt. Die Aufgaben haben außerdem eine Priorität, die die Wichtigkeit der Aufgabe für das Dojo darstellt.
 
 **In Progress**
 
-> Aufgaben, die bereits zugeordnet und begonnen wurden und bis zum nächsten Sprint Meeting erledigt werden sollen. Dokumentiere deinen Fortschritt auf deiner Karte, oder stelle Fragen. Du kannst hier auch deine Ergebnisse anhängen oder verlinken.
+> Aufgaben, die bereits zugeordnet und begonnen wurden und bis zum nächsten Sprint Meeting erledigt werden sollen. Dokumentiere deinen Fortschritt auf deiner Karte, oder stelle Fragen. Du kannst hier auch deine Ergebnisse verlinken (z.B. via Google-Drive-Link).
 
 **Done**
 
