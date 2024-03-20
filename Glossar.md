@@ -117,6 +117,9 @@ Minderheitenticken, neue Bezeichnung: [Fairness-Ticket](#Fairnessticket).
 
 # P
 
+## Plane
+Unsere Projektmanagement-Plattform. Enthält Informationen über aktuelle, vergangene und zukünftige Aufgaben.
+
 ## Pretix
 Unsere neue Plattform für die Workshopanmeldung.
 
