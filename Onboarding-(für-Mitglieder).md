@@ -1,7 +1,7 @@
 # Onboarding
 
 Falls du Hilfe brauchst, melde dich bei Sahra (Kontakt auf Matrix)!
-Das Onboarding kannst du einfach auf dem OnBoard-Trello erledigen. Link hierzu auf Matrix oder Moodle.
+Das Onboarding kannst du einfach auf dem OnBoard auf Plane erledigen. Link hierzu auf Matrix oder Moodle.
 
 ## Das ist schon passiert...
 
@@ -15,7 +15,7 @@ Das Onboarding kannst du einfach auf dem OnBoard-Trello erledigen. Link hierzu a
 
 ## Prio 1: So wirst du Teil des Teams
 
-✔️ Trello beitreten (Link im "Willkommen" Matrix-Raum)
+✔️ Plane beitreten (Link im "Willkommen" Matrix-Raum)
 
 ✔️ Unseren Drive-Ordner zu Lesezeichen hinzufügen (Link im "Willkommen" Matrix-Raum)
 
@@ -37,7 +37,7 @@ Das Onboarding kannst du einfach auf dem OnBoard-Trello erledigen. Link hierzu a
 
 ✔️ An deinem 1. Co-Working teilnehmen (Siehe "Teamtreffen" Matrix-Raum)
 
-✔️ Bei deinem 1. Co-Working: Deine erste Aufgabe übernehmen (schau gern davor schonmal auf Trello und trag dich auf Karten ein, die dich interessieren bzw melde dich bei deinem:r Ansprechpartner:in)
+✔️ Bei deinem 1. Co-Working: Deine erste Aufgabe übernehmen (schau gern davor schonmal auf Plane und trag dich auf Karten ein, die dich interessieren bzw melde dich bei deinem:r Ansprechpartner:in)
 
 ## Prio 3 (optional):
 
