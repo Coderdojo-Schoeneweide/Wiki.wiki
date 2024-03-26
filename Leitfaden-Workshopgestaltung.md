@@ -40,7 +40,7 @@ Der Ablauf kann je nach Workshop variieren. Komplexere Projekte mit Jugendlichen
 
 * **Niedrige-Hürden-Regel:** Manche Kinder haben keinen Laptop, kein WLAN, kein Mikro oder keine Betreuungsperson, die ihnen hilft oder deutsch kann. Versuche Möglichkeiten zu finden, diese Kinder trotzdem mit einzubeziehen. Zum Beispiel durch Leihlaptops, Unplugged-Activities, PocketCode (Programmieren auf dem Smartphone).
 
-* Anfänger:innen, v.a. Kinder, haben keine Vorstellung davon, wie schnell man wie viel umsetzen kann - daher kann bei falscher Anleitung das Projekt schief laufen, die Kinder demotiviert und enttäuscht werden.
+* Anfänger:innen, v.a. Kinder, haben keine Vorstellung davon, wie schnell man wie viel umsetzen kann - daher sollte man die Erwartungen regulieren und aufzeigen, welche Schritte als erstes realisierbar sind, damit die Kinder nicht demotiviert und enttäuscht werden.
 
 * Ziel eines Workshops sollte ein fertiges Projekt sein, das motiviert und macht stolz. Was "fertig" heißt ist eine beliebig definierbar. Wenn Kinder nicht "fertig" wurden hebe hervor was sie alles geschafft haben, lass sie zusammenfassen was sie gelernt haben und ermutige sie, für sich nach dem Workshop weiterzumachen.
 
