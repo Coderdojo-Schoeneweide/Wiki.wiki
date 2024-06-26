@@ -3,7 +3,8 @@
 ## Technik
 Set | Code | Name | Beschreibung | Anzahl 
 -------- | -------- | -------- | -------- | --------
-Allgemein | "A" | 3er-Mehrfachstecker | Zum parallelen Laden von Laptops | 3 
+Allgemein | "A" | 3fach-Steckerleisten | Zum parallelen Laden von Laptops | 3 
+Allgemein | "A" | 8fach-Steckerleisten | Zum parallelen Laden von Laptops | 3 
 Allgemein | | USB-B zu Mikro-USB-B Adapter-Kabel | Ein vielleicht für einige Dinge nützliches Adapter-Kabel | 1
 Allgemein | | USB-Stick | Zum Speichern von Daten und sonstigen digitalen Informationen (müssen auf Funktionsfähigkeit überprüft werden) | 2
 Allgemein | | Mikro-SD-Adapter | Adapter für eine Mikro-SD Karte für den Computer oder Fotokamera | 4
@@ -56,3 +57,6 @@ Buntstifte | bunte Holzstifte | 36
 Klebestifte | | 3
 Schere | Rosa Bastelschere | 1
 Smartphone | Samsung Galaxy Smartphone mit SIM-Karte, als Vereins-Handy damit wir per Telefon kontaktierbar sind | 1
+Banner | mit unserem Logo | 1
+Banneraufhänger | Gummi mit Haken | 4
+Tischdecke | Stoff, weiß | 1
