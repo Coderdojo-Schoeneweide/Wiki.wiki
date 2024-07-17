@@ -15,7 +15,7 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopge
 3. Formuliere eine Workshop-Beschreibung.
 9. Hole Feedback zu deinem Workshop-Plan ein und überarbeite ihn.
 10. Erstelle ggfs. das notwendige Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
-29. Delegiere an PR und Webentwicklung: Eintrag auf der [Webseite](https://coderdojo-schoeneweide.github.io/workshops/) erstellen.
+29. Delegiere an PR und Webentwicklung: Eintrag auf der [Webseite](https://coderdojo-schoeneweide.de/de/workshops/) erstellen.
 
 ## Länge und Ablauf des Workshop
 Bei Workshops hat sich folgender Ablauf bewährt:
