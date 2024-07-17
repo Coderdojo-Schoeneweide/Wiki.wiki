@@ -13,7 +13,7 @@ Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel.
 
 
 ### Blogpost
-Wir haben einen [Blog](https://coderdojo-schoeneweide.github.io/blog/). Wie du selber einen Blogpost erstellen kannst: [How to Blog](https://github.com/Coderdojo-Schoeneweide/website-hugo/blob/master/how-to-blog.md).
+Wir haben einen [Blog](https://coderdojo-schoeneweide.de/de/blog/). Wie du selber einen Blogpost erstellen kannst: [How to Blog](https://github.com/Coderdojo-Schoeneweide/website-hugo/blob/master/how-to-blog.md).
 
 ***
 
@@ -33,7 +33,7 @@ Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehme
 Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
 
 ## CoderDojo Deutschland e.V.
-Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](schoneweide.berlin@coderdojo.com).
+Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](https://coderdojo-deutschland.de).
 ***
 
 # D
@@ -154,7 +154,7 @@ Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglie
 # T
 
 ## Telefonnummer
-Das CoderDojo Schöneweide hat ein Telefon mit einer Telefonnummer, über das es erreichbar ist. Die Nummer ist im [Impressum](https://coderdojo-schoeneweide.github.io/impressum/) der Website zu finden.
+Das CoderDojo Schöneweide hat ein Telefon mit einer Telefonnummer, über das es erreichbar ist. Die Nummer ist im [Impressum](https://coderdojo-schoeneweide.de/de/impressum/) der Website zu finden.
 
 ## [Trello](https://de.wikipedia.org/wiki/Trello)
 Auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst.
