@@ -4,7 +4,7 @@ Du möchtest sogar Workshops leiten oder gestalten? Schau dir den [Leitfaden Wor
 
 ## Kinder- und Jugendschutz
 
-Der [CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz](https://coderdojo-deutschland.de/kinderschutz). Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des [Verhaltenskodex](https://coderdojo-schoeneweide.de/de/docs/code-of-conduct.pdf) dem Kinder- und Jugendschutz und weiteren wichtigen Verhaltensregeln verpflichtet. 
+Der [CoderDojo Deutschland e.V. verpflichtet sich dem Kinder- und Jugendschutz](https://coderdojo-deutschland.de/kinderschutz). Auch du hast dich bei Beitritt zum CoderDojo Schöneweide mit der Unterschrift des [Verhaltenskodex](https://coderdojo-schoeneweide.de/docs/code-of-conduct.pdf) dem Kinder- und Jugendschutz und weiteren wichtigen Verhaltensregeln verpflichtet. 
 
 Im Rahmen des Kinder- und Jugendschutzplans musst du deiner Dojo-Leitung vor dem Start deiner Tätigkeit als Mentor:in ein erweitertes polizeiliches Führungszeugnis vorlegen. Bei einmaligen Engagement als Mentor:in reicht es wenn du eine Selbstverpflichtungserklärung unterschreibst (bzw. als Zwischenlösung während du auf dein Zeugnis wartest). Alle Dokumente können digital unterschrieben und verschickt werden. 
 
@@ -12,9 +12,9 @@ Der Stand der Kinder- und Jugendschutzabfragen wird im Drive in der Datei "KiJuS
 
 ### Vorgehen
 
-1. [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.de/de/docs/einverstaendniserklaerung-datenverarbeitung.pdf) ausfüllen und an die Dojo-Leitung (hallo@coderdojo-schoeneweide.de) schicken
-1. [Antrag zur Gebührenbefreiung](https://coderdojo-schoeneweide.de/de/docs/gebuehrenbefreiungsantrag.pdf) ausfüllen (**NICHT UNTERSCHREIBEN!**) und an die Dojo-Leitung zur Unterschrift schicken - du bekommst ihn unterschrieben zurück.
-2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.de/de/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an deiner Dojo-Leitung schicken
+1. [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.de/docs/einverstaendniserklaerung-datenverarbeitung.pdf) ausfüllen und an die Dojo-Leitung (hallo@coderdojo-schoeneweide.de) schicken
+1. [Antrag zur Gebührenbefreiung](https://coderdojo-schoeneweide.de/docs/gebuehrenbefreiungsantrag.pdf) ausfüllen (**NICHT UNTERSCHREIBEN!**) und an die Dojo-Leitung zur Unterschrift schicken - du bekommst ihn unterschrieben zurück.
+2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.de/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an deiner Dojo-Leitung schicken
 3. Erweitertes Führungszeugnis vor Ort, online ([Anleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/How-to-F%C3%BChrungszeugnis-online-beantragen)) oder per Post (formlose Bitte um Ausstellung und Gebührenbefreiungsantrag an dein nächstes Bürgeramt) beantragen. Dabei den Antrag zur Gebührenbefreiung vorlegen. Siehe
 https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen !!!
 4. Erweitertes Führungszeugnis an deine Dojo-Leitung schicken.
@@ -23,7 +23,7 @@ https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen 
 
 Diese Tipps können dir helfen, damit das Mentoring noch besser klappt. 
 
-1. **Verhaltenskodex**: Beachte den [Verhaltenskodex](https://coderdojo-schoeneweide.de/de/docs/code-of-conduct.pdf), dem du dich verpflichtet hast. Respektiere auf jeden Fall immer die Grenzen der Mentees, auch wenn sie diese nicht immer klar kommunizieren können. Vermeide Körperkontakt sicherheitshalber, wenn dieser nicht absolut notwendig ist (z.B. wenn ein Kind in einer Notlage ist). Vermeide es, mit einem Mentee alleine zu sein.
+1. **Verhaltenskodex**: Beachte den [Verhaltenskodex](https://coderdojo-schoeneweide.de/docs/code-of-conduct.pdf), dem du dich verpflichtet hast. Respektiere auf jeden Fall immer die Grenzen der Mentees, auch wenn sie diese nicht immer klar kommunizieren können. Vermeide Körperkontakt sicherheitshalber, wenn dieser nicht absolut notwendig ist (z.B. wenn ein Kind in einer Notlage ist). Vermeide es, mit einem Mentee alleine zu sein.
 2. **Lockere Atmosphäre**: Vermeide es, eine schulische Atmosphäre zu schaffen. Das klappt, wenn sich alle duzen, alle aufstehen und Pause machen dürfen wenn sie wollen, alle miteinander quatschen können und nicht in Reihen sitzen. Wir haben keinen Erziehungsauftrag - wenn ein Kind sich unangemessen verhält, wende dich an die Workshopleitung oder direkt an die Eltern.
 3. **Fehler feiern**: Kinder haben oft Angst vor Fehlern was manchmal zu einer Art "Lähmung" führt - Sie wissen nicht was sie tun sollen, scheinen keine Ideen zu haben, trauen sich nicht etwas auszuprobieren. In dem Fall hilft es, die Motivation des Kindes anzufachen und selber positiv mit Fehlern umzugehen. 
 3. **Ehrlich sein**: Gib zu, wenn man etwas nicht weiß, und macht euch dann gemeinsam auf die Suche nach der Lösung. Wende dich an Kolleg:innen, wenn du nicht weiterkommst, und setz dich nicht unter Druck.
