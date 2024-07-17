@@ -3,10 +3,10 @@ Als Workshopleiter:in bist du für die organisatorische Planung und Durchführun
 Du willst lieber/ auch einen Workshop gestalten, entwerfen, designen, konzeptionieren? Siehe [[Leitfaden Workshopgestaltung]].
 
 ## Die wichtigsten Veranstaltungsregeln
-1. Achte auf die Einhaltung des [Verhaltenskodex](https://coderdojo-schoeneweide.github.io/docs/code-of-conduct.pdf) und des [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf).
+1. Achte auf die Einhaltung des [Verhaltenskodex](https://coderdojo-schoeneweide.de/docs/code-of-conduct.pdf) und des [Kinder- und Jugendschutzplan des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/kinderschutz/Kinder-%20und%20Jugendschutzplan.pdf).
 5. Achte insbesondere darauf, dass Situationen, bei denen ein:e Mentor:in mit einem Kind alleine ist, nicht passieren. Mentor:innen dürfen nicht außerhalb des Dojos mit den Kindern und Jugendlichen Kontakt aufnehmen. Solche Beziehungen liegen außerhalb des Dojo-Rahmens und können zum Beispiel als Mentoring-Tandem in einem anderen Rahmen nach Absprache mit den Eltern durchgeführt werden.
 6. Protokolliert Zwischenfälle und bespreche sie mit der Dojo-Leiterin (unangemessenes oder anderweitig besorgniserregendes Verhalten von Teilnehmenden, Familienmitgliedern oder Teammitgliedern).
-2. Nur via Pretix angemeldete Kinder dürfen teilnehmen. Denn nur von diesen Kindern haben wir die Notfallkontakt-Telefonnummern der Eltern und nur diese Kinder bzw. ihre Eltern haben den [Teilnahmebedingungen](https://coderdojo-schoeneweide.github.io/docs/teilnahmebedingungen.pdf) zugestimmt.
+2. Nur via Pretix angemeldete Kinder dürfen teilnehmen. Denn nur von diesen Kindern haben wir die Notfallkontakt-Telefonnummern der Eltern und nur diese Kinder bzw. ihre Eltern haben den [Teilnahmebedingungen](https://coderdojo-schoeneweide.de/docs/teilnahmebedingungen.pdf) zugestimmt.
 3. Informiere dich vor der Veranstaltung, wo Notausgänge und [Erste-Hilfe-Koffer](https://www.htw-berlin.de/einrichtungen/hochschulleitung/sicherheitsingenieure/erste-hilfe/) zu finden sind.
 
 ## How to Workshopleitung
