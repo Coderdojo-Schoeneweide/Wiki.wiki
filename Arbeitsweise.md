@@ -30,7 +30,7 @@ Es gibt verschiedene Kategorien:
 
 > Workshops und Teamveranstaltungen, sowohl konkret geplante als auch Ideen und Empfehlungen.
 
-**Backlog (mögliche Todos)**
+**Todo**
 
 > Aufgaben, die noch nicht zugeteilt und begonnen wurden. Daraus können sich jederzeit welche ausgesucht werden. Die Aufgaben haben einen Estimate-Wert, der eine ungefähre Aufwandsschätzung darstellt. Die Aufgaben haben außerdem eine Priorität, die die Wichtigkeit der Aufgabe für das Dojo darstellt.
 
@@ -42,7 +42,7 @@ Es gibt verschiedene Kategorien:
 
 > Aufgaben, die erledigt wurden. Wenn das Sprint-Meeting dann stattfindet, wird dieser Abschnitt in Sprint X (Datum) umbenannt und eine neue Kategorie namens "Done" eröffnet.
 
-**Needs Refinement (Ideensammlung)**
+**Lose Ideensammlung**
 
 > Aufgaben, die noch keine Aufwandsschätzung hatten und nicht ausformuliert sind. Hier kannst du alle möglichen Ideen, die dir so kommen, reinschreiben.
 
@@ -54,14 +54,15 @@ Es gibt verschiedene Kategorien:
 
 > Wir haben ganz viele großartige Ideen,  aber nicht alle können unmittelbar realisiert werden. Hier findest du Aufgaben, die aus verschiedenen Gründen erstmal zurück gestellt worden sind. Fällt dir eine Karte auf, die sich jetzt (wieder) realisieren lässt? Dan tau sie gerne auf!
 
-**Templates**
+**Verworfen**
 
-> Hier sind wichtige Templates zu finden, die wir immer wieder brauchen. Du kannst ganz einfach welche hinzugefügt. 
+> Manche Ideen können leider gar nicht umgesetzt werden oder wir haben uns als Team dagegen entschieden.
+
 
 ***
 ***
 
-# Matrix || Element
+# Slack
 
 ### Was genau ist das?
 
@@ -83,15 +84,15 @@ Jederzeit
 
 ### Wie benutzen wir es?
 
-Wir haben Räume für verschiedene Themen. Falls dir ein Thema fehlt, kannst du es gerne hinzufügen und mitteilen, wofür es genutzt werden soll. Viele Namen sind selbsterklärend, allerdings gibt es für einige Räume nochmal Beschreibungen. Die findest du, indem du auf den Raum klickst.
+Wir haben Channel für verschiedene Themen. Falls dir ein Thema fehlt, kannst du es gerne hinzufügen und mitteilen, wofür es genutzt werden soll. Viele Namen sind selbsterklärend, allerdings gibt es für einige Channel nochmal Beschreibungen. Die findest du, indem du auf den Channel klickst.
 
-Bitte versuche immer, im richtigen Raum zu posten, und nicht alles in "Allgemein" zu schreiben. 
+Bitte versuche immer, im richtigen Channel zu posten, und nicht alles in "Allgemein" zu schreiben. 
 
-Man ist nicht automatisch in Räumen drin, sondern man muss diese erst beitreten, auch um Benachrichtigungen zu erhalten. Räume, denen man noch nicht angehört, sind mit einem + gekennzeichnet, die anderen mit einem #. Du brauchst nur denen beitreten, die dich interessieren oder die in deinen Aufgabenbereich fallen.
+Man ist nicht automatisch in Channeln drin, sondern man muss diese erst beitreten, auch um Benachrichtigungen zu erhalten. Du brauchst nur denen beitreten, die dich interessieren oder die in deinen Aufgabenbereich fallen.
 
-Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Diese Funktion wird allerdings erst später auf Matrix ausgerollt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
+Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
 
-Sprint Meetings laufen meistens über BBB oder Zoom. Über Element kannst du auch Einzel- oder Gruppenanrufe führen. Allerdings existieren momentan bei einigen Probleme. Probiere es doch gerne mal selbst aus.
+Meetings laufen meistens über Zoom. Über Slack kannst du auch Einzel- oder Gruppenanrufe führen ("Huddles").
 
 ***
 
