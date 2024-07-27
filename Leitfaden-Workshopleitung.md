@@ -15,21 +15,20 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 1. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wieder und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
 2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 1. Wähle einen Workshopleitfaden aus oder [gestalte selber einen Workshop](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung).
-2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen. Erstelle ggfs. einen Matrix-Raum für alle Absprachen rund um den Workshop.
+2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen. Erstelle ggfs. einen Slack-Channel für alle Absprachen rund um den Workshop.
 3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein. Kündige ihn beim nächsten Stand-Up an.
-4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team (Matrix-Raum "Workshoprahmenplanung" oder dem Raum deines Workshops) an.
-10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops an der HTW im Raum WH C 577 statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Spezielle Räume wie H001 (Blick auf die Spree!) können beim Veranstaltungsservice gebucht werden.
+4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team (Slack-Channel "Workshops" oder dem Raum deines Workshops) an.
+10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops in der Mittelpunktbibliothek "Alte Feuerwache" in Schöneweide, im Raum "Wagenhalle" statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Die Bibliothek öffnet Samstags um 10:00, ab da kann aufgebaut werden. Den Schlüssel bekommt man an der Rezeption.
 11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus).
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
 16. Besorge/ aktualisiere Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
-17. Stelle sicher, dass am Tag des Workshops [WLAN]((https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/CoderDojo-SW-WLAN)) verfügbar ist (falls erforderlich).
-19. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
+17. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
 22. Sei am Tag des Dojos 30-60 Minuten eher da und koordiniere die [Vorbereitung](#vor-dem-workshop).
 24. Wirke an der Workshop-Durchführung mit. 
 25. Bespreche den Workshop mit den Mentor:innen, um ihn zu evaluieren.
-26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird.
+26. Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird. Es gibt z.B. einen Besen bei der Rezeption.
 28. Delegiere an PR: ggf. Blog-Eintrag über Workshop schreiben und auf Social Media Kanälen teilen.
 
 ## Orientierung zum Betreuungsschlüssel
