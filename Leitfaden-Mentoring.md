@@ -41,6 +41,6 @@ Diese Tipps können dir helfen, damit das Mentoring noch besser klappt.
 
 Wenn dir die Tipps auf unserer Seite und "Learning by doing" bei unseren Veranstaltungen noch nicht reicht, gibt es einige Weiterbildungsangebote, die du nutzen kannst:
 
-* Jedes Semester veranstaltet das CoderDojo Schöneweide einen Mentoring101 Workshop, bei dem du die Grundlagen des Mentoring lernen kannst. Der Workshop findet zu Semesterbeginn statt (im Oktober oder April) und wird via Matrix angekündigt.
+* Jedes Semester veranstaltet das CoderDojo Schöneweide einen Mentoring101 Workshop, bei dem du die Grundlagen des Mentoring lernen kannst. Der Workshop findet zu Semesterbeginn statt (im Oktober oder April) und wird via Slack angekündigt.
 * E-Learning-Modul der Raspberry Pi Foundation: [How to mentor at a dojo?](https://projects.raspberrypi.org/en/projects/dojo-mentoring)
 * Kostenloser online MOOC "Learning Creative Learning": https://lcl.media.mit.edu/
