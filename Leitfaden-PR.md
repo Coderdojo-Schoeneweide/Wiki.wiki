@@ -8,7 +8,7 @@ Dieser Leitfaden beinhaltet Best Practises und Tipps für den PR-Bereich.
 # Ansprechpersonen
 Linda und Mathias
 
-# Allgemeines
+# Wichtige Regeln
 ## Inklusive, genderneutrales Design & Sprache 
 Um mehr Menschen, insb. Menschen aller Geschlechter, anzusprechen möchten wir unsere Medien und Sprache genderneutral gestalten. Dafür: 
 * nutzen wir geschlechtsneutrale Sprache wenn möglich (z.B. Teilnehmende, Lehrkräfte, junge Menschen, Lernende)
