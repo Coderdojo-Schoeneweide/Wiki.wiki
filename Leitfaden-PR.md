@@ -1,6 +1,36 @@
 Dieser Leitfaden beinhaltet Best Practises und Tipps für den PR-Bereich.
 
-# Unsere Kanäle
+# Ziele des PR-Teams
+1. Unsere Arbeit und Angebot auf Social Media zielgruppenorientiert bewerben.
+2. Unser Netzwerk pflegen um diversere Gruppen erreichen zu können.
+3. Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
+
+# Ansprechpersonen
+Linda und Mathias
+
+# Allgemeines
+## Inklusive, genderneutrales Design & Sprache 
+Um mehr Menschen, insb. Menschen aller Geschlechter, anzusprechen möchten wir unsere Medien und Sprache genderneutral gestalten. Dafür: 
+* nutzen wir geschlechtsneutrale Sprache wenn möglich (z.B. Teilnehmende, Lehrkräfte, junge Menschen, Lernende)
+* gendern wir mit dem Doppelpunkt, wenn es nicht anders geht (z.B. Mentor:innen)
+* vermeiden wir Bilder, Grafiken und Farben, die das Klischee von Informatik als Männerdomäne unterstützen
+* nutzen wir einfach verständliche Sprache, die ohne Fachbegriffe auskommt
+* heben wir Veranstaltungsaspekte hervor, die mit Klischees über Informatik brechen, z.B. Kreativität und Gemeinschaftlichkeit
+
+## Fotos und Videos
+Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es jedoch einige Datenschutzaspekte und weiteres zu beachten: 
+0. Sprich vorher mit den Mentor:innen über deine Aufnahmepläne, damit sie sich darauf einstellen können. Manche Mentor:innen möchten außerdem nicht fotografiert werden, respektiere das bitte und findet eine Lösung (z.B. nicht fotografieren, verpixeln, ...).
+1. Wenn du bei einer Veranstaltung Fotos oder Videos machst, informiere alle Teilnehmenden vorher darüber: "Ich werde einige Aufnahmen für unser Social Media machen. Ich mache die Aufnahmen so, dass die Gesichter und Namensschilder nicht erkennbar sind oder ich bearbeite die Bilder im nachhinein. Ich lösche die Bilder danach von meinen privaten Geräten. Falls sich mit den Aufnahmen trotzdem wer unwohl fühlt und nicht aufgenommen werden mag: Kein Problem! Sprecht mich einfach kurz an". 
+2. Falls Personen auf Veranstaltungen anwesend sind, die dich möglicherweise nicht verstanden haben (z.B. Eltern die kein Deutsch sprechen), versuche es ihnen mit Hilfe eines Übersetzungsdienstes zu erklären. Im Zweifelsfall besser keine Aufnahme machen!
+3. Mach deine Bilder und Videos so, dass die Veranstaltung nicht gestört wird. 
+4. Wenn du die Werke der Teilnehmenden filmst oder fotografierst, frag sie vorher um Erlaubnis. 
+5. Bearbeite die Bilder und Videos, sodass keine Gesichter mehr erkennbar sind (z.B. verpixeln). Auch Namensschilder und andere identifizierenden Dinge müssen verpixelt werden. Auch Bildschirme könnten identifizierende Informationen beinhalten (Spiegelungen, Username). Verpixel zur Sicherheit auch Markennamen und -symbole. Achte darauf, dass auch Audioaufnahmen keine Teilnehmenden identifizieren. 
+6. Lade die Medien in den passenden Ordner im PR-Drive ("Bilder" > "Workshops" > neuer Ordner für die Veranstaltung mit Datum).
+7. Lösche alle Medien, in denen noch Teilnehmende identifiziert werden können, von deinen Geräten.
+
+# Unsere Arbeit und Angebote auf Social Media zielgruppenorientiert bewerben
+
+## Unsere Kanäle
 Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
 * Facebook (erreicht Eltern)
 * Instagram (erreicht Eltern und potentielle Kooperationspartner:innen)
@@ -12,7 +42,7 @@ Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
 
 Zugang kann über Linda angefragt werden. Den Newsletter verschickt Bruno.
 
-# Veranstaltungsankündigung
+## Veranstaltungsankündigung
 Veranstaltungen können auf Social Media (FB, Insta) beworben werden - so weiß unsere Zielgruppe, wann unsere Angebote stattfinden.
 Dies passiert idr. wie folgt:
 1. 3 Wochen vor der Veranstaltung: Eine Person aus dem Workshop-Bereich oder die Ansprechperson für PR informiert das PR-Team über eine **anstehende Veranstaltung**, sowie zu kommunizierende Infos. Bei Bedarf erfragt das PR-Team weitere Infos.
@@ -36,7 +66,7 @@ Dies passiert idr. wie folgt:
   * Vermeidet Fremdwörter - Beschreibung ist möglichst einfach und zugänglich.
 8. Der Beitrag kann nun ebenfalls in dieser Form (Text + Bild) auf nebenan.de und Kindaling veröffentlicht werden.
 
-# Veranstaltungsrückblick
+## Veranstaltungsrückblick
 Man kann auf Social Media Veranstaltungsrückblicke posten, um unsere Zielgruppe zu inspirieren, zu den nächsten Veranstaltungen zu kommen. 
 Dies passiert wie folgt:
 1. Eine Veranstaltung besuchen um einige Fotos zu machen (siehe weiter unten "Fotos") oder Videos und Impressionen einzufangen.
@@ -50,21 +80,8 @@ Dies passiert wie folgt:
   * Vermeidet Fremdwörter
   * Keine Teilnehmenden sind identifizierbar (sichtbare Namensschilder, erkennbare Gesichter)
 
-# Inklusive, genderneutrales Design & Sprache 
-Um mehr Menschen, insb. Menschen aller Geschlechter, anzusprechen möchten wir unsere Medien und Sprache genderneutral gestalten. Dafür: 
-* nutzen wir geschlechtsneutrale Sprache wenn möglich (z.B. Teilnehmende, Lehrkräfte, junge Menschen, Lernende)
-* gendern wir mit dem Doppelpunkt, wenn es nicht anders geht (z.B. Mentor:innen)
-* vermeiden wir Bilder, Grafiken und Farben, die das Klischee von Informatik als Männerdomäne unterstützen
-* nutzen wir einfach verständliche Sprache, die ohne Fachbegriffe auskommt
-* heben wir Veranstaltungsaspekte hervor, die mit Klischees über Informatik brechen, z.B. Kreativität und Gemeinschaftlichkeit
+# Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen
+Wir haben ein [Corporate Design](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Corporate-Design). Dieses sollte in unserer Kommunikation verwendet werden. Es ist in Canva hinterlegt.
 
-# Fotos und Videos
-Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es jedoch einige Datenschutzaspekte und weiteres zu beachten: 
-0. Sprich vorher mit den Mentor:innen über deine Aufnahmepläne, damit sie sich darauf einstellen können. Manche Mentor:innen möchten außerdem nicht fotografiert werden, respektiere das bitte und findet eine Lösung (z.B. nicht fotografieren, verpixeln, ...).
-1. Wenn du bei einer Veranstaltung Fotos oder Videos machst, informiere alle Teilnehmenden vorher darüber: "Ich werde einige Aufnahmen für unser Social Media machen. Ich mache die Aufnahmen so, dass die Gesichter und Namensschilder nicht erkennbar sind oder ich bearbeite die Bilder im nachhinein. Ich lösche die Bilder danach von meinen privaten Geräten. Falls sich mit den Aufnahmen trotzdem wer unwohl fühlt und nicht aufgenommen werden mag: Kein Problem! Sprecht mich einfach kurz an". 
-2. Falls Personen auf Veranstaltungen anwesend sind, die dich möglicherweise nicht verstanden haben (z.B. Eltern die kein Deutsch sprechen), versuche es ihnen mit Hilfe eines Übersetzungsdienstes zu erklären. Im Zweifelsfall besser keine Aufnahme machen!
-3. Mach deine Bilder und Videos so, dass die Veranstaltung nicht gestört wird. 
-4. Wenn du die Werke der Teilnehmenden filmst oder fotografierst, frag sie vorher um Erlaubnis. 
-5. Bearbeite die Bilder und Videos, sodass keine Gesichter mehr erkennbar sind (z.B. verpixeln). Auch Namensschilder und andere identifizierenden Dinge müssen verpixelt werden. Auch Bildschirme könnten identifizierende Informationen beinhalten (Spiegelungen, Username). Verpixel zur Sicherheit auch Markennamen und -symbole. Achte darauf, dass auch Audioaufnahmen keine Teilnehmenden identifizieren. 
-6. Lade die Medien in den passenden Ordner im PR-Drive ("Bilder" > "Workshops" > neuer Ordner für die Veranstaltung mit Datum).
-7. Lösche alle Medien, in denen noch Teilnehmende identifiziert werden können, von deinen Geräten.
+# Unser Netzwerk pflegen um diversere Gruppen erreichen zu können
+_Noch keine Infos - Vielleicht möchtest du etwas ergänzen?_
