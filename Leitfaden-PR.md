@@ -80,6 +80,26 @@ Dies passiert wie folgt:
   * Vermeidet Fremdwörter
   * Keine Teilnehmenden sind identifizierbar (sichtbare Namensschilder, erkennbare Gesichter)
 
+## Canva
+Canva ist eine Web-App zum Design von Sachen wie Instagram-Kacheln, Plakaten, Visitenkarten und Präsentationen.
+Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Slack im Digitale PR Channel erfragt werden.
+
+Über deinen Canva-Account kannst du auch die Affinity-Desktop-Apps kostenfrei nutzen.
+
+**Wichtig**: Sortiere deine Designs in die passenden Projektordner (lege neue an, wenn ein passender Ordner nicht dabei ist). Vermische nicht deine privaten Designs mit denen für die CoderDojo-Organisation. Teile deine neu angelegten Designs über den Share-Button immer so, dass alle aus der CoderDojo-Organisation das Design bearbeiten können:
+
+1. Klicke im Design auf "Share"
+
+![image](https://github.com/user-attachments/assets/a5171fd0-48ad-42f7-8ea8-a4d87d6f49fa)
+
+2. Klicke bei "People with access" auf "Edit"
+
+![image](https://github.com/user-attachments/assets/91a953db-6029-42ad-8fdf-ee0ecc604758)
+
+3. Stelle sicher dass "CoderDojo Schöneweide's Team" "Edit"-Rechte hat
+
+![image](https://github.com/user-attachments/assets/38bbdf70-6b45-4873-8ac8-a4032ef3277a)
+
 ## Videos
 Du kannst YouTube-Videos oder Reels produzieren um unsere Zielgruppen zu erreichen. Siehe [Leitfaden Videoproduktion](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Videoproduktion).
 
