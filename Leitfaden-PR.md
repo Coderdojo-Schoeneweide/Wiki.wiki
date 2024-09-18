@@ -28,7 +28,7 @@ Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es je
 6. Lade die Medien in den passenden Ordner im PR-Drive ("Bilder" > "Workshops" > neuer Ordner für die Veranstaltung mit Datum).
 7. Lösche alle Medien, in denen noch Teilnehmende identifiziert werden können, von deinen Geräten.
 
-# Unsere Arbeit und Angebote auf Social Media zielgruppenorientiert bewerben
+# How to: Unsere Arbeit und Angebote auf Social Media zielgruppenorientiert bewerben
 
 ## Unsere Kanäle
 Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
@@ -80,8 +80,8 @@ Dies passiert wie folgt:
   * Vermeidet Fremdwörter
   * Keine Teilnehmenden sind identifizierbar (sichtbare Namensschilder, erkennbare Gesichter)
 
-# Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen
+# How to: Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen
 Wir haben ein [Corporate Design](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Corporate-Design). Dieses sollte in unserer Kommunikation verwendet werden. Es ist in Canva hinterlegt.
 
-# Unser Netzwerk pflegen um diversere Gruppen erreichen zu können
+# How to: Unser Netzwerk pflegen um diversere Gruppen erreichen zu können
 _Noch keine Infos - Vielleicht möchtest du etwas ergänzen?_
