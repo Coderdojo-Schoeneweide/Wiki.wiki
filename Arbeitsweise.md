@@ -34,37 +34,21 @@ Für Tabellendokumente, Bildmaterial, Workshopplänen in Progress, PDFS und grö
 So wenig wie möglich. Wenn es geht, besser das Wiki verwenden, da dieses Versionsverwaltung und Backup bietet.
 
 **Wie benutzen wir es?**
-Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf, dass nur die verpixelten Bilder hochgeladen werden dürfen. 
+Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf, dass nur die verpixelten Bilder hochgeladen werden dürfen.
 
-## Canva
-
-**Was genau ist das?**
-Canva ist eine Web-App zum Design von Sachen wie Instagram-Kacheln, Plakaten, Visitenkarten und Präsentationen.
-
-**Wofür nutzen wir es?**
-Um unsere Instagramkacheln zu designen, aber auch für Plakate und andere Print-Medien.
-
-**Wann benutzen wir es?**
-Wann immer es notwendig ist.
-
-**Wie benutzen wir es?**
-Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Slack im Digitale PR Channel erfragt werden.
-
-Wichtig: Vermische nicht deine privaten Designs mit denen für die CoderDojo-Organisation. Teile deine neu angelegten Designs über den Share-Button immer so, dass alle aus der CoderDojo-Organisation das Design bearbeiten können.
-
-## Miro
+## Google Calendar
 
 **Was genau ist das?**
-Online-Whiteboard - Online-Tafel
+Ein Cloud-Kalender
 
 **Wofür nutzen wir es?**
-Ideen sammeln, austauschen und weiterentwickeln
+Um Team-Termine, Networking-Termine, Workshops usw. zu vermerken. 
 
 **Wann benutzen wir es?**
-Bei besonderen Veranstaltungen, wenn wir z.B. nach neuen Möglichkeiten zur Strukturierung des Dojos suchen oder uns neue Workshop-Themen überlegen wollen.
+Wann immer ein Termin für alle/ mehrere bekannt sein soll.
 
 **Wie benutzen wir es?**
-Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board für eine Veranstaltung und befüllen es mit Zetteln, Formen und Texten. Der Link wird dann an alle gesendet, damit sie mitmachen oder das Board ansehen können.
+Wenn wir von einem neuen CoderDojo-Termin erfahren, tragen wir ihn im Kalender ein. Alle können den Kalender in ihren persönlichen Kalender integrieren und auch Notifications erhalten. So wissen sie, wann welche Workshops oder andere Termine stattfinden.
 
 ## Wiki
 
@@ -90,6 +74,20 @@ Hier gibt es immer etwas zu tun:
 * Information outdated? Information fehlt? Aktualisiere eine Seite!
 * Eine Seite fehlt? Füge sie mit hinzu!
 * Hol die Feedback für deine Arbeit, im "Feedback" Channel auf Matrix.
+
+## Miro
+
+**Was genau ist das?**
+Online-Whiteboard - Online-Tafel
+
+**Wofür nutzen wir es?**
+Ideen sammeln, austauschen und weiterentwickeln
+
+**Wann benutzen wir es?**
+Bei besonderen Veranstaltungen, wenn wir z.B. nach neuen Möglichkeiten zur Strukturierung des Dojos suchen oder uns neue Workshop-Themen überlegen wollen.
+
+**Wie benutzen wir es?**
+Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board für eine Veranstaltung und befüllen es mit Zetteln, Formen und Texten. Der Link wird dann an alle gesendet, damit sie mitmachen oder das Board ansehen können. Wir haben eine CoderDojo-Organisation mit 100 Plätzen. Falls du Zugriff möchtest, melde dich bei deiner Ansprechperson!
 
 ***
 
