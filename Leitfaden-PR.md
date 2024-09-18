@@ -80,6 +80,9 @@ Dies passiert wie folgt:
   * Vermeidet Fremdwörter
   * Keine Teilnehmenden sind identifizierbar (sichtbare Namensschilder, erkennbare Gesichter)
 
+## Videos
+Du kannst YouTube-Videos oder Reels produzieren um unsere Zielgruppen zu erreichen. Siehe [Leitfaden Videoproduktion](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Videoproduktion).
+
 # How to: Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen
 Wir haben ein [Corporate Design](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Corporate-Design). Dieses sollte in unserer Kommunikation verwendet werden. Es ist in Canva hinterlegt.
 
