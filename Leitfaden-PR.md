@@ -1,7 +1,7 @@
 Dieser Leitfaden beinhaltet Best Practises und Tipps für den PR-Bereich.
 
 # Ziele des PR-Teams
-1. Unsere Arbeit und Angebot auf Social Media zielgruppenorientiert bewerben.
+1. Unsere Arbeit und Angebot zielgruppenorientiert bewerben.
 2. Unser Netzwerk pflegen um diversere Gruppen erreichen zu können.
 3. Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
 
@@ -28,9 +28,9 @@ Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es je
 6. Lade die Medien in den passenden Ordner im PR-Drive ("Bilder" > "Workshops" > neuer Ordner für die Veranstaltung mit Datum).
 7. Lösche alle Medien, in denen noch Teilnehmende identifiziert werden können, von deinen Geräten.
 
-# How to: Unsere Arbeit und Angebote auf Social Media zielgruppenorientiert bewerben
+# How to: Unsere Arbeit und Angebote zielgruppenorientiert bewerben
 
-## Unsere Kanäle
+## Unsere Social Media Kanäle
 Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
 * Facebook (erreicht Eltern)
 * Instagram (erreicht Eltern und potentielle Kooperationspartner:innen)
@@ -42,7 +42,7 @@ Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
 
 Zugang kann über Linda angefragt werden. Den Newsletter verschickt Bruno.
 
-## Veranstaltungsankündigung
+## Veranstaltungsankündigung via Social Media
 Veranstaltungen können auf Social Media (FB, Insta) beworben werden - so weiß unsere Zielgruppe, wann unsere Angebote stattfinden.
 Dies passiert idr. wie folgt:
 1. 3 Wochen vor der Veranstaltung: Eine Person aus dem Workshop-Bereich oder die Ansprechperson für PR informiert das PR-Team über eine **anstehende Veranstaltung**, sowie zu kommunizierende Infos. Bei Bedarf erfragt das PR-Team weitere Infos.
