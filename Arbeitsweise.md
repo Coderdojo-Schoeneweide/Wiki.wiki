@@ -1,89 +1,17 @@
-# Plane
+# Tools
 
-### Was genau ist das?
-Online-Tool zur Projektverwaltung und -organisation
+## Slack
 
-***
-
-### Wofür nutzen wir es?
-Aufgaben & Ideen notieren und verwalten, Personen und Kategorien zuordnen
-
-***
-
-### Wann benutzen wir es?
-Vor allem während der Sprint-Meetings. Du kannst trotzdem jederzeit eine Aufgabe aus dem
-Backlog auswählen, dir selbst oder anderen zuordnen und in "In Progress" oder
-"Done" verschieben.
-
-***
-
-### Wie benutzen wir es?
-
-  _Kleiner Fun-Fact: Wir können auf Plane mit Markdown arbeiten._
-
-Der Großteil der Arbeit findet auf unserem gemeinsamen Board "Allgemeines" statt. Das Board ist jederzeit gut gefüllt, da übriggebliebene Aufgaben und Veranstaltungen aus den vorherigen Semestern übertragen werden.
-
-
-Es gibt verschiedene Kategorien:
-
-**Meetings & Events**
-
-> Workshops und Teamveranstaltungen, sowohl konkret geplante als auch Ideen und Empfehlungen.
-
-**Todo**
-
-> Aufgaben, die noch nicht zugeteilt und begonnen wurden. Daraus können sich jederzeit welche ausgesucht werden. Die Aufgaben haben einen Estimate-Wert, der eine ungefähre Aufwandsschätzung darstellt. Die Aufgaben haben außerdem eine Priorität, die die Wichtigkeit der Aufgabe für das Dojo darstellt.
-
-**In Progress**
-
-> Aufgaben, die bereits zugeordnet und begonnen wurden und bis zum nächsten Sprint Meeting erledigt werden sollen. Dokumentiere deinen Fortschritt auf deiner Karte, oder stelle Fragen. Du kannst hier auch deine Ergebnisse verlinken (z.B. via Google-Drive-Link).
-
-**Done**
-
-> Aufgaben, die erledigt wurden. Wenn das Sprint-Meeting dann stattfindet, wird dieser Abschnitt in Sprint X (Datum) umbenannt und eine neue Kategorie namens "Done" eröffnet.
-
-**Lose Ideensammlung**
-
-> Aufgaben, die noch keine Aufwandsschätzung hatten und nicht ausformuliert sind. Hier kannst du alle möglichen Ideen, die dir so kommen, reinschreiben.
-
-**Vergangene Meetings**
-
-> Hier findest du Meetings,  die bereits durchgeführt wurden sind, falls du mal nicht dabei sein konntest und/oder etwas nachlesen möchtest.
-
-**Auf Eis**
-
-> Wir haben ganz viele großartige Ideen,  aber nicht alle können unmittelbar realisiert werden. Hier findest du Aufgaben, die aus verschiedenen Gründen erstmal zurück gestellt worden sind. Fällt dir eine Karte auf, die sich jetzt (wieder) realisieren lässt? Dan tau sie gerne auf!
-
-**Verworfen**
-
-> Manche Ideen können leider gar nicht umgesetzt werden oder wir haben uns als Team dagegen entschieden.
-
-
-***
-***
-
-# Slack
-
-### Was genau ist das?
-
+**Was genau ist das?**
 Kommunikationsplattform
 
-***
-
-### Wofür nutzen wir es?
-
+**Wofür nutzen wir es?**
 zum allgemeinen Austausch, Organisation von Treffen, Verlinkungen von Informationen
 
-***
-
-### Wann benutzen wir es?
-
+**Wann benutzen wir es?**
 Jederzeit
 
-***
-
-### Wie benutzen wir es?
-
+**Wie benutzen wir es?**
 Wir haben Channel für verschiedene Themen. Falls dir ein Thema fehlt, kannst du es gerne hinzufügen und mitteilen, wofür es genutzt werden soll. Viele Namen sind selbsterklärend, allerdings gibt es für einige Channel nochmal Beschreibungen. Die findest du, indem du auf den Channel klickst.
 
 Bitte versuche immer, im richtigen Channel zu posten, und nicht alles in "Allgemein" zu schreiben. 
@@ -92,186 +20,92 @@ Man ist nicht automatisch in Channeln drin, sondern man muss diese erst beitrete
 
 Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "Im Thread antworten", damit alles übersichtlich bleibt. Reaktionen auf Nachrichten sind erwünscht, wir haben einige süße Emojis.
 
-Meetings laufen meistens über Zoom. Über Slack kannst du auch Einzel- oder Gruppenanrufe führen ("Huddles").
+Online-Meetings laufen meistens über Zoom. Über Slack kannst du auch Einzel- oder Gruppenanrufe führen ("Huddles").
 
-***
+## Google Drive
 
-***
+**Was genau ist das?**
+Ein Cloud-Datenspeicher
 
-# Canva
+**Wofür nutzen wir es?**
+Für Tabellendokumente, Bildmaterial, Workshopplänen in Progress, PDFS und größeren Dateien und dem Speichern von Informationen, die nicht außerhalb des Teams bekannt sein sollen.
 
-### Was genau ist das?
+**Wann benutzen wir es?**
+So wenig wie möglich. Wenn es geht, besser das Wiki verwenden, da dieses Versionsverwaltung und Backup bietet.
 
+**Wie benutzen wir es?**
+Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf, dass nur die verpixelten Bilder hochgeladen werden dürfen. 
+
+## Canva
+
+**Was genau ist das?**
 Canva ist eine Web-App zum Design von Sachen wie Instagram-Kacheln, Plakaten, Visitenkarten und Präsentationen.
 
-***
-
-### Wofür nutzen wir es?
-
+**Wofür nutzen wir es?**
 Um unsere Instagramkacheln zu designen, aber auch für Plakate und andere Print-Medien.
 
-***
-
-### Wann benutzen wir es?
-
+**Wann benutzen wir es?**
 Wann immer es notwendig ist.
 
-***
+**Wie benutzen wir es?**
+Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Slack im Digitale PR Channel erfragt werden.
 
-### Wie benutzen wir es?
+Wichtig: Vermische nicht deine privaten Designs mit denen für die CoderDojo-Organisation. Teile deine neu angelegten Designs über den Share-Button immer so, dass alle aus der CoderDojo-Organisation das Design bearbeiten können.
 
-Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Matrix im Digitale PR Channel erfragt werden.
+## Miro
 
-***
-
-***
-
-# Miro
-
-### Was genau ist das?
-
+**Was genau ist das?**
 Online-Whiteboard - Online-Tafel
 
-***
-
-### Wofür nutzen wir es?
-
+**Wofür nutzen wir es?**
 Ideen sammeln, austauschen und weiterentwickeln
 
-***
-
-### Wann benutzen wir es?
-
+**Wann benutzen wir es?**
 Bei besonderen Veranstaltungen, wenn wir z.B. nach neuen Möglichkeiten zur Strukturierung des Dojos suchen oder uns neue Workshop-Themen überlegen wollen.
 
-***
-
-### Wie benutzen wir es?
-
+**Wie benutzen wir es?**
 Es gibt keine konkreten Regeln. Wir erstellen einfach ein neues, leeres Board für eine Veranstaltung und befüllen es mit Zetteln, Formen und Texten. Der Link wird dann an alle gesendet, damit sie mitmachen oder das Board ansehen können.
 
-***
+## Wiki
 
-***
-
-# Wiki
-
-### Was genau ist das?
+**Was genau ist das?**
 Wie Wikipedia, aber für das CoderDojo Schöneweide
 
-***
-
-### Wofür nutzen wir es?
+**Wofür nutzen wir es?**
 Zur Sammlung von Wissen, wie z.B. über die Arbeitsweise (diese Wiki-Seite!)
 
-***
-
-### Wann benutzen wir es?
+**Wann benutzen wir es?**
 Wenn wir Informationen für alle im Team und Personen außerhalb sichtbar und verständlich machen wollen, z.B. damit auch andere dieses Wissen verwenden können und das Wissen nicht verloren geht.
 
-***
+**Wie benutzen wir es?**
 
-### Wie benutzen wir es?
+_Nachlesen:_ Nachlesen können alle, jederzeit. Klicke dich durch die Seiten oder Suche nach einem Begriff.
 
-**Nachlesen**: Nachlesen können alle, jederzeit. Klicke dich durch die Seiten oder Suche nach einem Begriff.
-
+_Schreiben:_
 Für Schreibrechte benötigt man:
 - einen GitHub Account
 - Mitgliedschaft im Team der [Coderdojo-Schoeneweide](https://github.com/Coderdojo-Schoeneweide) GitHub Organisation. Wende dich dafür an die Ansprechperson für den [Aufgabenbereich](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Aufgabenbereiche) Webentwicklung. Du findest die aktuelle Ansprechperson für Webentwicklung in der Mitgliederliste im Drive oder frag im Matrix Channel "Webentwicklung".
 
-**Seiten editieren**: Information outdated? Information fehlt? Aktualisiere eine Seite!
-
-**Seiten hinzufügen**: Eine Seite fehlt? Füge sie mit hinzu!
-
-**Feedback einholen**: Hol die Feedback für deine Arbeit, im "Feedback" Channel auf Matrix.
-
-***
+Hier gibt es immer etwas zu tun:
+* Information outdated? Information fehlt? Aktualisiere eine Seite!
+* Eine Seite fehlt? Füge sie mit hinzu!
+* Hol die Feedback für deine Arbeit, im "Feedback" Channel auf Matrix.
 
 ***
 
-# Google Drive
+# Arbeitsabläufe/ Teamzusammenarbeit
+Das CoderDojo Schöneweide arbeitet gemeinsam an der Erfüllung der Mission:
+* Kinder inspirieren, sich für die Welt der Technik zu begeistern
+* Die digitale Welt demokratisieren, sodass alle diese Welt mitgestalten können
+* Förderung von Gruppen, die weniger Zugang zu Informatik haben: Mädchen, Personen mit Behinderung, Personen aus einkommensschwachen und/oder bildungsfernen Familien und/oder aus Familien mit Migrationserfahrung
 
-### Was genau ist das?
+Verschiedene [Aufgabenbereiche](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Aufgabenbereiche) tragen ihren Teil bei, um die Mission zu erfüllen. Jeder Aufgabenbereich hat eigene Arten und Weisen zusammenzuarbeiten. Für alle gilt aber:
+* Wir treffen uns Mittwochs 16:00 - 19:00 an der HTW in Schöneweide (WH C 577) zum Co-Working. Während dessen arbeiten wir gemeinsam oder alleine an Aufgaben und tauschen uns aus. Manchmal gibt es Naschereien, oder wir socializen danach noch zusammen. 
+* Wir kommunizieren wichtiges über Slack
+* Der Newsletter-Kanal auf Slack informiert Teammitglieder über Aktuelles
 
-Ein Cloud-Datenspeicher
+## Zukunftstreffen
+Wenn etwas entschieden werden soll, was das ganze Team betrifft (z.B. größere Anschaffungen, Ausrichtung des Teams, ...), wird dafür via Slack ein Zukunftstreffen einberufen. Hier präsentiert der:die Referent:in der Entscheidung die Argumente für und gegen etwas, zeigt Optionen auf und gibt Empfehlungen ab. Dann bringt jedes Teammitglied seine Perspektive ein. Dann wird ein Konsent getroffen (die beste Entscheidung, gegen die es keine wichtigen Einsprüche gibt). Ein Treffen findet in der Regel während den Hauptzeiten des Co-Workings statt, und dauert je nach Thema ca. eine halbe Stunde. Jede:r kann ein Zukunftstreffen vorbereiten und einberufen.
 
-***
-
-### Wofür nutzen wir es?
-
-Für Tabellendokumente, Bildmaterial, Workshopplänen in Progress, PDFS und größeren Dateien und dem Speichern von Informationen, die nicht außerhalb des Teams bekannt sein sollen.
-
-***
-
-### Wann benutzen wir es?
-
-So wenig wie möglich. Wenn es geht, besser das Wiki verwenden, da dieses Versionsverwaltung und Backup bietet.
-
-***
-
-### Wie benutzen wir es?
-
-Lade Dateien in den korrekten Ordner hoch. Achte bei Bildern von Kindern darauf, dass nur die verpixelten Bilder hochgeladen werden dürfen. 
-
-***
-
-***
-
-***
-
-# Stand-Up-Meetings
-
-### Ablauf
-
-Stand-ups finden regelmäßig statt und dienen dazu, Aufgaben zu koordinieren und sich als Team auszutauschen. Bisher wurden sie alle zwei Wochen durchgeführt und haben etwa eine halbe Stunde gedauert. Bei mehr Teilnehmenden kann es sein, dass es etwas länger dauern wird.
-
-Beim Stand-Up wird darüber gesprochen, welche Aufgaben erledigt wurden. Erledigte Aufgaben werden auf dem Trello-Board ins Done verschoben. Außerdem können Teilnehmende berichten, woran sie gerade arbeiten, oder was als nächstes ansteht. 
-
-Diskussionen sollen nach dem Stand-Up bzw. in separat organisierten Meetings geführt werden.
-
-### Protokollführung
-
-Bei jedem Sprint-Meeting wird eine Person zum schreiben des Protokoll in Form eines Newsletters bestimmt. Siehe auch den Kanal "Newsletter" auf Matrix. Es wird in Stichpunkten festgehalten, was passiert ist und was ansteht und wenn es für bestimmte Aufgaben Ansprechpersonen gibt, werden diese am Ende notiert. 
-
-***
-
-***
-
-***
-
-# Co-Working
-
-Das Co-Working findet jede Woche ab 16 Uhr in WH C 577 statt. Während dessen kann man gemeinsam oder alleine an Aufgaben arbeiten und sich austauschen. Oft gibt es Naschereien. 
-
-Man kann sich auch mit anderen über den Channel "Teamtreffen" zu einem online Co-Working treffen. Wie genau so ein online Co-Working aussieht, kann jede Person für sich entscheiden. Meistens wird eine Zeit festgelegt, in der gearbeitet wird, und am Ende gibt es einen kleinen Ausklang, zum Beispiel werden einige Runden Skribbl gespielt.
-
-***
-
-***
-
-***
-
-# Backlogpflege-Meeting
-Ab und zu findet ein Backlogpflege-Meeting statt. Hierbei werden Karten auf Trello in "Needs Refinement" ausgearbeitet, d.h. beschrieben, mit einer Todo-Liste ausgestattet, gelablet und ggf. mit einer Deadline versehen. Der Aufwand der Karten wird geschätzt und die Karten werden nach wichtigkeit geordnet ins Backlog einsortiert.  
-
-***
-
-***
-
-***
-
-# Zukunftstreffen
-
-  _Kleiner Fun-Fact: In einem Zukunftsmeeting haben wir entschieden, von Slack zu Matrix zu wechseln._
-
-Wenn etwas entschieden werden soll (z.B. größere Anschaffungen, Ausrichtung des Teams, ...), wird dafür ein Zukunftstreffen einberufen. Hier präsentiert der:die Referent:in der Entscheidung die Argumente für und gegen etwas, zeigt Optionen auf und gibt Empfehlungen ab. Das Team diskutiert und stimmt dann direkt beim Meeting oder im Nachhinein online ab. Ein Treffen findet in der Regel während den Hauptzeiten des Co-Workings statt, und dauert je nach Thema ca. eine halbe Stunde. Jede:r kann ein Zukunftstreffen vorbereiten und einberufen.
-
-***
-
-***
-
-***
-
-# Vision-Tag
-
-Ein bis zweimal im Jahr findet der Vision-Tag statt, der mehrer Stunden in Anspruch nimmt. Hier synchronisieren die Teammitglieder ihre Vorstellungen über das CoderDojo Schöneweide, ihre Vision für die Zukunft des CoderDojos und sprechen über ihre Zusammenarbeit. Üblicherweise entstehen bei einem Vision-Tag viele neue Ideen!
+## Projektfindung (aka Vision-Tag)
+Zweimal im Jahr findet die Projektfindung statt, die mehrere Stunden in Anspruch nehmen kann (z.B. verteilt auf mehrere Termine). Hier synchronisieren die Teammitglieder ihre Vorstellungen über das CoderDojo Schöneweide, ihre Vision für die Zukunft des CoderDojos und sprechen über ihre Zusammenarbeit. Üblicherweise entstehen bei einem Vision-Tag viele neue Ideen!
