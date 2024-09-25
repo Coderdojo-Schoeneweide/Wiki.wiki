@@ -107,4 +107,12 @@ Du kannst YouTube-Videos oder Reels produzieren um unsere Zielgruppen zu erreich
 Wir haben ein [Corporate Design](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Corporate-Design). Dieses sollte in unserer Kommunikation verwendet werden. Es ist in Canva hinterlegt.
 
 # How to: Unser Netzwerk pflegen um diversere Gruppen erreichen zu können
-_Noch keine Infos - Vielleicht möchtest du etwas ergänzen?_
+Im Drive gibt es einige Infos zu lokalen Organisationen und Schulen.
+
+## Momentane Vernetzungsaktivitäten
+
+**Kiez AGs in Schöneweide**: Wir nehmen an der Kiez AG Oberschöneweide und der Kiez AG Niederschöneweide teil, was vom Jugendamt Treptow-Köpenick organisiert werden. Dort vernetzen sich Akteur:innen aus dem lokalen pädagogisch-sozialen Bereich. So können Kooperationen mit lokalen Partner:innen aquiriert werden. 
+
+**Sternenfischer**: Wir stehen in Kontakt mit der Ehrenamtsorganisation [Sternenfischer](https://sternenfischer.org/), die Engagementinteressierte an uns weiterleitet. Wir beteiligen uns jährlich bei den [Freiwilligentagen](https://sternenfischer.org/organisationen/freiwilligentage/).
+
+**Fest für Demokratie**: Wir beteiligen uns jährlich bei einem Schöneweider Straßenfest, dem "[Fest für Demokratie](https://zentrum-für-demokratie.de/index.php/aktuelles/511-samstag-25-5-24-fuer-ein-friedliches-miteinander-hier-und-ueberall-kommt-zum-19-fest-fuer-demokratie-nach-schoeneweide)", mit einem Pop-Up-Dojo und Infostand. So lernen wir andere Organisationen aus Schöneweide und die Nachbarschaft kennen.
