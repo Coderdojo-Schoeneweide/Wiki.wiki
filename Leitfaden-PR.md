@@ -18,8 +18,9 @@ Um mehr Menschen, insb. Menschen aller Geschlechter, anzusprechen möchten wir u
 * heben wir Veranstaltungsaspekte hervor, die mit Klischees über Informatik brechen, z.B. Kreativität und Gemeinschaftlichkeit
 
 ## Fotos und Videos
-Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es jedoch einige Datenschutzaspekte und weiteres zu beachten: 
-0. Sprich vorher mit den Mentor:innen über deine Aufnahmepläne, damit sie sich darauf einstellen können. Manche Mentor:innen möchten außerdem nicht fotografiert werden, respektiere das bitte und findet eine Lösung (z.B. nicht fotografieren, verpixeln, ...).
+Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es jedoch einige Datenschutzaspekte und weiteres zu beachten:
+ 
+1. Sprich vorher mit den Mentor:innen über deine Aufnahmepläne, damit sie sich darauf einstellen können. Manche Mentor:innen möchten außerdem nicht fotografiert werden, respektiere das bitte und findet eine Lösung (z.B. nicht fotografieren, verpixeln, ...).
 1. Wenn du bei einer Veranstaltung Fotos oder Videos machst, informiere alle Teilnehmenden vorher darüber: "Ich werde einige Aufnahmen für unser Social Media machen. Ich mache die Aufnahmen so, dass die Gesichter und Namensschilder nicht erkennbar sind oder ich bearbeite die Bilder im nachhinein. Ich lösche die Bilder danach von meinen privaten Geräten. Falls sich mit den Aufnahmen trotzdem wer unwohl fühlt und nicht aufgenommen werden mag: Kein Problem! Sprecht mich einfach kurz an". 
 2. Falls Personen auf Veranstaltungen anwesend sind, die dich möglicherweise nicht verstanden haben (z.B. Eltern die kein Deutsch sprechen), versuche es ihnen mit Hilfe eines Übersetzungsdienstes zu erklären. Im Zweifelsfall besser keine Aufnahme machen!
 3. Mach deine Bilder und Videos so, dass die Veranstaltung nicht gestört wird. 
