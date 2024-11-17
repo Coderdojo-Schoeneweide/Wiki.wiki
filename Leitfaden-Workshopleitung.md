@@ -62,6 +62,7 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Unter "Produkte > Produkte > Nachzügler-Tickets > Verfügbarkeit" Parameter "Verfügbar ab" auf drei Tage vor dem Workshop einstellen.
 * Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überprüfen (sollte mittlerweile automatisch funktionieren)
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
+* PR-Team bescheid geben und Link schicken
 
 ## Vor dem Workshop
 * Schlüssel für Raum holen / aufschließen
