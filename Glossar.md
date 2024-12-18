@@ -176,6 +176,9 @@ Auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst.
 
 Ein Workshop ist eine Veranstaltung, bei der wir Kindern und Jugendlichen das Programmieren näher bringen.
 
+## WIP
+* Work in progress: etwas wird noch bzw. gerade noch bearbeitet
+
 ***
 
 # X
