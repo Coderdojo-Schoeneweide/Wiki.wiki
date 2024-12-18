@@ -93,3 +93,7 @@ Folgendes ist zur Vorbereitung des BBB-Raumes zu tun:
 Einlass bei Online-Workshops: Sobald Leitung und Mentor:innen bereit sind und mindestens 2 Kinder "anstehen" können Kinder reingelassen werden. Durch frühen Einlass können technische Probleme gleich erkannt und beseitigt werden.
 
 Projektarbeit bei Online-Workshops: Am besten funktioniert 1:2 Betreuung in Breakout-Rooms.
+
+## Nach dem Workshop
+
+* Wenn du Fotos von der Veranstaltung erstellt hast, lade diese in Google Drive hoch. Am besten zu zensierst vorab die Gesichter, wenn du das schaffst.
