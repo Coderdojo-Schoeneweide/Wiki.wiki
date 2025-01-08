@@ -31,25 +31,27 @@ Um über unser Angebot zu kommunizieren helfen visuelle Medien. Dabei gibt es je
 
 # How to: Unsere Arbeit und Angebote zielgruppenorientiert bewerben
 
-## Unsere Social Media Kanäle
+## Unsere PR Kanäle
 Die folgenden Kanäle können für unsere Kommunikation verwendet werden:
 * Facebook (erreicht Eltern)
 * Instagram (erreicht Eltern und potentielle Kooperationspartner:innen)
 * LinkedIn (erreicht potenzielle Ehrenamtliche)
-* Nebenan.de (erreicht Eltern)
 * Kindaling (erreicht Eltern)
 * YouTube (erreicht potentielle Ehrenamtliche, erreicht potentielle jugendlichte Teilnehmenden)
-* Email-Newsletter (erreicht Eltern)
+* Email-Newsletter via Brevo (erreicht Eltern)
 
-Zugang kann über Linda angefragt werden. Den Newsletter verschickt Bruno.
+Zugang kann über Linda angefragt werden.
+
+## Eltern-Newsletter
+Der Eltern-Newsletter wird in Brevo gemanagt. Zugriff über die PR-Emailadresse. 
+Dort im Reiter "Kampagnen" kann man den vorherigen Newsletter kopieren, bearbeiten und den Versand planen. 
+
+Der Newsletter sollte ca. 1x im Monat versendet werden und informiert über die ankommenden Veranstaltungen. Die anstehenden Veranstaltungen stehen im Kalender. Ein Mitglied des Workshops-Team gibt idr. auch Infos über die nächste anstehende Veranstaltung in den PR-Channel. Bei fehlenden Infos kann der Newsletter trotzdem mit Save-the-Date verschickt werden.
 
 ## Veranstaltungsankündigung via Social Media
-Veranstaltungen können auf Social Media (FB, Insta) beworben werden - so weiß unsere Zielgruppe, wann unsere Angebote stattfinden.
-Dies passiert idr. wie folgt:
-1. 3 Wochen vor der Veranstaltung: Eine Person aus dem Workshop-Bereich oder die Ansprechperson für PR informiert das PR-Team über eine **anstehende Veranstaltung**, sowie zu kommunizierende Infos. Bei Bedarf erfragt das PR-Team weitere Infos.
-2. Die Tickets für die Veranstaltung werden vom Workshop-Team auf **Pretix** freigeschalten.
-3. Bruno verschickt eine Info über die Veranstaltung via **Email-Newsletter**.
-4. Ein **Post-Text** wird an Hand des [Templates](https://docs.google.com/document/d/1b5c799Zfr4j8Tw2YrJhwF5SA7ZGuEyetS6ntQm-2cM0/edit) verfasst (im PR-Drive-Ordner) und beinhaltet mindestens folgende Infos:
+Ein Überblick über die kommenden Veranstaltungen kann (max 1x/Monat) auf Social Media (FB, Insta) beworben werden - so weiß unsere Zielgruppe, wann unsere Angebote stattfinden.
+
+Ein **Post-Text** kann an Hand des [Templates](https://docs.google.com/document/d/1b5c799Zfr4j8Tw2YrJhwF5SA7ZGuEyetS6ntQm-2cM0/edit) verfasst (im PR-Drive-Ordner) und beinhaltet mindestens folgende Infos:
   * Headline um das Interesse zu catchen
   * Kurze Beschreibung des Workshops
   * Veranstaltungsort
@@ -57,18 +59,22 @@ Dies passiert idr. wie folgt:
   * Wo man sich anmelden kann
   * Teilnahme-Voraussetzungen (Alter, Vorkenntnisse, Technik)
   * Hashtags
-5. Eine **Werbekachel** (quadratisches Bild/ digitaler Flyer) wird an Hand der [Vorlage auf Canva](https://www.canva.com/design/DAGRFhzwYyA/7N3xPB05gRMTHXHse_Ut8g/edit?utm_content=DAGRFhzwYyA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) gestaltet.
-6. 2 Wochen vor der Veranstaltung: In der **Facebook-Business-Suite** wird der Beitrag für FB und Insta geplant (Kachel + Text).
-7. **Checke** nochmal, ob alles korrekt ist, bevor du den Beitrag entgültig abschickst:
+
+Eine **Werbekachel** (quadratisches Bild/ digitaler Flyer) wird an Hand der [Vorlage auf Canva](https://www.canva.com/design/DAGRFhzwYyA/7N3xPB05gRMTHXHse_Ut8g/edit?utm_content=DAGRFhzwYyA&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) (to be updated) gestaltet.
+
+In der **Facebook-Business-Suite** wird der Beitrag für FB und Insta geplant (Kachel + Text).
+
+**Checke** nochmal, ob alles korrekt ist, bevor du den Beitrag entgültig abschickst:
   * Alle notwendigen Infos enthalten
   * Daten korrekt
   * Genderneutrales Design 
   * Genderneutrale Sprache
   * Vermeidet Fremdwörter - Beschreibung ist möglichst einfach und zugänglich.
-8. Der Beitrag kann nun ebenfalls in dieser Form (Text + Bild) auf nebenan.de und Kindaling veröffentlicht werden.
+
+Der Beitrag kann nun ebenfalls in dieser Form (Text + Bild) auf nebenan.de und Kindaling veröffentlicht werden.
 
 ## Veranstaltungsrückblick
-Man kann auf Social Media Veranstaltungsrückblicke posten, um unsere Zielgruppe zu inspirieren, zu den nächsten Veranstaltungen zu kommen. 
+Man kann auf Social Media ab und an Veranstaltungsrückblicke posten, um unsere Zielgruppe zu inspirieren, zu den nächsten Veranstaltungen zu kommen. 
 Dies passiert wie folgt:
 1. Eine Veranstaltung besuchen um einige Fotos zu machen (siehe weiter unten "Fotos") oder Videos und Impressionen einzufangen.
 2. Ein bis zwei visuelle Medien, sowie einen Text vorbereiten, der die Veranstaltung zusammenfasst.
