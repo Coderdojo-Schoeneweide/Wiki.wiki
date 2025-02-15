@@ -64,6 +64,8 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
 * PR-Team bescheid geben und Link schicken
 
+[Hier](https://github.com/Coderdojo-Schoeneweide/pretix-python) kann man ein Python-Script finden, was ein neues Event erstellt.
+
 ## Vor dem Workshop
 * Schlüssel für Raum holen / aufschließen
 * Tische umstellen (zu Gruppentischen)
