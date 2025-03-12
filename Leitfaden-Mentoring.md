@@ -12,12 +12,14 @@ Der Stand der Kinder- und Jugendschutzabfragen wird im Drive in der Datei "KiJuS
 
 ### Vorgehen
 
-1. [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.de/docs/einverstaendniserklaerung-datenverarbeitung.pdf) ausfüllen und an die Dojo-Leitung (hallo@coderdojo-schoeneweide.de) schicken
+Bitte schicke die ausgefüllten und unterschriebenen Formulare an [bruno@coderdojo-schoeneweide.de](mailto:bruno@coderdojo-schoeneweide.de).
+
+1. [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.de/docs/einverstaendniserklaerung-datenverarbeitung.pdf) ausfüllen und an die Dojo-Leitung schicken.
 1. [Antrag zur Gebührenbefreiung](https://coderdojo-schoeneweide.de/docs/gebuehrenbefreiungsantrag.pdf) ausfüllen (**NICHT UNTERSCHREIBEN!**) und an die Dojo-Leitung zur Unterschrift schicken - du bekommst ihn unterschrieben zurück.
-2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.de/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an deiner Dojo-Leitung schicken
+2. [Selbstverpflichtungserklärung](https://coderdojo-schoeneweide.de/docs/selbstverpflichtungserklaerung.pdf) ausfüllen und unterschrieben an die Dojo-Leitung schicken.
 3. Erweitertes Führungszeugnis vor Ort, online ([Anleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/How-to-F%C3%BChrungszeugnis-online-beantragen)) oder per Post (formlose Bitte um Ausstellung und Gebührenbefreiungsantrag an dein nächstes Bürgeramt) beantragen. Dabei den Antrag zur Gebührenbefreiung vorlegen. Siehe
 https://service.berlin.de/dienstleistung/120926/. !!! Keine Gebühr überweisen !!!
-4. Erweitertes Führungszeugnis an deine Dojo-Leitung schicken.
+4. Erweitertes Führungszeugnis an die Dojo-Leitung schicken.
 
 ## Mentoring Tipps
 
