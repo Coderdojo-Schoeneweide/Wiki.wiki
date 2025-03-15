@@ -54,7 +54,8 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 
 ## Pretix Workshop erstellen
 * Wenn man das zum ersten mal macht: nicht alleine machen sondern Bruno ansprechen ;)
-* Unter [Pretix](https://pretix.eu/control/) einloggen (bzw. Account erstellen) und unserer Organisation "Coderdojo Schöneweide" beitreten
+* Unter [Pretix](https://pretix.eu/control/) einloggen.
+  * Solltest du noch keinen Account haben, müssen wir deine E-Mail dem Team hinzufügen. Du bekommst dann eine Einladung per E-Mail. Du musst vorher keinen Account erstellen.
 * Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
 * Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
 * Unter "Einstellungen > Allgemein > Texte" "Text auf der Startseite" überarbeiten
@@ -64,7 +65,7 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
 * PR-Team bescheid geben und Link schicken
 
-[Hier](https://github.com/Coderdojo-Schoeneweide/pretix-python) kann man ein Python-Script finden, was ein neues Event erstellt.
+[Hier](https://github.com/Coderdojo-Schoeneweide/pretix-python) kann man ein Python-Script finden, das interaktiv ein neues Event erstellt.
 
 ## Vor dem Workshop
 * Schlüssel für Raum holen / aufschließen
