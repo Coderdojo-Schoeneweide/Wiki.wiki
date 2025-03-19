@@ -22,6 +22,17 @@ Wenn man auf eine Nachricht antworten will, macht man das normalerweise über "I
 
 Online-Meetings laufen meistens über Zoom. Über Slack kannst du auch Einzel- oder Gruppenanrufe führen ("Huddles").
 
+## Google Workspace
+Link: [https://admin.google.com](https://admin.google.com)
+
+**Was ist das?**
+Eine Nutzeroberfläche, um unsere Mitglieder zu verwalten. Hier betreiben wir auch unser Google-Drive und unseren Kalender.
+
+**Gruppen**
+Wir verwalten unterschiedliche Gruppen:
+
+* **Interne Mitglieder:** Hier sind alle Mitglieder inbegriffen, die 
+
 ## Google Drive
 
 **Was genau ist das?**
