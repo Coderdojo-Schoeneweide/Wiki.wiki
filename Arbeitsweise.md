@@ -31,7 +31,12 @@ Eine Nutzeroberfläche, um unsere Mitglieder zu verwalten. Hier betreiben wir au
 **Gruppen**
 Wir verwalten unterschiedliche Gruppen:
 
-* **Interne Mitglieder:** Hier sind alle Mitglieder inbegriffen, die 
+| **Gruppe**            | **Beschreibung**                              | **Rechte**                  |
+|-----------------------|-----------------------------------------------|-----------------------------|
+| Interne Mitglieder    | Hier sind alle Mitglieder inbegriffen.        | Drive, allgemeiner Kalender |
+| AWE-Mitglieder        | Gruppe für Leute, die das AWE belegen.        | Drive, allgemeiner Kalender |
+| Verein                | Für Vereinsmitglieder.                        | Vereins-Drive               |
+| Workshop-Mentor*innen | Für Mentor:innen, die an Workshops mitwirken. | Workshops-Kalender          |
 
 ## Google Drive
 
