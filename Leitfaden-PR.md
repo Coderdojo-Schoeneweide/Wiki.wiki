@@ -6,7 +6,7 @@ Dieser Leitfaden beinhaltet Best Practises und Tipps für den PR-Bereich.
 3. Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
 
 # Ansprechpersonen
-Linda
+Linda, Lisa
 
 # Wichtige Regeln
 ## Inklusive, genderneutrales Design & Sprache 
@@ -89,7 +89,7 @@ Dies passiert wie folgt:
 
 ## Canva
 Canva ist eine Web-App zum Design von Sachen wie Instagram-Kacheln, Plakaten, Visitenkarten und Präsentationen.
-Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Link befindet sich im OnBoard oder kann auf Slack im Digitale PR Channel erfragt werden.
+Wir haben einen NGO-Account, zu dem Mitglieder joinen können. Der Invite-Link ist auf Slack im Digitale PR Channel angepinnt.
 
 Über deinen Canva-Account kannst du auch die Affinity-Desktop-Apps kostenfrei nutzen.
 
@@ -123,3 +123,12 @@ Im Drive gibt es einige Infos zu lokalen Organisationen und Schulen.
 **Sternenfischer**: Wir stehen in Kontakt mit der Ehrenamtsorganisation [Sternenfischer](https://sternenfischer.org/), die Engagementinteressierte an uns weiterleitet. Wir beteiligen uns jährlich bei den [Freiwilligentagen](https://sternenfischer.org/organisationen/freiwilligentage/).
 
 **Fest für Demokratie**: Wir beteiligen uns jährlich bei einem Schöneweider Straßenfest, dem "[Fest für Demokratie](https://zentrum-für-demokratie.de/index.php/aktuelles/511-samstag-25-5-24-fuer-ein-friedliches-miteinander-hier-und-ueberall-kommt-zum-19-fest-fuer-demokratie-nach-schoeneweide)", mit einem Pop-Up-Dojo und Infostand. So lernen wir andere Organisationen aus Schöneweide und die Nachbarschaft kennen.
+
+# So wirst du Teil des PR-Teams
+1. Lies diesen Leitfaden aufmerksam durch.
+2. Tritt auf Slack dem Channel "PR" bei.
+3. Besprich dich mit Linda darüber, welche Aufgaben du übernehmen möchtest.
+4. Wenn du FB/Instagram-Posts übernehmen möchtest benötigst du einen Meta-Account um auf die Facebook Business Suite zuzugreifen, von der aus man FB- und Instagram-Posts managen kann. Schicke Linda einen Link zu deinem FB/Meta-Account.
+5. Wenn du LinkedIn-Posts übernehmen möchtest benötigst du einen LinkedIn-Account. Schicke Linda einen Link zu deinem LinkedIn-Account.
+6. Wenn du Designs anfertigen möchtest und Zugriff auf Canva benötigst, folge dem Link, der im PR-Channel auf Slack angepinnt ist.
+7. Du erhältst bei Bedarf Onboardings in die Tools von anderen Mitgliedern des PR-Teams. Erkundige dich einfach danach!
