@@ -9,6 +9,7 @@ Sie haben folgende Aufgaben:
 
 # Workshops
 * Ansprechperson: Bruno
+* Buddies: Aiko, Chris, Linda, Sascha
 * Bildungsveranstaltungen planen & durchführen.
 * Mentor:innen ausbilden.
 * Siehe [Leitfaden Mentoring](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Mentoring), [Leitfaden Workshopgestaltung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung), [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung)
@@ -21,14 +22,14 @@ Sie haben folgende Aufgaben:
 * Ehrenamtliche weiterbilden (z.B. zu Diversität) und so die Qualität unserer Arbeit verbessern.
 
 # PR
-* Ansprechpersonen: Linda und Mathias
+* Ansprechpersonen: Linda und Lisa
 * Unsere Arbeit und Angebot auf Social Media zielgruppenorientiert bewerben.
 * Unser Netzwerk pflegen um diversere Gruppen erreichen zu können.
 * Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
 * Siehe [Leitfaden PR](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-PR)
 
 # Webentwicklung
-* Ansprechperson: Luis
+* Ansprechperson: Luis und Majd
 * Unsere Arbeit und Angebot auf einer Webseite zielgruppenorientiert darstellen und bewerben.
 
 # Vorstand des Vereins
@@ -36,5 +37,5 @@ Sie haben folgende Aufgaben:
 * Bürokratie & Finanzen managen.
 
 # Organisations-Kreis
-* Alle Ansprechpersonen
+* Alle Ansprechpersonen und einige weitere Vereinsmitglieder
 * Fortschritt beim Erreichen der Mission einschätzen, Hindernisse identifizieren und Lösungswege aufzeigen.
