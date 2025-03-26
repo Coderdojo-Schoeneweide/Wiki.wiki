@@ -16,10 +16,16 @@ Sie haben folgende Aufgaben:
 
 # People & Culture
 * Ansprechpersonen: Sahra und Yannick
-* Neue Ehrenamtliche gewinnen.
-* Ehrenamtlichen ermöglichen ihre Tätigkeit aufzunehmen.
-* Teams stärken und so Ehrenamtliche langfristig gewinnen. 
-* Ehrenamtliche weiterbilden (z.B. zu Diversität) und so die Qualität unserer Arbeit verbessern.
+## Unsere Aufgaben
+* Neue Ehrenamtliche gewinnen
+* Ehrenamtlichen ermöglichen ihre Tätigkeit aufzunehmen
+* Teams stärken und ein produktives Klima schaffen 
+* Weiterbilden und so die Qualität unserer Arbeit verbessern (z.B. zu Diversität)
+* Wenn es mal knirscht: Anlaufstelle bei Konflikten und Mediation.
+## Mitmachen?
+* Melde dich bei Sahra und/oder Yannick
+* Melde dich im Slack-Channel an
+* Check vergangene Projekte im Google-Drive
 
 # PR
 * Ansprechpersonen: Linda und Lisa
