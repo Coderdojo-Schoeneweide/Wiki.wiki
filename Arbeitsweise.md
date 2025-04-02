@@ -1,6 +1,6 @@
 # Unser Verhaltenskodex
 
-[Verhaltenskodex Coder Dojo.pdf](https://github.com/user-attachments/files/19572040/Verhaltenskodex.Coder.Dojo.pdf)
+[Verhaltenskodex Coder Dojo.pdf](https://coderdojo-schoeneweide.de/docs/code-of-conduct.pdf)
 
 # Tools
 
