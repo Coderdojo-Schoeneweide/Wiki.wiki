@@ -14,10 +14,6 @@ Sie haben folgende Aufgaben:
 * Mentor:innen ausbilden.
 * Siehe [Leitfaden Mentoring](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Mentoring), [Leitfaden Workshopgestaltung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung), [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung)
 
-#Unser Verhaltenskodex
-
-[Verhaltenskodex Coder Dojo.pdf](https://github.com/user-attachments/files/19572040/Verhaltenskodex.Coder.Dojo.pdf)
-
 # People & Culture
 * Ansprechpersonen: Sahra und Yannick
 ## Unsere Aufgaben
