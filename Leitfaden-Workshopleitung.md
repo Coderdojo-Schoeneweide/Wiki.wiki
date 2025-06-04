@@ -1,4 +1,4 @@
-Als Workshopleiter:in bist du für die organisatorische Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern . Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst. 
+Als Workshopleiter:in bist du für die organisatorische Planung und Durchführung eines CoderDojo-Workshops zuständig. Damit bist du die erste Ansprechperson für Mentor:innen und Eltern. Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop organisieren willst. 
 
 Du willst lieber/ auch einen Workshop gestalten, entwerfen, designen, konzeptionieren? Siehe [[Leitfaden Workshopgestaltung]].
 
@@ -16,13 +16,13 @@ Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshople
 2. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf).
 1. Wähle einen Workshopleitfaden aus oder [gestalte selber einen Workshop](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung).
 2. Suche [genügend](#orientierung-zum-betreuungsschlüssel) Mentor:innen, die dich beim Workshop unterstützen. Erstelle ggfs. einen Slack-Channel für alle Absprachen rund um den Workshop.
-3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein. Kündige ihn beim nächsten Stand-Up an.
+3. Lege einen Termin für den Workshop fest und trage ihn im Google-Kalender ein. Kündige ihn beim nächsten Stand-Up an. Lade `mentors@coderdojo-schoeneweide.de` ein, damit alle Mentor:innen eingeladen werden. Du kannst dann im Kalender sehen, wer dabei ist und wer nicht.
 4. Lege einen Termin für den [Mentoring-Crashkurs](#mentoring-crashkurs) fest und kündige ihn im Team (Slack-Channel "Workshops" oder dem Raum deines Workshops) an.
 10. Organisiere einen Ort für den Workshop. Überlicherweise finden unsere Workshops in der Mittelpunktbibliothek "Alte Feuerwache" in Schöneweide, im Raum "Wagenhalle" statt. Dieser Raum wird von Bruno für die bereits für das nächste Semester geplanten Veranstaltungen idr. im Voraus bereits reserviert. Die Bibliothek öffnet Samstags um 10:00, ab da kann aufgebaut werden. Den Schlüssel bekommt man an der Rezeption.
 11. Richte den Ticketshop für den Workshop [auf Pretix](#pretix-workshop-erstellen) ein (spätestens 2 Wochen im voraus).
 12. Delegiere an PR: Erstellen eines Instagram-Kachels als Werbeposter, Erstellen der Social Media Posts & Teilen der Posts in der Story und in FB Gruppen, Erstellen eines Posts auf Nebenan, ...)
 18. Führe den Mentoring-Crashkurs durch.
-16. Besorge/ aktualisiere Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
+16. Besorge / aktualisiere / erstelle Material für den Workshop (z.B. Arbeitsblätter, Handouts, Videos, Slides, Beispielprojekte…).
 17. Such dir eine Person, die den Workshop dokumentiert (Bilder machen, Links sammeln).
 21. Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führunsgzeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
 22. Sei am Tag des Dojos 30-60 Minuten eher da und koordiniere die [Vorbereitung](#vor-dem-workshop).
@@ -75,10 +75,11 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Mini-PCs aufbauen (je nachdem wieviele Teilnehmer:innen kommen)
 * GGfs. weitere Materialien vorbereiten (Raspberry Pis, Laptops, Arduinos, Musik)
 * WLAN einrichten
-  * siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
+  * in der Bibliothek haben wir öffentliches WLAN
+  * In der HTW: siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md)
   * WLAN-Passwort an die Tafel schreiben
 * Beamer anschalten, wenn man eine Präsentation zeigen möchte
-* Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
+* An der HTW: Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden. Es empfiehlt sich, mit den momentan abwesenden Workshopmitwirkenden Kontakt über einen Messenger zu halten.
 * Empfang:
   * Prüfen, wer alles da ist und auf Pretix einchecken
   * Namensschilder verteilen
