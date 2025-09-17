@@ -35,7 +35,7 @@ Diese Schritt-für-Schritt-Anleitung führt dich durch alle ToDos der Workshople
 8. **Kinder- und Jugendschutz:** Delegiere an Dojo-Leiterin: Überprüfen, dass für alle Mentor:innen Führungszeugnisse bzw. Selbstverpflichtungserklärungen vorliegen
 9. **Der Workshop:**
    - Sei am Tag des Dojos 45 Minuten eher da und koordiniere die [Vorbereitung](#vor-dem-workshop).
-   - Führe den Workshop durch. Siehe [Leitfaden Workshopgestaltung](Leitfaden-Workshopgestaltung.md)
+   - Führe den Workshop durch. Siehe [Leitfaden Workshopgestaltung](Leitfaden-Workshopgestaltung)
    - **Aufräumen:** Stelle sicher, dass der ursprüngliche Zustand des Raums wieder hergestellt wird und der Raum ordentlich und sauber hinterlassen wird. Es gibt einen Besen bei der Rezeption.
 10. **Nachbereitung:**
    - Bespreche den Workshop mit den Mentor:innen, um ihn zu evaluieren.

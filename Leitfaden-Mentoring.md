@@ -15,7 +15,7 @@ Du möchtest sogar Workshops leiten oder gestalten? Schau dir den [Leitfaden Wor
 
 1. **Stufe: Einsteiger:in**
    - Du hast das Mentoring101 mitgemacht, aber bei noch keinen Workshop geholfen.
-   - Du hast die [Kinder- und Jugendschutz Dokumente](Leitfaden-Mentoring.md#kinder--und-jugendschutz) abgegeben.
+   - Du hast die [Kinder- und Jugendschutz Dokumente](Leitfaden-Mentoring#kinder--und-jugendschutz) abgegeben.
 2. **Stufe: Mentor:in**
    - Du hast schon einen oder mehrere Workshops mitgemacht und kennst dich mit unseren Tools (Scratch, mBots, ...) ein wenig aus.
    - Du hast ungefähr im Kopf, wie ein Workshop abläuft.
@@ -53,11 +53,11 @@ Du möchtest sogar Workshops leiten oder gestalten? Schau dir den [Leitfaden Wor
     - Beamer anschalten, wenn man eine Präsentation zeigen möchte
     - In der HTW:
       - Teilnehmende treffen sich ab 15 Min. vor der Veranstaltung bei den Pförtnern. Dort müssen sie von dir oder einem:r Mentor:in abgeholt und zum Raum gebracht werden.
-      - WLAN einrichten: [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md) und Passwort an die Tafel schreiben
+      - WLAN einrichten: [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN) und Passwort an die Tafel schreiben
     - In der Bibliothek:
       - Vorhänge aufziehen
 2. Empfang:
-    - Prüfen, wer alles da ist und auf [Pretix](Glossar.md#pretix) einchecken
+    - Prüfen, wer alles da ist und auf [Pretix](Glossar#pretix) einchecken
     - Falls Leute zum ersten Mal da sind, kurze Einführung geben
 3. Der Inhalt des Workshops wird während des Crashkurses erläutert
 4. Abbau
