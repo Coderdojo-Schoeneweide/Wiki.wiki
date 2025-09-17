@@ -6,7 +6,7 @@ Dieser Leitfaden beinhaltet Best Practises und Tipps für den PR-Bereich.
 3. Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
 
 # Ansprechpersonen
-Linda, Lisa
+Linda
 
 # Wichtige Regeln
 ## Inklusive, genderneutrales Design & Sprache 
