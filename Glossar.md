@@ -29,8 +29,7 @@ CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
 
 
 ## Coding im Dojo
-Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehmenden eigene Projekte entwickeln und werden von uns unterstützt.
-Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
+*Neue Bezeichnung: [Freies Coden](#freies-coden)*
 
 ## CoderDojo Deutschland e.V.
 Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](https://coderdojo-deutschland.de).
@@ -56,6 +55,11 @@ Der von uns am häufigsten verwendete Chat-Client für das [Matrix](#Matrix)-Pro
 Ein Ticket für alle reserviert, die in der Informatik zu wenig repräsentiert sind, bspw. Mädchen und Blinde.
 Neue Bezeichnung für [M-Ticket](#M-Ticket).
 
+## Freies Coden
+Ein Workshopformat, das einmal im Monat stattfindet. Dabei können die Teilnehmenden eigene Projekte entwickeln und werden von uns unterstützt.
+Meistens beginnen wir mit einer kleinen Inspiration und enden mit einer Showtime, bei der alle Teilnehmenden zeigen, was sie gemacht haben.
+Wurde früher auch *Coding im Dojo* genannt.
+
 ***
 
 # G
@@ -69,6 +73,8 @@ Neue Bezeichnung für [M-Ticket](#M-Ticket).
 
 ## [Hugo](https://de.wikipedia.org/wiki/Hugo_(Software))
 Framework für Internetseiten, das von uns für unsere Internetseite verwendet wird.
+
+Die Webseite ab 10.2025 verwendet Astro als Web-Framework.
 
 ***
 
@@ -99,11 +105,14 @@ Material beschaffen wir über kooperierende [Materialquellen](https://github.com
 ## Matrix
 Quelloffenes/freies Kommunikationsplattformprotokoll. Grundlage für Chat-Programme wie [Element](#Element).
 
+Wurde früher als Kommunikationsplattform verwendet. Jetzt verwenden wir [Slack](#slack) (Stand 09.2025).
+
 ## [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
-Mentoring, auch Mentorat, bezeichnet als ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
+Mentoring, auch Mentorat, bezeichnet ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor:in). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
 ## M-Ticket
-Minderheitenticken, neue Bezeichnung: [Fairness-Ticket](#Fairnessticket).
+Minderheitenticket
+*Neue Bezeichnung: [Fairness-Ticket](#Fairnessticket)*
 
 ***
 
@@ -119,6 +128,8 @@ Minderheitenticken, neue Bezeichnung: [Fairness-Ticket](#Fairnessticket).
 
 ## Plane
 Unsere Projektmanagement-Plattform. Enthält Informationen über aktuelle, vergangene und zukünftige Aufgaben.
+
+*Wird nicht mehr verwendet.*
 
 ## Pretix
 Unsere neue Plattform für die Workshopanmeldung.
@@ -142,10 +153,10 @@ Unsere neue Plattform für die Workshopanmeldung.
 Onlinelehrwerkzeug, BBB mit allen Funktionen und kostenlos.
 
 ## Slack
-Kommerzielle Kommunikationsplattform. Hatten wir benutzt, bevor wir zu [Matrix](#Matrix) gewechselt sind.
+Kommerzielle Kommunikationsplattform. Unsere aktuelle Kommunikationsplattform.
 
 ## Showtime
-Am Ende eines Workshop zeigen die Teilnehmenden (Kinder) was sie gemacht haben. Das passiert während der Showtime.
+Am Ende eines Workshops zeigen die Teilnehmenden (Kinder) was sie gemacht haben. Das passiert während der Showtime.
 
 ## Stand-Up
 Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglieder des CoderDojos sagen, was sie gemacht haben. Meistens findet das Stand-Up am Ende des Coworkings statt.
@@ -192,7 +203,8 @@ Ein Workshop ist eine Veranstaltung, bei der wir Kindern und Jugendlichen das Pr
 # Z
 
 ## Zukunftstreffen
-Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird. Ziel ist es während des Treffens eine Entscheidung zu treffen. Häufig wird die Entscheidung aber auch im Nachhinein gefällt.
+Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird. Ziel ist es während des Treffens eine Entscheidung zu treffen.
+Häufig wird die Entscheidung aber auch im Nachhinein gefällt.
 
 ## Zen
 Ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu [Pretix](#Pretix).
@@ -205,7 +217,7 @@ Ein Videokonferenztool, was wir häufig für digitale Teambesprechungen nutzen.
 # 0-9
 
 ## 101-Workshop
-Einführungskurs für Mitglieder des Coderdojo (nicht für Kinder/Jugendliche), wie ein Crashkurs, in einem bestimmten Gebiet oder Thema (z.B. Mentoring101).
+Einführungskurs für Mitglieder des CoderDojo (nicht für Kinder/Jugendliche), wie ein Crashkurs, in einem bestimmten Gebiet oder Thema (z.B. Mentoring101).
 
 ***
 
