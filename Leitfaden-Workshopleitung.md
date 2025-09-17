@@ -70,7 +70,7 @@ Tipp: [Hier](https://github.com/Coderdojo-Schoeneweide/pretix-python) kann man e
 ## Vor dem Workshop
 - Du hast den Überblick über den Ablauf und die Aufgaben des Workshops.
 - Deine Aufgabe ist es, dass alle Mentor:innen wissen was zu tun ist.
-- Siehe [hier](Leitfaden-Mentoring.md#am-tag-des-workshops) für eine Aufzählung, was alles zu tun ist.
+- Siehe [hier](Leitfaden-Mentoring#am-tag-des-workshops) für eine Aufzählung, was alles zu tun ist.
 
 ## Nach dem Workshop
 
