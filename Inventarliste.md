@@ -25,7 +25,7 @@ Mikro-PC | MP3 | HDMI-DVI-Kabel | | 1
 Mikro-PC | MP1-3 | Mikro-PC Netzteil+Kabel | Stromversorgung für die Mikro-PCs | 3
 Mikro-PC | MP1-3 | Monitor | Netzteilkabel | Stromversorgung für die Monitore | 3
 WLAN | | Fritz!Box 6820 WLAN/Mobilfunk Router | WLAN und LTE/4G/UMTS/HSPA+ fähiger Router freundlicherweise kostenfrei bereitgestellt von AVM (siehe [Produktdetails](https://avm.de/produkte/fritzbox/fritzbox-6820-lte/)) | 1
-WLAN | | WLAN-Router von TP-Link | Für z.B. Coding-im-Dojo oder andere Veranstaltungen, Model: TL-WR810N 300 MBit/s Wi-Fi Pocket Router/AP. Einrichtung siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN.md) | 1
+WLAN | | WLAN-Router von TP-Link | Für z.B. Coding-im-Dojo oder andere Veranstaltungen, Model: TL-WR810N 300 MBit/s Wi-Fi Pocket Router/AP. Einrichtung siehe [CoderDojo-SW-WLAN](CoderDojo-SW-WLAN) | 1
 Allgemein | - | Tragbare Musikbox | Sharp 2.1 Party Speaker System schwarz | 1 
 
 
