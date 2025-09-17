@@ -1,6 +1,6 @@
 Als Workshopgestalter:in übernimmst du die Konzeption eines Workshops. Dieser Leitfaden erklärt, was du beachten solltest, wenn du beim CoderDojo Schöneweide einen Workshop gestalten willst. 
 
-Du willst lieber/ auch einen Workshop organisieren und durchführen? Siehe [[Leitfaden Workshopleitung]].
+Du willst einen Workshop organisieren und durchführen? Siehe [[Leitfaden Workshopleitung]].
 
 ## How to Workshopgestaltung
 Diese Schritt-für-Schritt Anleitung führt dich durch alle ToDos der Workshopgestaltung.
