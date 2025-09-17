@@ -12,7 +12,7 @@ Mentor:innen können einen FreiwilligenPass erhalten. Wie das geht steht unter: 
 Onlinelehrwerkzeug, wie ein digitales Klassenraum mit Tafel.
 
 
-### Blogpost
+## Blogpost
 Wir haben einen [Blog](https://coderdojo-schoeneweide.de/de/blog/). Wie du selber einen Blogpost erstellen kannst: [How to Blog](https://github.com/Coderdojo-Schoeneweide/website-hugo/blob/master/how-to-blog.md).
 
 ***
