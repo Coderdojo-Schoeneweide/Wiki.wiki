@@ -44,9 +44,6 @@ hier: Google Drive, Cloud/Ablageort für unsere Dokumente und sonstige Dateien.
 
 # E
 
-## Element
-Der von uns am häufigsten verwendete Chat-Client für das [Matrix](#Matrix)-Protokoll. Gibt es für Android/iOS/Windows/Linux/OSX.
-
 ***
 
 # F
@@ -102,11 +99,6 @@ Das Material, das das CoderDojo Schöneweide besitzt, ist auf der [Inventarliste
 ## Materialquellen
 Material beschaffen wir über kooperierende [Materialquellen](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Materialquellen).
 
-## Matrix
-Quelloffenes/freies Kommunikationsplattformprotokoll. Grundlage für Chat-Programme wie [Element](#Element).
-
-Wurde früher als Kommunikationsplattform verwendet. Jetzt verwenden wir [Slack](#slack) (Stand 09.2025).
-
 ## [Mentoring](https://de.wikipedia.org/wiki/Mentoring)
 Mentoring, auch Mentorat, bezeichnet ein Personalentwicklungsinstrument – insbesondere in Unternehmen, aber auch beim Wissenstransfer in persönlichen Beziehungen – die Tätigkeit einer erfahrenen Person (Mentor:in). Sie gibt ihr fachliches Wissen oder ihr Erfahrungswissen an eine noch unerfahrenere Person (Mentee oder Protegé) weiter; teils vermittelt sie auch persönliche Kontakte. Ein Ziel ist es dabei, den oder die Mentee bei persönlichen oder beruflichen Entwicklungen zu unterstützen.
 
@@ -125,11 +117,6 @@ Minderheitenticket
 ***
 
 # P
-
-## Plane
-Unsere Projektmanagement-Plattform. Enthält Informationen über aktuelle, vergangene und zukünftige Aufgaben.
-
-*Wird nicht mehr verwendet.*
 
 ## Pretix
 Unsere neue Plattform für die Workshopanmeldung.
@@ -158,8 +145,6 @@ Kommerzielle Kommunikationsplattform. Unsere aktuelle Kommunikationsplattform.
 ## Showtime
 Am Ende eines Workshops zeigen die Teilnehmenden (Kinder) was sie gemacht haben. Das passiert während der Showtime.
 
-## Stand-Up
-Alle zwei Wochen machen wir das sogenannte Stand-Up Meeting, bei dem die Mitglieder des CoderDojos sagen, was sie gemacht haben. Meistens findet das Stand-Up am Ende des Coworkings statt.
 ***
 
 # T
@@ -205,9 +190,6 @@ Ein Workshop ist eine Veranstaltung, bei der wir Kindern und Jugendlichen das Pr
 ## Zukunftstreffen
 Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird. Ziel ist es während des Treffens eine Entscheidung zu treffen.
 Häufig wird die Entscheidung aber auch im Nachhinein gefällt.
-
-## Zen
-Ehemalige Netzseite für die Ticketbuchung; aufgrund der Fehleranfälligkeit Wechsel zu [Pretix](#Pretix).
 
 ## Zoom
 Ein Videokonferenztool, was wir häufig für digitale Teambesprechungen nutzen.
