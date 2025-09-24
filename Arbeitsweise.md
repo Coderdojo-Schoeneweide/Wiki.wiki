@@ -68,7 +68,7 @@ Um Team-Termine, Networking-Termine, Workshops usw. zu vermerken.
 Wann immer ein Termin für alle/ mehrere bekannt sein soll.
 
 **Wie benutzen wir es?**
-Wenn wir von einem neuen CoderDojo-Termin erfahren, tragen wir ihn im Kalender ein. Alle können den Kalender in ihren persönlichen Kalender integrieren und auch Notifications erhalten. So wissen sie, wann welche Workshops oder andere Termine stattfinden.
+Wenn wir von einem neuen CoderDojo-Termin erfahren, tragen wir ihn im Kalender ein. Alle können den Kalender in ihren persönlichen Kalender integrieren und auch Notifications erhalten. So wissen sie, wann welche Workshops oder andere Termine stattfinden. Wir sagen im Calendar für Termine zu denen wir explizit eingeladen wurden zu oder ab.
 
 ## Wiki
 
@@ -88,12 +88,12 @@ _Nachlesen:_ Nachlesen können alle, jederzeit. Klicke dich durch die Seiten ode
 _Schreiben:_
 Für Schreibrechte benötigt man:
 - einen GitHub Account
-- Mitgliedschaft im Team der [Coderdojo-Schoeneweide](https://github.com/Coderdojo-Schoeneweide) GitHub Organisation. Wende dich dafür an die Ansprechperson für den [Aufgabenbereich](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Aufgabenbereiche) Webentwicklung. Du findest die aktuelle Ansprechperson für Webentwicklung in der Mitgliederliste im Drive oder frag im Matrix Channel "Webentwicklung".
+- Mitgliedschaft im Team der [Coderdojo-Schoeneweide](https://github.com/Coderdojo-Schoeneweide) GitHub Organisation. Wende dich dafür an die Ansprechperson für den [Aufgabenbereich](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Aufgabenbereiche) Webentwicklung. Du findest die aktuelle Ansprechperson für Webentwicklung in der Mitgliederliste im Drive oder frag im Channel "Webentwicklung".
 
 Hier gibt es immer etwas zu tun:
 * Information outdated? Information fehlt? Aktualisiere eine Seite!
 * Eine Seite fehlt? Füge sie mit hinzu!
-* Hol die Feedback für deine Arbeit, im "Feedback" Channel auf Matrix.
+* Hol die Feedback für deine Arbeit, im "Feedback" Channel.
 
 ## Miro
 
