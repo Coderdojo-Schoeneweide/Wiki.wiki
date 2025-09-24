@@ -8,8 +8,7 @@ Sie haben folgende Aufgaben:
 * Den Überblick über den Stand der Aufgaben behalten und im Organisationskreis weitergeben.
 
 # Workshops
-* Ansprechperson: Bruno
-* Buddies: Aiko, Chris, Linda, Sascha
+* Ansprechperson: Bruno, Chris
 * Bildungsveranstaltungen planen & durchführen.
 * Mentor:innen ausbilden.
 * Siehe [Leitfaden Mentoring](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Mentoring), [Leitfaden Workshopgestaltung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopgestaltung), [Leitfaden Workshopleitung](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-Workshopleitung)
@@ -28,8 +27,8 @@ Sie haben folgende Aufgaben:
 * Check vergangene Projekte im Google-Drive
 
 # PR
-* Ansprechpersonen: Linda und Lisa
-* Unsere Arbeit und Angebot auf Social Media zielgruppenorientiert bewerben.
+* Ansprechpersonen: Lena und Linda
+* Unsere Arbeit und Angebot zielgruppenorientiert bewerben.
 * Unser Netzwerk pflegen um diversere Gruppen erreichen zu können.
 * Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
 * Siehe [Leitfaden PR](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-PR)
