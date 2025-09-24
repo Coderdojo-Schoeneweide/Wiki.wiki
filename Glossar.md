@@ -32,7 +32,7 @@ CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
 *Neue Bezeichnung: [Freies Coden](#freies-coden)*
 
 ## CoderDojo Deutschland e.V.
-Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Für das Schreiben von Rechnungen, die Versicherung während der Workshops und Finanz-Sachen kooperieren wir mit der CoderDojo Deutschland. Die Homepage findest du [hier](https://coderdojo-deutschland.de).
+Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Die Homepage findest du [hier](https://coderdojo-deutschland.de).
 ***
 
 # D
