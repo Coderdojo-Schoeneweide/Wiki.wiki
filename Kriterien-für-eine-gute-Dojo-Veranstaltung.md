@@ -31,15 +31,14 @@ Dieser Kriterienkatalog hilft dir, einen Workshop zu planen und ihn im Nachhinei
 * Ankommende Teilnehmer:innen werden willkommen geheißen
 * Teilnehmer:innen bekommen Namensschilder
 * Ihr Ticket wird überprüft und ihre Anwesenheit notiert
-* Ihre ausgefüllten Teilnahmebedingungen werden eingesammelt
-* Sie werden auf “Sitzordnung” und Garderobe hingewiesen
+* Nur angemeldete Personen erhalten Einlass
+* Sie werden auf "Sitzordnung" und Garderobe hingewiesen
 * Spenden für das Büffet werden entgegengenommen
 * Laptops werden zum Ausleihen ausgegeben
-* Teilnehmer:innen können sich für Workshops anmelden
 * Die Wartezeit für Ankommende an der Rezeption ist < 5 min.
 
 ### Lernen
-Beim Lernen im CoderDojo gelten Prof. Dr. Mitchel Resnick’s vier “P”s des Kreativen Lernens: Projects, Peers, Passion, Play.
+Beim Lernen im CoderDojo gelten Prof. Dr. Mitchel Resnick’s vier "P"s des Kreativen Lernens: Projects, Peers, Passion, Play.
 #### Projects & Passion
 * Alle können ohne Druck und entsprechend dem eigenen Leistungsniveau lernen
 * Alle können selbst bestimmen, was sie lernen wollen
