@@ -95,4 +95,5 @@ Wenn dir die Tipps auf unserer Seite und "Learning by doing" bei unseren Veranst
 
 * Jedes Semester veranstaltet das CoderDojo Schöneweide einen Mentoring101 Workshop, bei dem du die Grundlagen des Mentoring lernen kannst. Der Workshop findet zu Semesterbeginn statt (im Oktober oder April) und wird via Slack angekündigt.
 * E-Learning-Modul der Raspberry Pi Foundation: [How to mentor at a dojo?](https://projects.raspberrypi.org/en/projects/dojo-mentoring)
+* Weitere E-Learning-Einheiten der Raspberry Pi Foundation: [Training Hub](https://training-hub.raspberrypi.org/en/courses)
 * Kostenloser online MOOC "Learning Creative Learning": https://lcl.media.mit.edu/
