@@ -4,40 +4,7 @@ Eine einheitliche Präsentation erhöht den Wiedererkennungswert, sieht ordentli
 Die Farbcodes, das Maskottchen und das allgemeine CoderDojo-Logo sind im Drive unter Corporate Identity zu finden. Auch in Canva wurde ein Corporate Design eingerichtet.
 
 ## Welche Farben werden aktuell genutzt?
-### Primäre Farben
-
-Diese Farben sind vor allem für Hintergründe geeignet.
-
-Orange: #F8AA48 
-
-Grün: #4ED699 
-
-Lila: #C971FF
-
-### Sekundäre und tertiäre Farben
-Diese Farben sind für Texte, Akzente und sonstige Elemente ergänzend zur Primärfarbe gedacht.
-
-für Orange: #FFDC78 #C17B14
-
-für Grün: #86FFCA #00A46B
-
-für Lila: #FEA2FF #9541CB
-
-### Signalfarben
-Farben für Warnungen, Fehler, Veranstaltungsänderungen, …
-
-Gelb: #FFE571
-
-Rot: #D6604E
-
-### Dark Theme
-Für eine dunkle Oberfläche oder Textfarbe nutzen wir verschiedene Grautöne und Schwarz.
-
-#262626
-
-#4E4E4E
-
-#000000
+Die Farben sind in Canva hinterlegt
 
 ## Welche Schriftarten werden genutzt?
 Wir nutzen Schriften ohne Serifen und auch keine Handschriften, um sicherzugehen, dass die Texte gut lesbar sind.
