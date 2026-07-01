@@ -57,11 +57,11 @@ Ein Mentoring-Crashkurs ist ein socializen-und-lernen-Event für Mentor:innen de
 * Unter [Pretix](https://pretix.eu/control/) einloggen.
   * Solltest du noch keinen Account haben, müssen wir deine E-Mail dem Team hinzufügen. Du bekommst dann eine Einladung per E-Mail. Du musst vorher keinen Account erstellen.
 * Unter "Veranstaltungen" nach "Template-Workshop" suchen und unter "Einstellungen" unten links "Veranstaltung clonen"
-* Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten
+* Unter "Einstellungen > Allgemein > Eckdaten" alles überarbeiten. 
 * Unter "Einstellungen > Allgemein > Texte" "Text auf der Startseite" überarbeiten
 * Unter "Produkte > Kontingente" überprüfen (für die meisten Workshops sollte das so passen)
 * Unter "Produkte > Produkte > Nachzügler-Tickets > Verfügbarkeit" Parameter "Verfügbar ab" auf drei Tage vor dem Workshop einstellen.
-* Unter "E-Mails verschicken > Automatisierte E-Mails" Reminder-Mail überprüfen (sollte mittlerweile automatisch funktionieren)
+* Unter "E-Mails verschicken > Automatisierte E-Mails" überprüfen und ggfs. Text anpassen
 * Wenn alles soweit gut auf "Übersicht": Ticketshop aktivieren
 * PR-Team bescheid geben und Link schicken
 
@@ -74,15 +74,12 @@ Tipp: [Hier](https://github.com/Coderdojo-Schoeneweide/pretix-python) kann man e
 
 ## Nach dem Workshop
 
-* Wenn du Fotos von der Veranstaltung erstellt hast, lade diese in Google Drive hoch. Am besten zu zensierst vorab die Gesichter, wenn du das schaffst.
+* Wenn du Fotos von der Veranstaltung erstellt hast, lade diese in Google Drive hoch. Beachte unbedingt die [Regeln](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Leitfaden-PR#fotos-und-videos) hierzu, z.B. müssen Gesichter von Kindern unkenntlich gemacht werden.
 
 ## Workshops verbessern
 
-1. Empfehlung: Werde [Mitglied im CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/vereinsmitgliedschaft)
-   - Dadurch bist du haftpflichtversichert über den Verein, statt selbst zu haften.
-2. Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wider und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
-3. Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf)
-
+* Die [[Kriterien für eine gute Dojo-Veranstaltung]] spiegeln unseren Anspruch an eine gute Veranstaltung wider und dienen vor allem der Evaluation des Workshops. Lies dir die Kriterien vor Beginn der Workshopplanung durch.
+* Als Workshopleiter:in kannst du die Diversität in CoderDojo-Veranstaltungen fördern. Beachte dazu bereits von Anfang an den [Diversity-Leitfaden des CoderDojo Deutschland e.V.](https://coderdojo-deutschland.de/diversitaet/diversity-leitfaden.pdf)
 
 ## Orientierung zum Betreuungsschlüssel
 Wie viele Mentor:innen du benötigst, kann dieser Betreuungsschlüssel dir verraten. Er kann je nach Workshop variieren!
@@ -94,7 +91,6 @@ Wie viele Mentor:innen du benötigst, kann dieser Betreuungsschlüssel dir verra
 | 5./6.  | 1:8         | 1:4        |
 | 7.-9.  | 1:10        | 1:6        |
 | >= 9.  | 1:15        | 1:8        |
-
 
 ## Online-Veranstaltungen 
 Online-Veranstaltungen werden mit dem [BigBlueButton-Tool](https://join.rz.htw-berlin.de/bbb) der HTW durchgeführt, da dieses keine Datenschutzprobleme aufwirft. Der Raum wird so eingestellt, dass Teilnehmende Mikro und Kamera anschalten können, nicht untereinander privat chatten können und zunächst in einem Warteraum auf den Einlass warten.
