@@ -46,20 +46,6 @@ Die Vorlage muss vor Beginn der Tätigkeit erfolgen, beziehungsweise so bald wie
 
 ---
 
-## Was, wenn eine Einsichtnahme nicht möglich ist?
-
-Sollte eine Einsichtnahme nicht möglich sein, weil die Tätigkeit spontan stattfindet oder sich die Beantragung verzögert, so ist von der betreffenden Person eine **Selbstverpflichtungserklärung** vorzulegen. Bei wiederkehrender Tätigkeit muss das Führungszeugnis sobald wie möglich nachgereicht werden.
-
----
-
-## Gebührenbefreiung
-
-Für erweiterte Führungszeugnisse, die für ehrenamtliche Tätigkeit benötigt werden, entfällt die Gebühr, die normalerweise von Ämtern für die Ausstellung erhoben wird. Die Gebührenbefreiung kann beim Besuch beim Amt mit einem durch ein Vorstandsmitglied des CoderDojo Schöneweide e.V. unterschriebenen Antrag beantragt werden (dies ist eine formale Anforderung der ausstellenden Behörde, unabhängig von der internen Zuständigkeit für Führungszeugnisse).
-
-Mentor:innen können den Antrag zur Gebührenbefreiung an den Vorstand schicken.
-
----
-
 ## Informationsverarbeitung - Wer muss was tun?
 
 ### Rechtliche Grundlage zum Datenschutz
@@ -94,3 +80,17 @@ Spätestens sechs Monate nach Beendigung der Tätigkeit einer engagierten Person
 Falls eine Straftat nach §§ 171, 174 bis 174c, 176 bis 180a, 181a, 182 bis 184f, 225, 232 bis 233a, 234, 235 oder 236 StGB bereits vor Beginn der Beschäftigung vorliegt, so wird die Beschäftigung nicht aufgenommen und die Informationen über die Person werden nicht gespeichert.
 
 Falls erst bei erneuter Vorlage eine Straftat vorliegt und die Person bereits beschäftigt ist, ist die Tätigkeit zu beenden. Das weitere regelt der Notfallplan.
+
+---
+
+## Was, wenn eine Einsichtnahme nicht möglich ist?
+
+Sollte eine Einsichtnahme nicht möglich sein, weil die Tätigkeit spontan stattfindet oder sich die Beantragung verzögert, so ist von der betreffenden Person eine **Selbstverpflichtungserklärung** vorzulegen. Bei wiederkehrender Tätigkeit muss das Führungszeugnis sobald wie möglich nachgereicht werden.
+
+---
+
+## Gebührenbefreiung
+
+Für erweiterte Führungszeugnisse, die für ehrenamtliche Tätigkeit benötigt werden, entfällt die Gebühr, die normalerweise von Ämtern für die Ausstellung erhoben wird. Die Gebührenbefreiung kann beim Besuch beim Amt mit einem durch ein Vorstandsmitglied des CoderDojo Schöneweide e.V. unterschriebenen Antrag beantragt werden (dies ist eine formale Anforderung der ausstellenden Behörde, unabhängig von der internen Zuständigkeit für Führungszeugnisse).
+
+Mentor:innen können den Antrag zur Gebührenbefreiung an den Vorstand schicken.
