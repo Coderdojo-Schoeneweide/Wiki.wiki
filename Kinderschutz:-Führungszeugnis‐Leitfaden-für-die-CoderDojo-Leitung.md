@@ -5,8 +5,6 @@ Quelle: Dieses Dokument orientiert sich am Infoblatt zur Vereinbarung nach §72a
 
 # Vorlegung und Einsichtnahme - Wer muss was wann tun?
 
-*Kinderschutzkonzept des CoderDojo Schöneweide e.V.*
-
 ## Rechtliche Grundlage
 
 Jedes Dojo ist dem Kinder- und Jugendschutz nach VIS BE § 1 KiSchuGe verpflichtet:
