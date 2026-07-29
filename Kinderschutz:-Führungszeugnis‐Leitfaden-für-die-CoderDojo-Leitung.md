@@ -23,23 +23,20 @@ Um entscheiden zu können, ob eine Person mit Aufgaben betraut werden kann, muss
 
 ## WER?
 
-*Es gibt zwei Verantwortungsebenen: den Vorstand und die im Dojo engagierten Personen.*
+### CoderDojo-Leiter:innen
 
-### Vorstand des CoderDojo Schöneweide e.V.
+Jede Person, die eine CoderDojo-Gruppe im Verein leitet, muss den übrigen CoderDojo-Leiter:innen ein erweitertes polizeiliches Führungszeugnis vorlegen.
 
-Jedes Vorstandsmitglied sowie jede Person, die das Dojo leitet, muss dem übrigen Vorstand ein erweitertes polizeiliches Führungszeugnis vorlegen.
+Die CoderDojo-Leiter:innen
 
-Der Vorstand
-
-- sichtet die Führungszeugnisse aller im Dojo engagierten Personen (Mentor:innen, Helfer:innen etc.) bzw. beauftragt eine Vertretungsperson (z. B. Dojo-Leiter:in) damit,
-- verwaltet die Informationen hierüber,
-- und zieht nötigenfalls Konsequenzen, einschließlich der Beendigung einer Tätigkeit.
-
-Ist eine Vorstandsperson gleichzeitig auch Dojo-Leiter:in, prüfen die übrigen Vorstandsmitglieder gegenseitig ihre Führungszeugnisse, damit niemand die eigene Eignung selbst bestätigt.
+- prüfen gegenseitig ihre Führungszeugnisse, damit niemand die eigene Eignung selbst bestätigt,
+- prüfen die Führungszeugnisse der in ihrer Gruppe engagierten Mentor:innen und Helfer:innen,
+- führen die zentrale Übersicht über durchgeführte Einsichtnahmen (Datum, geprüfte Person, prüfende Person),
+- und ziehen nötigenfalls Konsequenzen, einschließlich der Beendigung einer Tätigkeit.
 
 ### Sonstige Engagierte (Mentor:innen, Helfer:innen)
 
-Jede im Dojo engagierte Person, die mit Kindern in Kontakt ist, muss dem Vorstand bzw. der von ihm beauftragten Person ein Führungszeugnis vorlegen.
+Jede im Dojo engagierte Person, die in Kontakt mit Kindern arbeitet, muss der jeweiligen CoderDojo-Leitung ein Führungszeugnis vorlegen.
 
 ---
 
@@ -47,15 +44,19 @@ Jede im Dojo engagierte Person, die mit Kindern in Kontakt ist, muss dem Vorstan
 
 Die Vorlage muss vor Beginn der Tätigkeit erfolgen, beziehungsweise so bald wie möglich. Zu diesem Zeitpunkt darf das Führungszeugnis nicht älter als **drei Monate** sein. Alle **fünf Jahre** muss die Person ein neues polizeiliches Führungszeugnis vorlegen.
 
-### Was, wenn eine Einsichtnahme nicht möglich ist?
+---
+
+## Was, wenn eine Einsichtnahme nicht möglich ist?
 
 Sollte eine Einsichtnahme nicht möglich sein, weil die Tätigkeit spontan stattfindet oder sich die Beantragung verzögert, so ist von der betreffenden Person eine **Selbstverpflichtungserklärung** vorzulegen. Bei wiederkehrender Tätigkeit muss das Führungszeugnis sobald wie möglich nachgereicht werden.
 
-### Gebührenbefreiung
+---
 
-Für erweiterte Führungszeugnisse, die für ehrenamtliche Tätigkeit benötigt werden, entfällt die Gebühr, die normalerweise von Ämtern für die Ausstellung erhoben wird. Die Gebührenbefreiung kann beim Besuch beim Amt mit einem durch ein Vorstandsmitglied des CoderDojo Schöneweide e.V. unterschriebenen Antrag beantragt werden.
+## Gebührenbefreiung
 
-Mentor:innen können den Antrag zur Gebührenbefreiung direkt an den Vorstand des CoderDojo Schöneweide e.V. schicken.
+Für erweiterte Führungszeugnisse, die für ehrenamtliche Tätigkeit benötigt werden, entfällt die Gebühr, die normalerweise von Ämtern für die Ausstellung erhoben wird. Die Gebührenbefreiung kann beim Besuch beim Amt mit einem durch ein Vorstandsmitglied des CoderDojo Schöneweide e.V. unterschriebenen Antrag beantragt werden (dies ist eine formale Anforderung der ausstellenden Behörde, unabhängig von der internen Zuständigkeit für Führungszeugnisse).
+
+Mentor:innen können den Antrag zur Gebührenbefreiung an den Vorstand schicken.
 
 ---
 
@@ -73,16 +74,16 @@ Die Daten dürfen nur verarbeitet werden, soweit dies erforderlich ist, um die E
 
 ### WAS WIRD ERFASST?
 
-Bei Vorlage des Zeugnisses hält die einsichtnehmende Person (Vorstand oder beauftragte Dojo-Leitung) — falls keine Straftat nach §§ 171, 174 bis 174c, 176 bis 180a, 181a, 182 bis 184f, 225, 232 bis 233a, 234, 235 oder 236 StGB vorliegt — folgende Daten fest:
+Bei Vorlage des Zeugnisses hält die einsichtnehmende Person (CoderDojo-Leitung) — falls keine Straftat nach §§ 171, 174 bis 174c, 176 bis 180a, 181a, 182 bis 184f, 225, 232 bis 233a, 234, 235 oder 236 StGB vorliegt — folgende Daten fest:
 
 - Name der vorlegenden Person
 - Datum der Ausstellung des Zeugnisses
 - Datum der Einsichtnahme
 - Name der einsichtnehmenden Person
 
-Damit die Daten erfasst werden können, muss die engagierte Person der Verarbeitung der Daten zunächst zustimmen. Die Zustimmung kann mit Hilfe der [Einverständniserklärung zur Datenverarbeitung](https://coderdojo-schoeneweide.de/docs/einverstaendniserklaerung-datenverarbeitung.pdf) geschehen.
+Damit die Daten erfasst werden können, muss die engagierte Person der Verarbeitung der Daten zunächst zustimmen. Die Zustimmung kann mit Hilfe einer **Einverständniserklärung zur Datenverarbeitung** geschehen.
 
-Der CoderDojo Schöneweide e.V. verwendet zur Verwaltung der Führungszeugnisdaten eine Tabelle im Drive.
+Der CoderDojo Schöneweide e.V. verwendet zur Verwaltung der Führungszeugnisdaten eine eigene Vorlage.
 
 Die Bestimmungen zum Datenschutz sind in jedem Fall zu beachten. Das Dokument ist in jedem Fall vor dem Zugriff durch unberechtigte Personen zu schützen, z. B. bei einer Datei durch ein Passwort. Es wird darauf hingewiesen, dass eine Speicherung in der Cloud datenschutzkonform sein muss. **Das Führungszeugnis selbst darf nicht aufbewahrt werden.**
 
