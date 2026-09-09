@@ -127,3 +127,29 @@ Wenn etwas entschieden werden soll, was das ganze Team betrifft (z.B. größere 
 
 ## Projektfindung (aka Vision-Tag)
 Zweimal im Jahr findet die Projektfindung statt, die mehrere Stunden in Anspruch nehmen kann (z.B. verteilt auf mehrere Termine). Hier synchronisieren die Teammitglieder ihre Vorstellungen über das CoderDojo Schöneweide, ihre Vision für die Zukunft des CoderDojos und sprechen über ihre Zusammenarbeit. Üblicherweise entstehen bei einem Vision-Tag viele neue Ideen!
+
+# Infos zum Buddyprogramm
+
+Das Buddy-Programm dient dazu, neue Mentorinnen und Mentoren strukturiert einzubinden, den Vorstand zu entlasten und die Betreuung neuer Teammitglieder nachhaltig zu verbessern.
+
+## Ziele
+
+- Kapazitäten erweitern: Mehr aktive Mentorinnen und Mentoren für den Verein gewinnen.
+- Besseres Onboarding: Neue Mitglieder sind schneller einsatzfähig und wissen direkt, wie sie helfen können.
+- Bindung stärken: Motivation steigern und direkte Einbindung in Projekte sichern, damit Mitglieder auch nach dem Semester dabeibleiben.
+
+## Konzept & Rahmenbedingungen
+
+- Team: Die Buddys werden in einer dedizierten Buddy-Gruppe im Slack festgehalten
+- Gruppenstruktur: Eine Buddy-Gruppe ist nicht zwingend identisch mit einer Workshop-Gruppe. Ein Gruppenwechsel ist nicht vorgesehen.
+- Laufzeit: Die Frist/Deadline für das Buddy-Verhältnis ist der jeweilige Semesterabschluss.
+- Ausfall: Fällt ein Buddy aus, wird ein neuer Buddy ausgewählt, dieser übernimmt alle Mentor:innen.
+- Kommunikation: Buddies laden ihre Gruppe per Direktnachricht (DM) in Slack ein.
+
+## Aufgaben eines Buddies
+
+- Ansprechbar & transparent sein: Regelmäßig seine Mitglieder ansprechen, Erreichbarkeiten klar kommunizieren sowie Informationen und Abläufe teilen.
+- Überblick behalten: Wissen, wer in der eigenen Gruppe ist, welche Ziele vorliegen (z.B. ich möchte die Website zugänglicher machen) und woran gearbeitet wird (z.B. ich schreibe die Website in einer neuen Sprache).
+- Zwischengespräche: Nach 2 Monaten wird ein Zwischengespräch gehalten um bei den Mentor:innen nachzufragen wie der Stand ist / ob sie noch Unterstützung brauchen.
+- Aktiv unterstützen: Aufgaben bereitstellen bzw. Ideen für Themen geben.
+- Abschluss:  Zum Ende des Semesters eine nette Abschlussnachricht schreiben: "Wir hoffen ihr hattet Spaß und engagiert euch auch außerhalb des AWEs weiterhin im CoderDojo :)".
