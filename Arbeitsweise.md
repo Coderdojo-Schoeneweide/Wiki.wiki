@@ -130,11 +130,11 @@ Zweimal im Jahr findet die Projektfindung statt, die mehrere Stunden in Anspruch
 
 # Infos zum Buddyprogramm
 
-Das Buddy-Programm dient dazu, neue Mentorinnen und Mentoren strukturiert einzubinden, den Vorstand zu entlasten und die Betreuung neuer Teammitglieder nachhaltig zu verbessern.
+Das Buddy-Programm dient dazu, neue Mentor:innen strukturiert einzubinden, den Vorstand zu entlasten und die Betreuung neuer Teammitglieder nachhaltig zu verbessern.
 
 ## Ziele
 
-- Kapazitäten erweitern: Mehr aktive Mentorinnen und Mentoren für den Verein gewinnen.
+- Kapazitäten erweitern: Mehr aktive Mentor:innen für den Verein gewinnen.
 - Besseres Onboarding: Neue Mitglieder sind schneller einsatzfähig und wissen direkt, wie sie helfen können.
 - Bindung stärken: Motivation steigern und direkte Einbindung in Projekte sichern, damit Mitglieder auch nach dem Semester dabeibleiben.
 
