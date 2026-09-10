@@ -27,7 +27,7 @@ Sie haben folgende Aufgaben:
 * Check vergangene Projekte im Google-Drive
 
 # PR
-* Ansprechpersonen: Lena und Linda
+* Ansprechpersonen: Linda
 * Unsere Arbeit und Angebot zielgruppenorientiert bewerben.
 * Unser Netzwerk pflegen um diversere Gruppen erreichen zu können.
 * Ein konsistentes, wiedererkennbares Bild von unserer Organisationsidentität pflegen.
