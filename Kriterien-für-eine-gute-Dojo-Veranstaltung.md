@@ -18,7 +18,7 @@ Dieser Kriterienkatalog hilft dir, einen Workshop zu planen und ihn im Nachhinei
 * Es gibt einen getrennten Sitzbereich für Eltern
 * Es gibt einen getrennten Büffetbereich
 * Es gibt eine Rezeption
-* Es wird evaluiert, ob ein Teilnehmerinnen* Tisch benötigt wird und bei Bedarf wird dieser eingerichtet
+* Es wird evaluiert, ob ein Teilnehmer:innen* Tisch benötigt wird und bei Bedarf wird dieser eingerichtet
 * Die Tischanordnung fördert kooperatives Lernen
 * Tische und Stühle sind für alle vertretenen Altersstufen geeignet
 * Der Raum ist einfach auffindbar, zum Beispiel durch Schilder
