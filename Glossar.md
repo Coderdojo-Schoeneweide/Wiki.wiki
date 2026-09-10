@@ -22,6 +22,9 @@ Wir haben einen [Blog](https://coderdojo-schoeneweide.de/de/blog/). Wie du selbe
 ## CoderDojo Schöneweide
 Das sind wir :)
 
+## Check Check
+Christians Lieblingswort und eine Bestätigung das alles passt / in Ordnung ist.
+
 ## Coworking
 Das Coworking ist ein freiwilliges Treffen, das regelmäßig an der HTW stattfindet. Beim Coworking gibt es keine vorher festgelegten
 Aufgaben, du kannst also deine eigenen Aufgaben zusammen mit anderen bearbeiten. Es lohnt sich auch, um Mitstreiter beim
@@ -33,6 +36,7 @@ CoderDojo kennen zu lernen und allgemein in die Gruppe zu wachsen.
 
 ## CoderDojo Deutschland e.V.
 Der Dachverband der CoderDojos in Deutschland. Einige Mitglieder von uns sind auch im CoderDojo Deutschland. Die Homepage findest du [hier](https://coderdojo-deutschland.de).
+Leider wurde der CoderDjo Deutschland e.V. aufgelöst :(
 ***
 
 # D
@@ -119,7 +123,7 @@ Minderheitenticket
 # P
 
 ## Pretix
-Unsere neue Plattform für die Workshopanmeldung.
+Unsere Plattform für die Workshopanmeldung.
 
 * [Diesem Link](https://pretix.eu/dojosw/) folgen, um ein Ticket für einen Workshop zu buchen.
 * [Diesem Link](https://pretix.eu/control/) folgen zur Erstellung und Verwaltung eines Workshops. Benötigt Anmeldung und Hinzufügen zu unserer Organisation.
@@ -150,7 +154,7 @@ Am Ende eines Workshops zeigen die Teilnehmenden (Kinder) was sie gemacht haben.
 # T
 
 ## Telefonnummer
-Das CoderDojo Schöneweide hat ein Telefon mit einer Telefonnummer, über das es erreichbar ist. Die Nummer ist im [Impressum](https://coderdojo-schoeneweide.de/de/impressum/) der Website zu finden.
+Das CoderDojo Schöneweide hat ein Telefon mit einer Telefonnummer, über das es erreichbar ist. Die Nummer ist im [Impressum](https://coderdojo-schoeneweide.de/imprint/) der Website zu finden.
 
 ## [Trello](https://de.wikipedia.org/wiki/Trello)
 Auf Kanban basierender Aufgaben-Verwaltungs-Onlinedienst.
@@ -190,6 +194,7 @@ Ein Workshop ist eine Veranstaltung, bei der wir Kindern und Jugendlichen das Pr
 ## Zukunftstreffen
 Treffen/Konferenz, wo über zukünftige Veränderungen im CoderDojo gesprochen wird. Ziel ist es während des Treffens eine Entscheidung zu treffen.
 Häufig wird die Entscheidung aber auch im Nachhinein gefällt.
+Das Zukunftstreffen wird von uns oft Visionday genannt. Dieser ist in der Regel zweimal im Jahr.
 
 ## Zoom
 Ein Videokonferenztool, was wir häufig für digitale Teambesprechungen nutzen.
