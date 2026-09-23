@@ -87,7 +87,7 @@ Bitte schicke die ausgefüllten und unterschriebenen Formulare an [linda@coderdo
 Diese Tipps können dir helfen, damit das Mentoring noch besser klappt.
 
 1. **Verhaltenskodex**: Beachte den [Verhaltenskodex](https://coderdojo-schoeneweide.de/docs/code-of-conduct.pdf), dem du dich verpflichtet hast. Respektiere auf jeden Fall immer die Grenzen der Mentees, auch wenn sie diese nicht immer klar kommunizieren können. Vermeide Körperkontakt sicherheitshalber, wenn dieser nicht absolut notwendig ist (z.B. wenn ein Kind in einer Notlage ist). Vermeide es, mit einem Mentee alleine zu sein.
-2. Weitere Tipps auf der Seite des [CoderDojo Deutschland e.V.](https://www.coderdojo.de/mentoring/tipps-zum-mentoring/)
+2. Weitere [Tipps](https://github.com/Coderdojo-Schoeneweide/Wiki/wiki/Tipps-f%C3%BCr-erfolgreiches-Mentoring)
 
 ## Weiterbildung
 
