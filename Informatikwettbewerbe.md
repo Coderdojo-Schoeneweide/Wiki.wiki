@@ -1,5 +1,3 @@
-# Tipps zu Informatik-Wettbewerben
-
 Wettbewerbe geben Kindern und Jugendlichen die Chance, allein oder im Team knifflige Aufgaben zu lösen und sich weiterzuentwickeln. Ein Code Club kann die Teilnahme organisieren und begleiten – das ist besonders wertvoll für Kinder, die in der Schule keine Gelegenheit dazu bekommen.
 
 ## Übersicht: Wettbewerbe in Deutschland
