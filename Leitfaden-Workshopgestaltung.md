@@ -59,6 +59,7 @@ Folgende Ressourcen können dich inspirieren und dich weiterbilden:
 * CS4FN: [Viele verschiedene Perspektiven auf Informatik](http://cs4fn.org/sitemap/sitemap.php)
 
 ### Didaktik-Tipps
+* Zu den Lernzielen siehe auch [Bloom's Taxonomie](https://paeda-logics.ch/wp-content/uploads/2020/01/Taxonomiestufen_Bloom.pdf).
 * Je jünger, desto weniger lang ist die Aufmerksamkeitsspanne und desto mehr Pausen und Betreuung sind benötigt.
 * Je jünger, desto egozentrischer (im eigentlichen Sinne) sind die Kinder und desto weniger gut klappt Teamarbeit mit anderen Kindern. Daher hier auf Austausch setzen und evtl. kollaborative Projekte, bei denen jedes Kind ein eigenes Teil zum Ganzen beitragen kann.
 * **Bilder-Regel:** Kinder können noch nicht gut lesen, vermeide also lange Texte und verwende viele Bilder, Videos und demonstriere was du erklären möchtest.
